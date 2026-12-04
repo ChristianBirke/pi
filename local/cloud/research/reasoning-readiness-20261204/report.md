@@ -1,5 +1,7 @@
 # Reasoning controls and documented DeepSeek MAX readiness
 
+> **Status update 2026-12-04** (superseded items only; evidence below unchanged): hosted effort acceptance/semantics for the exposed GPT-OSS levels are now verified — [verification](../verification-20261204/VALIDATION.md) and offline restore/replay coverage in [replay-tests](../../replay-tests/VALIDATION.md) (207 checks: restore clamping, effective-vs-requested levels, baseline parity). Still untested: per-effort answer quality/latency, T3 UI adoption.
+
 Assessment: 2026-12-04. **Stage a two-model GPT-OSS reasoning allowlist; expose only Low, Medium and High. DeepSeek 393,216 MAX can be staged offline as an explicit allowance, but its hosted validation is incomplete. Neither recommendation changes defaults or existing workers.**
 
 This assessment performed zero inference requests and zero credential/auth-store reads. It wrote only this directory. No catalog, launcher, settings, dependencies, upstream source, running process, routing guard or StudioPilot state was changed. The implementation worker's evolving configuration was not used as historical evidence.

@@ -1,5 +1,7 @@
 # Maximal usable Ollama Cloud limits in this T3 integration
 
+> **Status update 2026-12-04** (superseded items only; evidence below unchanged): [verification](../verification-20261204/VALIDATION.md) confirms DeepSeek MAX acceptance (HTTP 200 + stream start at 393,216) now on ALL three evidence-bound IDs including Pro/:0813 and the dated :1017 alias; GPT-OSS `reasoning_effort` low/medium/high accepted hosted on both entries with reasoning folded into `completion_tokens`; and the configured 131,072 flash allowance generates sustained output. Full-length 393,216 generation and long-context quality remain unmeasured.
+
 Research date: 2026-12-04. Pi 1.8.0, checkout `867444aa64f64a5dd69efe74a620530fa5fd37ea`; installed T3 **0.1.13**, build `bc0f04da94f6`. The maintained setup notes' 0.1.10 schema description is older than the installed app; the relevant fields remain supported in 0.1.13.
 
 **The largest justified immediate output increase is DeepSeek: 131,072 → 393,216 requested tokens, subject to remaining context. The larger API ceilings on other models are request envelopes, not proof of useful generation. Improving response room and exposing verified thinking controls matters more than simply raising every catalog number.**
