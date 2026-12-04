@@ -1,0 +1,181 @@
+{
+  "checkedAt": "2026-12-04T10:46:28.096150+00:00",
+  "piCommit": "867444aa64f64a5dd69efe74a620530fa5fd37ea",
+  "inferenceRequestsThisAssessment": 0,
+  "authReadsThisAssessment": 0,
+  "sources": [
+    {
+      "path": "packages/ai/src/api/openai-completions.ts",
+      "sha256": "f0287a6d867106cb28b674c17379ede1e0956b235da6c5f570ed1a1b496d8091",
+      "matchesPinnedCommit": true
+    },
+    {
+      "path": "packages/ai/src/api/simple-options.ts",
+      "sha256": "2c68efb886b99998a8f3951a250243476ff0296b60c141ee4ed9515d50f6c5e9",
+      "matchesPinnedCommit": true
+    },
+    {
+      "path": "packages/ai/src/models.ts",
+      "sha256": "cc2a3940030d09e201cdc1598b290586779c5e860c162bfc46a68dbf52841a55",
+      "matchesPinnedCommit": true
+    },
+    {
+      "path": "packages/ai/src/providers/model-schema.ts",
+      "sha256": "039a0271ccd6f100ed8e986cf0f1ead7dce66c5f7f018b042f79362b8852addd",
+      "matchesPinnedCommit": true
+    },
+    {
+      "path": "packages/ai/catalog/reasoning.ts",
+      "sha256": "7060898e78a011e33e3da99c09c6f181e0d0f333d53289b5daf23b4d22282ae3",
+      "matchesPinnedCommit": true
+    },
+    {
+      "path": "packages/coding-agent/src/core/model-config.ts",
+      "sha256": "792fe48456eae6175f121a4ef8bc15ebabccfd7f09691850eff2764f79f3a122",
+      "matchesPinnedCommit": true
+    },
+    {
+      "path": "packages/coding-agent/src/core/sdk.ts",
+      "sha256": "d18b0596f8f5e6e6d16054e05df0a6f781dbef9c3de8635b4fb3290c743ec08e",
+      "matchesPinnedCommit": true
+    },
+    {
+      "path": "packages/coding-agent/src/core/defaults.ts",
+      "sha256": "e05e32e5613066667b52fa1d8864fec27b3564636f93af7983f53984bce02955",
+      "matchesPinnedCommit": true
+    },
+    {
+      "path": "packages/coding-agent/src/core/agent-session.ts",
+      "sha256": "16f06a9ecf3ff967352d607a9fbb43310411ba3101fee1f9d1a7ca2cabe82774",
+      "matchesPinnedCommit": true
+    },
+    {
+      "path": "packages/coding-agent/src/modes/rpc/rpc-mode.ts",
+      "sha256": "20852b502143024ee37324bb9e2c012f9193e1b210a91bf81337881461761b2d",
+      "matchesPinnedCommit": true
+    }
+  ],
+  "transferredInputs": [
+    {
+      "path": "local/cloud/research/maximal-limits-20261204/report.md",
+      "sha256": "e03a4b0d15e07bdd6f6f325e914014b157942a0c1444c14e87f15739ed7d2ecd"
+    },
+    {
+      "path": "local/cloud/research/maximal-limits-20261204/matrix.json",
+      "sha256": "74bc562ab20401fe6cab72b7b738c797e8c9f314884e4dd7233b55a7afeeb2f0"
+    },
+    {
+      "path": "local/cloud/research/maximal-limits-20261204/hosted-results.json",
+      "sha256": "cafa61e56a1f69757644c2d4bb81aec80e0b6526579f05871a7cd7220b249747"
+    },
+    {
+      "path": "local/cloud/research/maximal-limits-20261204/public-evidence.json",
+      "sha256": "0a9b64a38e5d595be2918932b01b8fe81016a6ec1be2123cd3de3662f8b6be8a"
+    }
+  ],
+  "selectedEvidence": [
+    {
+      "id": "gpt-oss:20b",
+      "registryContextTokens": 131072,
+      "contextSource": "https://registry.ollama.ai/v2/library/gpt-oss/blobs/sha256:1f04c2b2679d89bc42414b8a51376a78a70970260d6b27ca65f4e8ab899da158",
+      "registryDigest": "1f04c2b2679d89bc42414b8a51376a78a70970260d6b27ca65f4e8ab899da158",
+      "apiReportedOutputCeilingTokens": 131072,
+      "transferredConfiguredMaxTokens": 131072,
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "low/medium/high; none maps to low, cannot disable (Ollama compatibility docs)",
+        "source": "https://docs.ollama.com/api/openai-compatibility"
+      },
+      "hostedObservations": []
+    },
+    {
+      "id": "gpt-oss:120b",
+      "registryContextTokens": 131072,
+      "contextSource": "https://registry.ollama.ai/v2/library/gpt-oss/blobs/sha256:dad8bd034e571c7856a11969a6a9d59a0b8a10a13a39b9f5899b308165d6ddb7",
+      "registryDigest": "dad8bd034e571c7856a11969a6a9d59a0b8a10a13a39b9f5899b308165d6ddb7",
+      "apiReportedOutputCeilingTokens": 131072,
+      "transferredConfiguredMaxTokens": 131072,
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "low/medium/high; none maps to low, cannot disable (Ollama compatibility docs)",
+        "source": "https://docs.ollama.com/api/openai-compatibility"
+      },
+      "hostedObservations": []
+    },
+    {
+      "id": "deepseek-v4-pro:0813",
+      "registryContextTokens": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/deepseek-v4-pro/blobs/sha256:ecb497165d73b0caaf3752ff933f17749a150e89c8715555ab345b479feeba96",
+      "registryDigest": "ecb497165d73b0caaf3752ff933f17749a150e89c8715555ab345b479feeba96",
+      "apiReportedOutputCeilingTokens": 393216,
+      "transferredConfiguredMaxTokens": 131072,
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "reasoning_effort / reasoning.effort; exact hosted model levels not retrieved",
+        "source": "https://docs.ollama.com/api/openai-compatibility",
+        "publisherControl": "non-thinking and thinking supported; hosted effort ladder unverified"
+      },
+      "hostedObservations": []
+    },
+    {
+      "id": "deepseek-v4.1-flash",
+      "registryContextTokens": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/deepseek-v4.1-flash/blobs/sha256:59e7a5e66b31901d6b949f68d965e2964be790c18b251e7299ef259751ae67e2",
+      "registryDigest": "59e7a5e66b31901d6b949f68d965e2964be790c18b251e7299ef259751ae67e2",
+      "apiReportedOutputCeilingTokens": 393216,
+      "transferredConfiguredMaxTokens": 131072,
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "reasoning_effort / reasoning.effort; exact hosted model levels not retrieved",
+        "source": "https://docs.ollama.com/api/openai-compatibility",
+        "publisherControl": "non-thinking and thinking supported; hosted effort ladder unverified"
+      },
+      "hostedObservations": [
+        {
+          "model": "deepseek-v4.1-flash",
+          "field": "max_tokens",
+          "budget": 393216,
+          "acceptanceOnly": true,
+          "endpoint": "https://ollama.com/v1/chat/completions",
+          "checkedAt": "2026-12-04T10:26:41.323020+00:00",
+          "status": 200,
+          "finishReasons": [],
+          "clientStop": "closed_after_headers",
+          "receivedTextCharacters": 0,
+          "elapsedSeconds": 0.684
+        }
+      ]
+    },
+    {
+      "id": "deepseek-v4.1-flash:1017",
+      "registryContextTokens": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/deepseek-v4.1-flash/blobs/sha256:59e7a5e66b31901d6b949f68d965e2964be790c18b251e7299ef259751ae67e2",
+      "registryDigest": "59e7a5e66b31901d6b949f68d965e2964be790c18b251e7299ef259751ae67e2",
+      "apiReportedOutputCeilingTokens": 393216,
+      "transferredConfiguredMaxTokens": 131072,
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "reasoning_effort / reasoning.effort; exact hosted model levels not retrieved",
+        "source": "https://docs.ollama.com/api/openai-compatibility",
+        "publisherControl": "non-thinking and thinking supported; hosted effort ladder unverified"
+      },
+      "hostedObservations": []
+    }
+  ],
+  "currentCatalogOrProfilesUsedAsBaseline": false
+}

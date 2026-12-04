@@ -1,0 +1,186 @@
+deepseek-v4-pro
+GitHub
+189.1K
+Download
+Models
+Docs
+Pricing
+Sign in
+Download
+Models
+Docs
+Pricing
+Sign in
+deepseek-v4-pro
+543.4K
+Downloads
+Updated
+3 months ago
+DeepSeek-V4-Pro is a frontier Mixture-of-Experts model with a large context window and three reasoning modes.
+DeepSeek-V4-Pro is a frontier Mixture-of-Experts model with a large context window and three reasoning modes.
+Cancel
+tools
+thinking
+cloud
+Cost
+/1M tokens
+Peak
+Off-Peak
+$1.32
+$0.66
+input
+$0.044
+$0.022
+cached
+$3.96
+$1.98
+output
+Context
+1M
+tokens
+Size
+1.65T
+parameters
+CLI
+cURL
+Python
+JavaScript
+Get API key
+Documentation
+Documentation
+ollama run deepseek-v4-pro:cloud
+curl https://ollama.com/api/chat \
+  -H "Authorization: Bearer $OLLAMA_API_KEY" \
+  -d '{
+    "model": "deepseek-v4-pro",
+    "messages": [{"role": "user", "content": "Hello!"}]
+  }'
+import
+os
+from
+ollama
+import
+Client
+
+client = Client(
+    host=
+'https://ollama.com'
+,
+    headers={
+'Authorization'
+:
+'Bearer '
++ os.environ[
+'OLLAMA_API_KEY'
+]},
+)
+
+response = client.chat(
+    model=
+'deepseek-v4-pro'
+,
+    messages=[{
+'role'
+:
+'user'
+,
+'content'
+:
+'Hello!'
+}],
+)
+print
+(response.message.content)
+import
+{ Ollama }
+from
+'ollama'
+const
+ollama =
+new
+Ollama({
+  host:
+'https://ollama.com'
+,
+  headers: { Authorization:
+'Bearer '
++ process.env.OLLAMA_API_KEY },
+})
+const
+response =
+await
+ollama.chat({
+  model:
+'deepseek-v4-pro'
+,
+  messages: [{role:
+'user'
+, content:
+'Hello!'
+}],
+})
+console.log(response.message.content)
+Applications
+Claude Code
+ollama launch claude --model deepseek-v4-pro:cloud
+OpenCode
+ollama launch opencode --model deepseek-v4-pro:cloud
+Hermes Agent
+ollama launch hermes --model deepseek-v4-pro:cloud
+OpenClaw
+ollama launch openclaw --model deepseek-v4-pro:cloud
+Models
+View all →
+Name
+2 models
+Size / Usage
+Context
+Input
+deepseek-v4-pro:cloud
+- · 1M context window · Text · 3 months ago
+deepseek-v4-pro:cloud
+-
+1M
+Text
+deepseek-v4-pro:0813-cloud
+- · 1M context window · Text · 3 months ago
+deepseek-v4-pro:0813-cloud
+-
+1M
+Text
+Readme
+DeepSeek-V4-Pro
+is the flagship model in the DeepSeek-V4 series — a Mixture-of-Experts model with 1.6T total parameters and 49B activated, built for frontier-level reasoning across a 1M-token context window.
+3 Thinking modes:
+No thinking: used for fast, intuitive answers
+Thinking: used for careful logical analysis
+Max thinking: maximum reasoning effort on the hardest problems
+Reference
+DeepSeek-V4 technical report
+Write
+Preview
+<img src="/assets/library/deepseek-v3/069ccc94-63b0-41e6-b2b3-e8e56068ab1a" width="320" />
+
+**DeepSeek-V4-Pro** is the flagship model in the DeepSeek-V4 series — a Mixture-of-Experts model with 1.6T total parameters and 49B activated, built for frontier-level reasoning across a 1M-token context window.
+
+3 Thinking modes: 
+
+- No thinking: used for fast, intuitive answers 
+- Thinking: used for careful logical analysis 
+- Max thinking: maximum reasoning effort on the hardest problems
+
+### Reference 
+
+[DeepSeek-V4 technical report](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/main/DeepSeek_V4.pdf)
+Paste, drop or click to upload images (.png, .jpeg, .jpg, .svg, .gif)
+© 2026 Ollama
+Blog
+Docs
+GitHub
+Discord
+X (Twitter)
+Support
+Meetups
+Careers
+Privacy
+Terms

@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# T3 variant launcher: opt into bounded built-in summaries (--cloud-summary on, 8192 tokens).
+set -euo pipefail
+cloud="$(dirname "${BASH_SOURCE[0]}")/cloud.py"
+# T3 probes --version/--help: keep them keyless and identical to the baseline launcher.
+case "${1:-}" in --version|-v|--help|-h) exec python3 "$cloud" launch "$@" ;; esac
+exec python3 "$cloud" launch --cloud-summary on "$@"

@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+source "$(dirname "${BASH_SOURCE[0]}")/runtime.sh"
+pi_cli="$pi_root/packages/coding-agent/dist/bundle/cli.js"
+if [[ ! -f "$pi_cli" ]]; then
+  echo "Pi build is missing. Run local/setup from the checkout." >&2
+  exit 1
+fi
+# Preserve the caller's working directory, including T3 project/worktree cwd.
+exec "$pi_node" "$pi_cli" "$@"

@@ -1,0 +1,204 @@
+ergo
+GitHub
+189.1K
+Download
+Models
+Docs
+Pricing
+Sign in
+Download
+Models
+Docs
+Pricing
+Sign in
+ergo
+776
+Downloads
+Updated
+2 days ago
+Amazon's frontier open-weights model for software engineering and agentic workflows.
+Amazon's frontier open-weights model for software engineering and agentic workflows.
+Cancel
+tools
+thinking
+cloud
+Cost
+/1M tokens
+$1.10
+input
+$0.033
+cached
+$3.30
+output
+Context
+1M
+tokens
+Size
+1.1T
+parameters
+CLI
+cURL
+Python
+JavaScript
+Get API key
+Documentation
+Documentation
+ollama run ergo:cloud
+curl https://ollama.com/api/chat \
+  -H "Authorization: Bearer $OLLAMA_API_KEY" \
+  -d '{
+    "model": "ergo",
+    "messages": [{"role": "user", "content": "Hello!"}]
+  }'
+import
+os
+from
+ollama
+import
+Client
+
+client = Client(
+    host=
+'https://ollama.com'
+,
+    headers={
+'Authorization'
+:
+'Bearer '
++ os.environ[
+'OLLAMA_API_KEY'
+]},
+)
+
+response = client.chat(
+    model=
+'ergo'
+,
+    messages=[{
+'role'
+:
+'user'
+,
+'content'
+:
+'Hello!'
+}],
+)
+print
+(response.message.content)
+import
+{ Ollama }
+from
+'ollama'
+const
+ollama =
+new
+Ollama({
+  host:
+'https://ollama.com'
+,
+  headers: { Authorization:
+'Bearer '
++ process.env.OLLAMA_API_KEY },
+})
+const
+response =
+await
+ollama.chat({
+  model:
+'ergo'
+,
+  messages: [{role:
+'user'
+, content:
+'Hello!'
+}],
+})
+console.log(response.message.content)
+Applications
+Claude Code
+ollama launch claude --model ergo:cloud
+OpenCode
+ollama launch opencode --model ergo:cloud
+Hermes Agent
+ollama launch hermes --model ergo:cloud
+OpenClaw
+ollama launch openclaw --model ergo:cloud
+Models
+View all →
+Name
+1 model
+Size / Usage
+Context
+Input
+ergo:cloud
+- · 1M context window · Text · 2 days ago
+ergo:cloud
+-
+1M
+Text
+Readme
+Amazon Ergo is Amazon’s first open-weights model, built for software engineering and agentic work: it plans, calls tools and checks its own results.
+Highlights
+Mixture of experts:
+1.1T total parameters, 55B active per token.
+Long context:
+1M-token context window, up to 128K output tokens.
+Built for coding agents:
+designed for complex, long-running tasks.
+Zero data retention:
+prompts and outputs aren’t stored.
+Benchmarks
+Ergo ranks #2 on DeepSWE and AutomationBench-AA among the open and closed models Amazon compared.
+† marks results from independent public leaderboards; the rest are Amazon’s runs. Full results and methodology:
+Amazon’s announcement
+.
+Reference
+Hugging Face:
+Amazon-FMR/Ergo
+Announcement:
+Amazon Ergo
+Bedrock model card:
+Amazon Ergo 1.0
+License:
+Amazon Ergo Open-Weights License
+Write
+Preview
+<img src="/assets/library/ergo/e2c5bff6-b04e-4951-805e-cbdf16338866" alt="Ergo" width="300" />
+
+
+Amazon Ergo is Amazon's first open-weights model, built for software engineering and agentic work: it plans, calls tools and checks its own results.
+
+## Highlights
+
+- **Mixture of experts:** 1.1T total parameters, 55B active per token.
+- **Long context:** 1M-token context window, up to 128K output tokens.
+- **Built for coding agents:** designed for complex, long-running tasks.
+- **Zero data retention:** prompts and outputs aren't stored.
+
+## Benchmarks
+
+Ergo ranks #2 on DeepSWE and AutomationBench-AA among the open and closed models Amazon compared.
+![Amazon Ergo benchmarks](/assets/library/ergo/4bf1d41e-b9ee-4c68-931c-3f7c2da28c4c)
+
+† marks results from independent public leaderboards; the rest are Amazon's runs. Full results and methodology: [Amazon's announcement](https://www.aboutamazon.com/amazon-ergo).
+
+
+## Reference
+
+- **Hugging Face:** [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo)
+- **Announcement:** [Amazon Ergo](https://www.aboutamazon.com/amazon-ergo)
+- **Bedrock model card:** [Amazon Ergo 1.0](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html)
+- **License:** [Amazon Ergo Open-Weights License](https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md)
+Paste, drop or click to upload images (.png, .jpeg, .jpg, .svg, .gif)
+© 2026 Ollama
+Blog
+Docs
+GitHub
+Discord
+X (Twitter)
+Support
+Meetups
+Careers
+Privacy
+Terms

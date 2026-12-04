@@ -1,0 +1,21 @@
+{
+  "runAt": "2026-12-04T13:47:22+0100",
+  "phase": "longbin",
+  "results": [
+    {
+      "id": "M1d-flash-cap-exceed-binary",
+      "model": "deepseek-v4.1-flash",
+      "httpStatus": 200,
+      "contentType": "text/event-stream",
+      "stoppedBy": "done",
+      "contentHead": "I",
+      "contentTail": ".",
+      "chunks": 8065,
+      "contentChars": 212,
+      "finishReason": "stop",
+      "elapsedSec": 15.22,
+      "firstCharAfterSec": 0.56,
+      "charsPerSec": 14.5
+    }
+  ]
+}

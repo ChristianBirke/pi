@@ -1,0 +1,160 @@
+{
+  "status": "PROPOSED ONLY; do not use as live catalog",
+  "catalogChangesMaxProfile": [
+    {
+      "id": "deepseek-v4-pro:0813",
+      "oldMaxTokens": 131072,
+      "proposedMaxTokens": 393216,
+      "basis": "published output and API envelope"
+    },
+    {
+      "id": "deepseek-v4.1-flash",
+      "oldMaxTokens": 131072,
+      "proposedMaxTokens": 393216,
+      "basis": "published output and API envelope"
+    },
+    {
+      "id": "deepseek-v4.1-flash:1017",
+      "oldMaxTokens": 131072,
+      "proposedMaxTokens": 393216,
+      "basis": "published output and API envelope"
+    },
+    {
+      "id": "gemma4:31b",
+      "oldMaxTokens": 131072,
+      "proposedMaxTokens": 262144,
+      "basis": "API envelope only; experimental generation capability"
+    },
+    {
+      "id": "kimi-k2.6",
+      "oldMaxTokens": 131072,
+      "proposedMaxTokens": 262144,
+      "basis": "API envelope only; experimental generation capability"
+    },
+    {
+      "id": "kimi-k2.7-code",
+      "oldMaxTokens": 131072,
+      "proposedMaxTokens": 262144,
+      "basis": "API envelope only; experimental generation capability"
+    },
+    {
+      "id": "kimi-k3",
+      "oldMaxTokens": 131072,
+      "proposedMaxTokens": 1048576,
+      "basis": "API envelope only; experimental generation capability"
+    },
+    {
+      "id": "kimi-k3.1-pro",
+      "oldMaxTokens": 131072,
+      "proposedMaxTokens": 1048576,
+      "basis": "API envelope only; experimental generation capability"
+    },
+    {
+      "id": "minimax-m3.1-flash",
+      "oldMaxTokens": 131072,
+      "proposedMaxTokens": 524288,
+      "basis": "API envelope only; experimental generation capability"
+    },
+    {
+      "id": "mistral-large-4",
+      "oldMaxTokens": 131072,
+      "proposedMaxTokens": 262144,
+      "basis": "API envelope only; experimental generation capability"
+    },
+    {
+      "id": "muse-spark-open",
+      "oldMaxTokens": 131072,
+      "proposedMaxTokens": 1048576,
+      "basis": "API envelope only; experimental generation capability"
+    }
+  ],
+  "defaultProfileMaxTokens": 65536,
+  "launcherSettingsExample": {
+    "compaction": {
+      "enabled": true,
+      "keepRecentTokens": 32768,
+      "modelOverrides": {
+        "ollama-cloud/beam": {
+          "reserveTokens": 181649
+        },
+        "ollama-cloud/deepseek-v4-pro:0813": {
+          "reserveTokens": 181649
+        },
+        "ollama-cloud/deepseek-v4.1-flash": {
+          "reserveTokens": 181649
+        },
+        "ollama-cloud/deepseek-v4.1-flash:1017": {
+          "reserveTokens": 181649
+        },
+        "ollama-cloud/ergo": {
+          "reserveTokens": 181649
+        },
+        "ollama-cloud/gemma4:31b": {
+          "reserveTokens": 79071
+        },
+        "ollama-cloud/glm-5.2": {
+          "reserveTokens": 181649
+        },
+        "ollama-cloud/glm-5.3": {
+          "reserveTokens": 181649
+        },
+        "ollama-cloud/glm-5.3-flash": {
+          "reserveTokens": 181649
+        },
+        "ollama-cloud/glm-5.4": {
+          "reserveTokens": 181649
+        },
+        "ollama-cloud/gpt-oss:120b": {
+          "reserveTokens": 61975
+        },
+        "ollama-cloud/gpt-oss:20b": {
+          "reserveTokens": 61975
+        },
+        "ollama-cloud/hy4": {
+          "reserveTokens": 181649
+        },
+        "ollama-cloud/inkling-2-small": {
+          "reserveTokens": 181649
+        },
+        "ollama-cloud/kimi-k2.6": {
+          "reserveTokens": 79071
+        },
+        "ollama-cloud/kimi-k2.7-code": {
+          "reserveTokens": 79071
+        },
+        "ollama-cloud/kimi-k3": {
+          "reserveTokens": 181649
+        },
+        "ollama-cloud/kimi-k3.1-pro": {
+          "reserveTokens": 181649
+        },
+        "ollama-cloud/mimo-v2.6-flash": {
+          "reserveTokens": 181649
+        },
+        "ollama-cloud/mimo-v2.6-pro": {
+          "reserveTokens": 181649
+        },
+        "ollama-cloud/minimax-m3": {
+          "reserveTokens": 111661
+        },
+        "ollama-cloud/minimax-m3.1-flash": {
+          "reserveTokens": 175313
+        },
+        "ollama-cloud/mistral-large-4": {
+          "reserveTokens": 181649
+        },
+        "ollama-cloud/muse-spark-open": {
+          "reserveTokens": 181649
+        },
+        "ollama-cloud/nemotron-3-super": {
+          "reserveTokens": 79071
+        },
+        "ollama-cloud/nemotron-3-ultra": {
+          "reserveTokens": 79071
+        }
+      }
+    }
+  },
+  "defaultResponseTargetTokens": 32768,
+  "note": "Reserve example targets 32K ordinary responses beneath a 64K allowed ceiling, plus 16K tool growth, using the existing 15% estimator margin. Dynamic MAX reserve needs request policy code, especially when output approaches C."
+}

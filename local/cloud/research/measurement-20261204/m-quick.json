@@ -1,0 +1,77 @@
+{
+  "runAt": "2026-12-04T12:35:30+0100",
+  "phase": "quick",
+  "results": [
+    {
+      "id": "M3-gpt-oss-120b-baseline",
+      "model": "gpt-oss:120b",
+      "httpStatus": 200,
+      "contentType": "text/event-stream",
+      "stoppedBy": "done",
+      "chunks": 21,
+      "contentChars": 3,
+      "finishReason": "stop",
+      "elapsedSec": 0.99,
+      "firstCharAfterSec": 0.84,
+      "charsPerSec": 20.0
+    },
+    {
+      "id": "M4-concurrent-3x-flash",
+      "wallSec": 1.3,
+      "runs": [
+        {
+          "id": "M4-concurrent-3x-flash-0",
+          "model": "deepseek-v4.1-flash",
+          "httpStatus": 200,
+          "contentType": "text/event-stream",
+          "stoppedBy": "done",
+          "chunks": 25,
+          "contentChars": 7,
+          "finishReason": "stop",
+          "elapsedSec": 0.54,
+          "firstCharAfterSec": 0.34,
+          "charsPerSec": 35.0
+        },
+        {
+          "id": "M4-concurrent-3x-flash-1",
+          "model": "deepseek-v4.1-flash",
+          "httpStatus": 200,
+          "contentType": "text/event-stream",
+          "stoppedBy": "done",
+          "chunks": 25,
+          "contentChars": 7,
+          "finishReason": "stop",
+          "elapsedSec": 1.33,
+          "firstCharAfterSec": 1.19,
+          "charsPerSec": 50.0
+        },
+        {
+          "id": "M4-concurrent-3x-flash-2",
+          "model": "deepseek-v4.1-flash",
+          "httpStatus": 200,
+          "contentType": "text/event-stream",
+          "stoppedBy": "done",
+          "chunks": 19,
+          "contentChars": 7,
+          "finishReason": "stop",
+          "elapsedSec": 0.94,
+          "firstCharAfterSec": 0.82,
+          "charsPerSec": 58.3
+        }
+      ]
+    },
+    {
+      "id": "M5-rate-6x-sequential",
+      "httpStatuses": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "four29s": 0,
+      "totalSec": 3.2
+    }
+  ]
+}

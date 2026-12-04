@@ -1,0 +1,165 @@
+muse-spark-open
+GitHub
+189.1K
+Download
+Models
+Docs
+Pricing
+Sign in
+Download
+Models
+Docs
+Pricing
+Sign in
+muse-spark-open
+30.1K
+Downloads
+Updated
+1 month ago
+Muse Spark Open is a natively multimodal model with 816B total parameters (42B active) and a 1M-token context window. Built for coding and agentic work, it excels at long-horizon tasks, complex software engineering, and multi-step reasoning.
+Muse Spark Open is a natively multimodal model with 816B total parameters (42B active) and a 1M-token context window. Built for coding and agentic work, it excels at long-horizon tasks, complex software engineering, and multi-step reasoning.
+Cancel
+vision
+tools
+thinking
+cloud
+Cost
+/1M tokens
+$1.25
+input
+$0.15
+cached
+$4.25
+output
+Context
+1M
+tokens
+Size
+822B
+parameters
+CLI
+cURL
+Python
+JavaScript
+Get API key
+Documentation
+Documentation
+ollama run muse-spark-open:cloud
+curl https://ollama.com/api/chat \
+  -H "Authorization: Bearer $OLLAMA_API_KEY" \
+  -d '{
+    "model": "muse-spark-open",
+    "messages": [{"role": "user", "content": "Hello!"}]
+  }'
+import
+os
+from
+ollama
+import
+Client
+
+client = Client(
+    host=
+'https://ollama.com'
+,
+    headers={
+'Authorization'
+:
+'Bearer '
++ os.environ[
+'OLLAMA_API_KEY'
+]},
+)
+
+response = client.chat(
+    model=
+'muse-spark-open'
+,
+    messages=[{
+'role'
+:
+'user'
+,
+'content'
+:
+'Hello!'
+}],
+)
+print
+(response.message.content)
+import
+{ Ollama }
+from
+'ollama'
+const
+ollama =
+new
+Ollama({
+  host:
+'https://ollama.com'
+,
+  headers: { Authorization:
+'Bearer '
++ process.env.OLLAMA_API_KEY },
+})
+const
+response =
+await
+ollama.chat({
+  model:
+'muse-spark-open'
+,
+  messages: [{role:
+'user'
+, content:
+'Hello!'
+}],
+})
+console.log(response.message.content)
+Applications
+Claude Code
+ollama launch claude --model muse-spark-open:cloud
+OpenCode
+ollama launch opencode --model muse-spark-open:cloud
+Hermes Agent
+ollama launch hermes --model muse-spark-open:cloud
+OpenClaw
+ollama launch openclaw --model muse-spark-open:cloud
+Models
+View all →
+Name
+1 model
+Size / Usage
+Context
+Input
+muse-spark-open:cloud
+- · 1M context window · Text, Image · 1 month ago
+muse-spark-open:cloud
+-
+1M
+Text, Image
+Readme
+Muse Spark Open is a natively multimodal model with 816B total parameters (42B active) and a 1M-token context window. Built for coding and agentic work, it excels at long-horizon tasks, complex software engineering, and multi-step reasoning.
+License
+Muse Model License
+with limited commercial terms, which allow many developers to use the model for free.
+Write
+Preview
+Muse Spark Open is a natively multimodal model with 816B total parameters (42B active) and a 1M-token context window. Built for coding and agentic work, it excels at long-horizon tasks, complex software engineering, and multi-step reasoning.
+
+![muse spark open](/assets/library/muse-spark-open/f159a648-1a77-4844-9762-c774438b8fac)
+
+### License
+[Muse Model License](https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/main/LICENSE.md) with limited commercial terms, which allow many developers to use the model for free.
+Paste, drop or click to upload images (.png, .jpeg, .jpg, .svg, .gif)
+© 2026 Ollama
+Blog
+Docs
+GitHub
+Discord
+X (Twitter)
+Support
+Meetups
+Careers
+Privacy
+Terms

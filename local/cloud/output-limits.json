@@ -1,0 +1,240 @@
+{
+  "checkedAt": "2026-12-04T10:17:10.931096+00:00",
+  "models": [
+    {
+      "id": "ergo",
+      "status": 400,
+      "maxTokens": 131072,
+      "source": "https://ollama.com/v1/chat/completions",
+      "method": "HTTP output-limit validation for max_tokens=2147483647",
+      "configuredMaxTokens": 131072,
+      "acceptanceStatus": 200
+    },
+    {
+      "id": "kimi-k3",
+      "status": 400,
+      "maxTokens": 1048576,
+      "source": "https://ollama.com/v1/chat/completions",
+      "method": "HTTP output-limit validation for max_tokens=2147483647",
+      "configuredMaxTokens": 131072,
+      "acceptanceStatus": 200
+    },
+    {
+      "id": "deepseek-v4.1-flash",
+      "status": 400,
+      "maxTokens": 393216,
+      "source": "https://ollama.com/v1/chat/completions",
+      "method": "HTTP output-limit validation for max_tokens=2147483647",
+      "configuredMaxTokens": 131072,
+      "acceptanceStatus": 200
+    },
+    {
+      "id": "nemotron-3-ultra",
+      "status": 400,
+      "maxTokens": 65536,
+      "source": "https://ollama.com/v1/chat/completions",
+      "method": "HTTP output-limit validation for max_tokens=2147483647",
+      "configuredMaxTokens": 65536,
+      "acceptanceStatus": 200
+    },
+    {
+      "id": "glm-5.2",
+      "status": 400,
+      "maxTokens": 131072,
+      "source": "https://ollama.com/v1/chat/completions",
+      "method": "HTTP output-limit validation for max_tokens=2147483647",
+      "configuredMaxTokens": 131072,
+      "acceptanceStatus": 200
+    },
+    {
+      "id": "mistral-large-4",
+      "status": 400,
+      "maxTokens": 262144,
+      "source": "https://ollama.com/v1/chat/completions",
+      "method": "HTTP output-limit validation for max_tokens=2147483647",
+      "configuredMaxTokens": 131072,
+      "acceptanceStatus": 200
+    },
+    {
+      "id": "beam",
+      "status": 400,
+      "maxTokens": 131072,
+      "source": "https://ollama.com/v1/chat/completions",
+      "method": "HTTP output-limit validation for max_tokens=2147483647",
+      "configuredMaxTokens": 131072,
+      "acceptanceStatus": 200
+    },
+    {
+      "id": "mimo-v2.6-pro",
+      "status": 400,
+      "maxTokens": 131072,
+      "source": "https://ollama.com/v1/chat/completions",
+      "method": "HTTP output-limit validation for max_tokens=2147483647",
+      "configuredMaxTokens": 131072,
+      "acceptanceStatus": 200
+    },
+    {
+      "id": "minimax-m3.1-flash",
+      "status": 400,
+      "maxTokens": 524288,
+      "source": "https://ollama.com/v1/chat/completions",
+      "method": "HTTP output-limit validation for max_tokens=2147483647",
+      "configuredMaxTokens": 131072,
+      "acceptanceStatus": 200
+    },
+    {
+      "id": "kimi-k2.6",
+      "status": 400,
+      "maxTokens": 262144,
+      "source": "https://ollama.com/v1/chat/completions",
+      "method": "HTTP output-limit validation for max_tokens=2147483647",
+      "configuredMaxTokens": 131072,
+      "acceptanceStatus": 200
+    },
+    {
+      "id": "kimi-k2.7-code",
+      "status": 400,
+      "maxTokens": 262144,
+      "source": "https://ollama.com/v1/chat/completions",
+      "method": "HTTP output-limit validation for max_tokens=2147483647",
+      "configuredMaxTokens": 131072,
+      "acceptanceStatus": 200
+    },
+    {
+      "id": "glm-5.3",
+      "status": 400,
+      "maxTokens": 1048576,
+      "source": "https://ollama.com/v1/chat/completions",
+      "method": "HTTP output-limit validation for max_tokens=2147483647",
+      "configuredMaxTokens": 131072,
+      "acceptanceStatus": 200
+    },
+    {
+      "id": "muse-spark-open",
+      "status": 400,
+      "maxTokens": 1048576,
+      "source": "https://ollama.com/v1/chat/completions",
+      "method": "HTTP output-limit validation for max_tokens=2147483647",
+      "configuredMaxTokens": 131072,
+      "acceptanceStatus": 200
+    },
+    {
+      "id": "minimax-m3",
+      "status": 400,
+      "maxTokens": 131072,
+      "source": "https://ollama.com/v1/chat/completions",
+      "method": "HTTP output-limit validation for max_tokens=2147483647",
+      "configuredMaxTokens": 131072,
+      "acceptanceStatus": 200
+    },
+    {
+      "id": "gemma4:31b",
+      "status": 400,
+      "maxTokens": 262144,
+      "source": "https://ollama.com/v1/chat/completions",
+      "method": "HTTP output-limit validation for max_tokens=2147483647",
+      "configuredMaxTokens": 131072,
+      "acceptanceStatus": 200
+    },
+    {
+      "id": "nemotron-3-super",
+      "status": 400,
+      "maxTokens": 65536,
+      "source": "https://ollama.com/v1/chat/completions",
+      "method": "HTTP output-limit validation for max_tokens=2147483647",
+      "configuredMaxTokens": 65536,
+      "acceptanceStatus": 200
+    },
+    {
+      "id": "glm-5.4",
+      "status": 400,
+      "maxTokens": 1048576,
+      "source": "https://ollama.com/v1/chat/completions",
+      "method": "HTTP output-limit validation for max_tokens=2147483647",
+      "configuredMaxTokens": 131072,
+      "acceptanceStatus": 200
+    },
+    {
+      "id": "deepseek-v4-pro:0813",
+      "status": 400,
+      "maxTokens": 393216,
+      "source": "https://ollama.com/v1/chat/completions",
+      "method": "HTTP output-limit validation for max_tokens=2147483647",
+      "configuredMaxTokens": 131072,
+      "acceptanceStatus": 200
+    },
+    {
+      "id": "deepseek-v4.1-flash:1017",
+      "status": 400,
+      "maxTokens": 393216,
+      "source": "https://ollama.com/v1/chat/completions",
+      "method": "HTTP output-limit validation for max_tokens=2147483647",
+      "configuredMaxTokens": 131072,
+      "acceptanceStatus": 200
+    },
+    {
+      "id": "glm-5.3-flash",
+      "status": 400,
+      "maxTokens": 1048576,
+      "source": "https://ollama.com/v1/chat/completions",
+      "method": "HTTP output-limit validation for max_tokens=2147483647",
+      "configuredMaxTokens": 131072,
+      "acceptanceStatus": 200
+    },
+    {
+      "id": "gpt-oss:20b",
+      "status": 400,
+      "maxTokens": 131072,
+      "source": "https://ollama.com/v1/chat/completions",
+      "method": "HTTP output-limit validation for max_tokens=2147483647",
+      "configuredMaxTokens": 131072,
+      "acceptanceStatus": 200
+    },
+    {
+      "id": "mimo-v2.6-flash",
+      "status": 400,
+      "maxTokens": 131072,
+      "source": "https://ollama.com/v1/chat/completions",
+      "method": "HTTP output-limit validation for max_tokens=2147483647",
+      "configuredMaxTokens": 131072,
+      "acceptanceStatus": 200
+    },
+    {
+      "id": "hy4",
+      "status": 400,
+      "maxTokens": 131072,
+      "source": "https://ollama.com/v1/chat/completions",
+      "method": "HTTP output-limit validation for max_tokens=2147483647",
+      "configuredMaxTokens": 131072,
+      "acceptanceStatus": 200
+    },
+    {
+      "id": "kimi-k3.1-pro",
+      "status": 400,
+      "maxTokens": 1048576,
+      "source": "https://ollama.com/v1/chat/completions",
+      "method": "HTTP output-limit validation for max_tokens=2147483647",
+      "configuredMaxTokens": 131072,
+      "acceptanceStatus": 200
+    },
+    {
+      "id": "gpt-oss:120b",
+      "status": 400,
+      "maxTokens": 131072,
+      "source": "https://ollama.com/v1/chat/completions",
+      "method": "HTTP output-limit validation for max_tokens=2147483647",
+      "configuredMaxTokens": 131072,
+      "acceptanceStatus": 200
+    },
+    {
+      "id": "inkling-2-small",
+      "status": 400,
+      "maxTokens": 131072,
+      "source": "https://ollama.com/v1/chat/completions",
+      "method": "HTTP output-limit validation for max_tokens=2147483647",
+      "configuredMaxTokens": 131072,
+      "acceptanceStatus": 200
+    }
+  ],
+  "acceptedAt": "2026-12-04T10:18:43.346142+00:00"
+}

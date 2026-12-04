@@ -1,0 +1,178 @@
+kimi-k3.1-pro
+GitHub
+189.1K
+Download
+Models
+Docs
+Pricing
+Sign in
+Download
+Models
+Docs
+Pricing
+Sign in
+kimi-k3.1-pro
+40K
+Downloads
+Updated
+4 weeks ago
+Kimi K3.1 Pro is an open-weight, natively multimodal agentic model and our most capable 3T-class model to date, with a 1M-token context window and major gains in coding, 3D creation, financial research, and factual accuracy.
+Kimi K3.1 Pro is an open-weight, natively multimodal agentic model and our most capable 3T-class model to date, with a 1M-token context window and major gains in coding, 3D creation, financial research, and factual accuracy.
+Cancel
+vision
+tools
+thinking
+cloud
+Cost
+/1M tokens
+$2.00
+input
+$0.20
+cached
+$10.00
+output
+Context
+1M
+tokens
+Size
+2.81T
+parameters
+CLI
+cURL
+Python
+JavaScript
+Get API key
+Documentation
+Documentation
+ollama run kimi-k3.1-pro:cloud
+curl https://ollama.com/api/chat \
+  -H "Authorization: Bearer $OLLAMA_API_KEY" \
+  -d '{
+    "model": "kimi-k3.1-pro",
+    "messages": [{"role": "user", "content": "Hello!"}]
+  }'
+import
+os
+from
+ollama
+import
+Client
+
+client = Client(
+    host=
+'https://ollama.com'
+,
+    headers={
+'Authorization'
+:
+'Bearer '
++ os.environ[
+'OLLAMA_API_KEY'
+]},
+)
+
+response = client.chat(
+    model=
+'kimi-k3.1-pro'
+,
+    messages=[{
+'role'
+:
+'user'
+,
+'content'
+:
+'Hello!'
+}],
+)
+print
+(response.message.content)
+import
+{ Ollama }
+from
+'ollama'
+const
+ollama =
+new
+Ollama({
+  host:
+'https://ollama.com'
+,
+  headers: { Authorization:
+'Bearer '
++ process.env.OLLAMA_API_KEY },
+})
+const
+response =
+await
+ollama.chat({
+  model:
+'kimi-k3.1-pro'
+,
+  messages: [{role:
+'user'
+, content:
+'Hello!'
+}],
+})
+console.log(response.message.content)
+Applications
+Claude Code
+ollama launch claude --model kimi-k3.1-pro:cloud
+OpenCode
+ollama launch opencode --model kimi-k3.1-pro:cloud
+Hermes Agent
+ollama launch hermes --model kimi-k3.1-pro:cloud
+OpenClaw
+ollama launch openclaw --model kimi-k3.1-pro:cloud
+Models
+View all →
+Name
+1 model
+Size / Usage
+Context
+Input
+kimi-k3.1-pro:cloud
+- · 1M context window · Text, Image · 4 weeks ago
+kimi-k3.1-pro:cloud
+-
+1M
+Text, Image
+Readme
+Kimi K3.1 Pro is an open-weight, natively multimodal agentic model, and our most capable 3T-class model to date. Post-trained from Kimi K3 with large-scale joint reinforcement learning across hundreds of downstream domains, it is the first model in the K3.1 series. With a 1-million-token context window, Kimi K3.1 Pro delivers substantial improvements in coding, 3D creation, financial research, factual accuracy, and other agentic capabilities.
+Key Features
+Efficient Long-Context Architecture
+: Kimi K3.1 Pro keeps Kimi K3’s 2.8T-parameter MoE design, activating 16 of 896 experts (104B active parameters), and replaces full-attention layers with Gated DeepSeek Sparse Attention for more efficient long-context modeling.
+Long-Horizon Coding
+: Kimi K3.1 Pro sustains long engineering sessions, from quick fixes to full-project builds, with stronger game development and script-driven 3D modeling in tools like Blender, CAD software and Unity.
+Financial Research & Factual Accuracy
+: Kimi K3.1 Pro handles financial modeling, research and business operations, with improved factual accuracy over Kimi K3.
+Native Multimodality & Long Context
+: Kimi K3.1 Pro understands text and images, and supports a 1-million-token context window.
+Open Frontier Weights
+: We release the full Kimi K3.1 Pro model weights under the Kimi K3.1 Pro License.
+Write
+Preview
+<img src="/assets/library/kimi-k3.1-pro/68dea861-4170-40b4-b497-8745141406d6" width="300" />
+
+Kimi K3.1 Pro is an open-weight, natively multimodal agentic model, and our most capable 3T-class model to date. Post-trained from Kimi K3 with large-scale joint reinforcement learning across hundreds of downstream domains, it is the first model in the K3.1 series. With a 1-million-token context window, Kimi K3.1 Pro delivers substantial improvements in coding, 3D creation, financial research, factual accuracy, and other agentic capabilities.
+
+### Key Features
+
+- **Efficient Long-Context Architecture**: Kimi K3.1 Pro keeps Kimi K3’s 2.8T-parameter MoE design, activating 16 of 896 experts (104B active parameters), and replaces full-attention layers with Gated DeepSeek Sparse Attention for more efficient long-context modeling.
+- **Long-Horizon Coding**: Kimi K3.1 Pro sustains long engineering sessions, from quick fixes to full-project builds, with stronger game development and script-driven 3D modeling in tools like Blender, CAD software and Unity.
+- **Financial Research & Factual Accuracy**: Kimi K3.1 Pro handles financial modeling, research and business operations, with improved factual accuracy over Kimi K3.
+- **Native Multimodality & Long Context**: Kimi K3.1 Pro understands text and images, and supports a 1-million-token context window.
+- **Open Frontier Weights**: We release the full Kimi K3.1 Pro model weights under the Kimi K3.1 Pro License.
+Paste, drop or click to upload images (.png, .jpeg, .jpg, .svg, .gif)
+© 2026 Ollama
+Blog
+Docs
+GitHub
+Discord
+X (Twitter)
+Support
+Meetups
+Careers
+Privacy
+Terms

@@ -1,0 +1,21 @@
+{
+  "runAt": "2026-12-04T13:57:48+0100",
+  "phase": "longcap20b",
+  "results": [
+    {
+      "id": "M1e-gpt-oss-20b-cap-exceed",
+      "model": "gpt-oss:20b",
+      "httpStatus": 200,
+      "contentType": "text/event-stream",
+      "stoppedBy": "done",
+      "contentHead": "I",
+      "contentTail": ".",
+      "chunks": 729,
+      "contentChars": 48,
+      "finishReason": "stop",
+      "elapsedSec": 2.79,
+      "firstCharAfterSec": 0.45,
+      "charsPerSec": 20.5
+    }
+  ]
+}

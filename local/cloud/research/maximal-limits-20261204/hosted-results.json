@@ -1,0 +1,67 @@
+{
+  "checkedAt": "2026-12-04T10:26:46.734105+00:00",
+  "inferenceRequests": 3,
+  "credential": "existing shared resolver; secret only in memory",
+  "results": [
+    {
+      "model": "deepseek-v4.1-flash",
+      "field": "max_tokens",
+      "budget": 393216,
+      "acceptanceOnly": true,
+      "endpoint": "https://ollama.com/v1/chat/completions",
+      "checkedAt": "2026-12-04T10:26:41.323020+00:00",
+      "status": 200,
+      "finishReasons": [],
+      "clientStop": "closed_after_headers",
+      "receivedTextCharacters": 0,
+      "elapsedSeconds": 0.684
+    },
+    {
+      "model": "ergo",
+      "field": "max_tokens",
+      "budget": 8,
+      "acceptanceOnly": false,
+      "endpoint": "https://ollama.com/v1/chat/completions",
+      "checkedAt": "2026-12-04T10:26:42.007127+00:00",
+      "status": 200,
+      "finishReasons": [
+        "length"
+      ],
+      "clientStop": "done",
+      "usage": {
+        "prompt_tokens": 86,
+        "completion_tokens": 16,
+        "total_tokens": 102,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "receivedTextCharacters": 58,
+      "elapsedSeconds": 2.322
+    },
+    {
+      "model": "ergo",
+      "field": "max_completion_tokens",
+      "budget": 8,
+      "acceptanceOnly": false,
+      "endpoint": "https://ollama.com/v1/chat/completions",
+      "checkedAt": "2026-12-04T10:26:44.329556+00:00",
+      "status": 200,
+      "finishReasons": [
+        "stop"
+      ],
+      "clientStop": "done",
+      "usage": {
+        "prompt_tokens": 86,
+        "completion_tokens": 377,
+        "total_tokens": 463,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "receivedTextCharacters": 348,
+      "elapsedSeconds": 2.405
+    }
+  ],
+  "billing": "Account inference performed; actual charge unknown. Closing a stream is not proof of server-side cancellation."
+}

@@ -1,0 +1,21 @@
+{
+  "runAt": "2026-12-04T12:47:26+0100",
+  "phase": "longcap",
+  "results": [
+    {
+      "id": "M1c-flash-cap-exceed-banana",
+      "model": "deepseek-v4.1-flash",
+      "httpStatus": 200,
+      "contentType": "text/event-stream",
+      "stoppedBy": "done",
+      "contentHead": "",
+      "contentTail": "",
+      "chunks": 565,
+      "contentChars": 114,
+      "finishReason": "stop",
+      "elapsedSec": 4.08,
+      "firstCharAfterSec": 0.35,
+      "charsPerSec": 30.6
+    }
+  ]
+}

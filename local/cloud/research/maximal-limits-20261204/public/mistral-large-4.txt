@@ -1,0 +1,165 @@
+mistral-large-4
+GitHub
+189.1K
+Download
+Models
+Docs
+Pricing
+Sign in
+Download
+Models
+Docs
+Pricing
+Sign in
+mistral-large-4
+43K
+Downloads
+Updated
+1 month ago
+Mistral Large 4 is Mistral's open-weight, general-purpose multimodal model. Its granular Mixture-of-Experts design activates 52B of 1.05T total parameters, with a 1.6B vision encoder handling images.
+Mistral Large 4 is Mistral's open-weight, general-purpose multimodal model. Its granular Mixture-of-Experts design activates 52B of 1.05T total parameters, with a 1.6B vision encoder handling images.
+Cancel
+vision
+tools
+thinking
+cloud
+Cost
+/1M tokens
+$0.70
+input
+$0.07
+cached
+$2.10
+output
+Context
+1M
+tokens
+Size
+1.05T
+parameters
+CLI
+cURL
+Python
+JavaScript
+Get API key
+Documentation
+Documentation
+ollama run mistral-large-4:cloud
+curl https://ollama.com/api/chat \
+  -H "Authorization: Bearer $OLLAMA_API_KEY" \
+  -d '{
+    "model": "mistral-large-4",
+    "messages": [{"role": "user", "content": "Hello!"}]
+  }'
+import
+os
+from
+ollama
+import
+Client
+
+client = Client(
+    host=
+'https://ollama.com'
+,
+    headers={
+'Authorization'
+:
+'Bearer '
++ os.environ[
+'OLLAMA_API_KEY'
+]},
+)
+
+response = client.chat(
+    model=
+'mistral-large-4'
+,
+    messages=[{
+'role'
+:
+'user'
+,
+'content'
+:
+'Hello!'
+}],
+)
+print
+(response.message.content)
+import
+{ Ollama }
+from
+'ollama'
+const
+ollama =
+new
+Ollama({
+  host:
+'https://ollama.com'
+,
+  headers: { Authorization:
+'Bearer '
++ process.env.OLLAMA_API_KEY },
+})
+const
+response =
+await
+ollama.chat({
+  model:
+'mistral-large-4'
+,
+  messages: [{role:
+'user'
+, content:
+'Hello!'
+}],
+})
+console.log(response.message.content)
+Applications
+Claude Code
+ollama launch claude --model mistral-large-4:cloud
+OpenCode
+ollama launch opencode --model mistral-large-4:cloud
+Hermes Agent
+ollama launch hermes --model mistral-large-4:cloud
+OpenClaw
+ollama launch openclaw --model mistral-large-4:cloud
+Models
+View all →
+Name
+1 model
+Size / Usage
+Context
+Input
+mistral-large-4:cloud
+- · 1M context window · Text, Image · 1 month ago
+mistral-large-4:cloud
+-
+1M
+Text, Image
+Readme
+Mistral Large 4 is a natively multimodal model with 1 trillion parameters, 49 billion of them active. It’s Mistral’s largest and most capable model to date, and it’s still improving as they refine it.
+It’s strong across coding, agentic workflows, and multimodal understanding. It’s competitive with the strongest open-source models, and well ahead of open-weight models from the US and Europe. On enterprise workloads like cybersecurity, finance, and law, Mistral reports state-of-the-art results among open models.
+Reference
+https://mistral.ai/news/mistral-large-4/
+Write
+Preview
+Mistral Large 4 is a natively multimodal model with 1 trillion parameters, 49 billion of them active. It's Mistral's largest and most capable model to date, and it's still improving as they refine it.
+
+It's strong across coding, agentic workflows, and multimodal understanding. It's competitive with the strongest open-source models, and well ahead of open-weight models from the US and Europe. On enterprise workloads like cybersecurity, finance, and law, Mistral reports state-of-the-art results among open models. 
+
+## Reference
+https://mistral.ai/news/mistral-large-4/
+Paste, drop or click to upload images (.png, .jpeg, .jpg, .svg, .gif)
+© 2026 Ollama
+Blog
+Docs
+GitHub
+Discord
+X (Twitter)
+Support
+Meetups
+Careers
+Privacy
+Terms

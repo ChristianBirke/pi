@@ -1,0 +1,333 @@
+mimo-v2.6-flash
+GitHub
+189.1K
+Download
+Models
+Docs
+Pricing
+Sign in
+Download
+Models
+Docs
+Pricing
+Sign in
+mimo-v2.6-flash
+16.1K
+Downloads
+Updated
+2 months ago
+Xiaomi's efficiency-balanced MiMo-V2.6 checkpoint, with 309B total parameters, 15B active, omnimodal input, and a 1M token context.
+Xiaomi's efficiency-balanced MiMo-V2.6 checkpoint, with 309B total parameters, 15B active, omnimodal input, and a 1M token context.
+Cancel
+vision
+tools
+thinking
+cloud
+Cost
+/1M tokens
+$0.14
+input
+$0.0028
+cached
+$0.28
+output
+Context
+1M
+tokens
+Size
+309B
+parameters
+CLI
+cURL
+Python
+JavaScript
+Get API key
+Documentation
+Documentation
+ollama run mimo-v2.6-flash:cloud
+curl https://ollama.com/api/chat \
+  -H "Authorization: Bearer $OLLAMA_API_KEY" \
+  -d '{
+    "model": "mimo-v2.6-flash",
+    "messages": [{"role": "user", "content": "Hello!"}]
+  }'
+import
+os
+from
+ollama
+import
+Client
+
+client = Client(
+    host=
+'https://ollama.com'
+,
+    headers={
+'Authorization'
+:
+'Bearer '
++ os.environ[
+'OLLAMA_API_KEY'
+]},
+)
+
+response = client.chat(
+    model=
+'mimo-v2.6-flash'
+,
+    messages=[{
+'role'
+:
+'user'
+,
+'content'
+:
+'Hello!'
+}],
+)
+print
+(response.message.content)
+import
+{ Ollama }
+from
+'ollama'
+const
+ollama =
+new
+Ollama({
+  host:
+'https://ollama.com'
+,
+  headers: { Authorization:
+'Bearer '
++ process.env.OLLAMA_API_KEY },
+})
+const
+response =
+await
+ollama.chat({
+  model:
+'mimo-v2.6-flash'
+,
+  messages: [{role:
+'user'
+, content:
+'Hello!'
+}],
+})
+console.log(response.message.content)
+Applications
+Claude Code
+ollama launch claude --model mimo-v2.6-flash:cloud
+OpenCode
+ollama launch opencode --model mimo-v2.6-flash:cloud
+Hermes Agent
+ollama launch hermes --model mimo-v2.6-flash:cloud
+OpenClaw
+ollama launch openclaw --model mimo-v2.6-flash:cloud
+Models
+View all →
+Name
+1 model
+Size / Usage
+Context
+Input
+mimo-v2.6-flash:cloud
+- · 1M context window · Text, Image · 2 months ago
+mimo-v2.6-flash:cloud
+-
+1M
+Text, Image
+Readme
+MiMo-V2.6-Flash-RL: Scaling Reinforcement Learning Toward Self-Improvement
+MiMo-V2.6-Flash-RL
+is the efficiency-balanced checkpoint of Xiaomi’s MiMo-V2.6 series. It is a sparse Mixture-of-Experts model with 309B total parameters and 15B active per token. Text, images, video, and audio go through one model, and a 1M token context covers long repositories, tool traces, and multi-session agent runs.
+One RL run.
+Coding, general agents, visual tasks, and cybersecurity train together in a single mixed reinforcement learning run instead of separate per-domain runs. Fully asynchronous Group Relative Policy Optimization (GRPO) runs on large batches: 1,568 prompts with 16 rollouts per step. Mixing tasks and harnesses in the same batch lets capabilities reinforce each other and transfer to harnesses the model never saw in training.
+Scaling the reward signal.
+Pass/fail grading cannot rank two solutions that both pass. Groupwise Reward Synthesis (GRS) builds task-specific rubrics offline from contrasting rollouts and combines rubric quality with test outcomes. Groupwise Advantage Redistribution (GAR) ranks passing trajectories online and moves advantage toward higher-quality solutions, which steers the model toward shorter paths and fewer tokens per task.
+Architecture.
+The backbone has 48 Transformer layers, 39 with sliding-window attention and 9 with global attention, over 256 routed experts with 8 active per token. Vision runs through a 681M parameter MiMo ViT. Audio uses a 308M AudioTokenizer and a 127M audio patch encoder. A 5-layer speculative decoder predicts 7 tokens per forward pass for parallel verification. After mixed RL, Multi-Prefix Multi-Teacher On-Policy Distillation (MOPD2) extends capabilities to hard-to-verify tasks.
+Benchmark
+MiMo-V2.6 Pro
+MiMo-V2.6 Flash
+MiMo-V2.5 Pro
+Claude Opus 5
+GPT-5.6 Sol
+Claude Fable 5
+Code Agent
+DeepSWE v1.1
+71.9
+67.9
+19.0
+74.0
+73.0
+70.0
+ProgramBench
+26.5
+26.0
+12.5
+37.0
+25.0
+33.0
+MiMo Code Bench
+63.2
+61.2
+40.4
+68.6
+59.3
+-
+General Agent
+AutomationBench v1.0.6
+53.1
+52.3
+16.0
+50.3
+45.8
+46.2
+Toolathlon-Verified
+76.9
+73.6
+49.1
+80.6
+74.9
+77.9
+GDPval-AA 2.1
+1673
+-
+1107
+1708
+1588
+1595
+Agents’ Last Exam
+31.6
+27.6
+13.2
+31.6
+30.8
+25.7
+Terminal Bench 4.0
+34.9
+28.8
+1.5
+49.0
+39.9
+42.4
+Terminal Bench 2.1
+89.9
+87.6
+65.2
+89.1
+88.8
+84.3
+OSWorld-Verified
+82.0
+80.8
+-
+83.4
+83.0
+86.0
+JobBench
+62.0
+61.2
+25.0
+65.7
+45.4
+57.4
+Cybersecurity
+CyberGym
+94.0
+95.1
+40.0
+-
+-
+-
+MiMo Cyber Bench
+80.2
+77.2
+0.0
+-
+-
+-
+ExploitGym
+17.8
+6.0
+0.2
+22.1
+30.3
+28.4
+ExploitBench
+47.9
+25.3
+16.6
+70.0
+78.5
+78.0
+SEC Bench Pro
+66.3
+47.5
+17.7
+-
+79.1
+-
+Visual Agent
+MiMo VisualCoding
+72.3
+71.5
+-
+70.0
+73.4
+69.1
+Reference
+MiMo-V2.6 Technical Report
+Write
+Preview
+## MiMo-V2.6-Flash-RL: Scaling Reinforcement Learning Toward Self-Improvement
+
+**MiMo-V2.6-Flash-RL** is the efficiency-balanced checkpoint of Xiaomi's MiMo-V2.6 series. It is a sparse Mixture-of-Experts model with 309B total parameters and 15B active per token. Text, images, video, and audio go through one model, and a 1M token context covers long repositories, tool traces, and multi-session agent runs.
+
+**One RL run.** Coding, general agents, visual tasks, and cybersecurity train together in a single mixed reinforcement learning run instead of separate per-domain runs. Fully asynchronous Group Relative Policy Optimization (GRPO) runs on large batches: 1,568 prompts with 16 rollouts per step. Mixing tasks and harnesses in the same batch lets capabilities reinforce each other and transfer to harnesses the model never saw in training.
+
+**Scaling the reward signal.** Pass/fail grading cannot rank two solutions that both pass. Groupwise Reward Synthesis (GRS) builds task-specific rubrics offline from contrasting rollouts and combines rubric quality with test outcomes. Groupwise Advantage Redistribution (GAR) ranks passing trajectories online and moves advantage toward higher-quality solutions, which steers the model toward shorter paths and fewer tokens per task.
+
+**Architecture.** The backbone has 48 Transformer layers, 39 with sliding-window attention and 9 with global attention, over 256 routed experts with 8 active per token. Vision runs through a 681M parameter MiMo ViT. Audio uses a 308M AudioTokenizer and a 127M audio patch encoder. A 5-layer speculative decoder predicts 7 tokens per forward pass for parallel verification. After mixed RL, Multi-Prefix Multi-Teacher On-Policy Distillation (MOPD2) extends capabilities to hard-to-verify tasks.
+
+| Benchmark | MiMo-V2.6 Pro | MiMo-V2.6 Flash | MiMo-V2.5 Pro | Claude Opus 5 | GPT-5.6 Sol | Claude Fable 5 |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Code Agent** | | | | | | |
+| DeepSWE v1.1 | 71.9 | 67.9 | 19.0 | 74.0 | 73.0 | 70.0 |
+| ProgramBench | 26.5 | 26.0 | 12.5 | 37.0 | 25.0 | 33.0 |
+| MiMo Code Bench | 63.2 | 61.2 | 40.4 | 68.6 | 59.3 | - |
+| **General Agent** | | | | | | |
+| AutomationBench v1.0.6 | 53.1 | 52.3 | 16.0 | 50.3 | 45.8 | 46.2 |
+| Toolathlon-Verified | 76.9 | 73.6 | 49.1 | 80.6 | 74.9 | 77.9 |
+| GDPval-AA 2.1 | 1673 | - | 1107 | 1708 | 1588 | 1595 |
+| Agents' Last Exam | 31.6 | 27.6 | 13.2 | 31.6 | 30.8 | 25.7 |
+| Terminal Bench 4.0 | 34.9 | 28.8 | 1.5 | 49.0 | 39.9 | 42.4 |
+| Terminal Bench 2.1 | 89.9 | 87.6 | 65.2 | 89.1 | 88.8 | 84.3 |
+| OSWorld-Verified | 82.0 | 80.8 | - | 83.4 | 83.0 | 86.0 |
+| JobBench | 62.0 | 61.2 | 25.0 | 65.7 | 45.4 | 57.4 |
+| **Cybersecurity** | | | | | | |
+| CyberGym | 94.0 | 95.1 | 40.0 | - | - | - |
+| MiMo Cyber Bench | 80.2 | 77.2 | 0.0 | - | - | - |
+| ExploitGym | 17.8 | 6.0 | 0.2 | 22.1 | 30.3 | 28.4 |
+| ExploitBench | 47.9 | 25.3 | 16.6 | 70.0 | 78.5 | 78.0 |
+| SEC Bench Pro | 66.3 | 47.5 | 17.7 | - | 79.1 | - |
+| **Visual Agent** | | | | | | |
+| MiMo VisualCoding | 72.3 | 71.5 | - | 70.0 | 73.4 | 69.1 |
+
+### Reference
+
+[MiMo-V2.6 Technical Report](https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/blob/main/MiMo_V2_6_technical_report.pdf)
+Paste, drop or click to upload images (.png, .jpeg, .jpg, .svg, .gif)
+© 2026 Ollama
+Blog
+Docs
+GitHub
+Discord
+X (Twitter)
+Support
+Meetups
+Careers
+Privacy
+Terms

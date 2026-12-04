@@ -1,0 +1,160 @@
+{
+  "runAt": "2026-12-04T12:08:20+0100",
+  "endpoint": "https://ollama.com/v1/chat/completions",
+  "requested": 8,
+  "probes": [
+    {
+      "id": "A1-deepseek-v4-pro-0813-max393216-acceptance",
+      "model": "deepseek-v4-pro:0813",
+      "deadline": 8.0,
+      "httpStatus": 200,
+      "contentType": "text/event-stream",
+      "closedEarly": "chars",
+      "chunks": 15,
+      "contentChars": 3,
+      "finishReason": null,
+      "elapsedSec": 0.9,
+      "runsAt": "2026-12-04T12:08:20+0100"
+    },
+    {
+      "id": "A2-deepseek-v4.1-flash-1017-max393216-acceptance",
+      "model": "deepseek-v4.1-flash:1017",
+      "deadline": 8.0,
+      "httpStatus": 200,
+      "contentType": "text/event-stream",
+      "closedEarly": "chars",
+      "chunks": 13,
+      "contentChars": 2,
+      "finishReason": null,
+      "elapsedSec": 0.4,
+      "runsAt": "2026-12-04T12:08:20+0100"
+    },
+    {
+      "id": "B1-gpt-oss-20b-effort-low",
+      "model": "gpt-oss:20b",
+      "deadline": 60.0,
+      "httpStatus": 200,
+      "contentType": "application/json",
+      "reasoningField": 39,
+      "chunks": 1,
+      "contentChars": 2,
+      "finishReason": "stop",
+      "elapsedSec": 0.7,
+      "usage": {
+        "input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "prompt_tokens": 70,
+        "completion_tokens": 22,
+        "total_tokens": 92
+      },
+      "outputSample": "OK",
+      "runsAt": "2026-12-04T12:08:20+0100"
+    },
+    {
+      "id": "B2-gpt-oss-20b-effort-high",
+      "model": "gpt-oss:20b",
+      "deadline": 60.0,
+      "httpStatus": 200,
+      "contentType": "application/json",
+      "reasoningField": 258,
+      "chunks": 1,
+      "contentChars": 2,
+      "finishReason": "stop",
+      "elapsedSec": 0.9,
+      "usage": {
+        "input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "prompt_tokens": 70,
+        "completion_tokens": 72,
+        "total_tokens": 142
+      },
+      "outputSample": "OK",
+      "runsAt": "2026-12-04T12:08:20+0100"
+    },
+    {
+      "id": "B5-gpt-oss-20b-effort-medium",
+      "model": "gpt-oss:20b",
+      "deadline": 60.0,
+      "httpStatus": 200,
+      "contentType": "application/json",
+      "reasoningField": 223,
+      "chunks": 1,
+      "contentChars": 3,
+      "finishReason": "stop",
+      "elapsedSec": 0.9,
+      "usage": {
+        "input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "prompt_tokens": 70,
+        "completion_tokens": 62,
+        "total_tokens": 132
+      },
+      "outputSample": "OK.",
+      "runsAt": "2026-12-04T12:08:38+0100"
+    },
+    {
+      "id": "B3-gpt-oss-120b-effort-high",
+      "model": "gpt-oss:120b",
+      "deadline": 90.0,
+      "httpStatus": 200,
+      "contentType": "application/json",
+      "reasoningField": 183,
+      "chunks": 1,
+      "contentChars": 3,
+      "finishReason": "stop",
+      "elapsedSec": 0.7,
+      "usage": {
+        "input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "prompt_tokens": 70,
+        "completion_tokens": 55,
+        "total_tokens": 125
+      },
+      "outputSample": "OK.",
+      "runsAt": "2026-12-04T12:08:20+0100"
+    },
+    {
+      "id": "B4-gpt-oss-20b-baseline-think-false",
+      "model": "gpt-oss:20b",
+      "deadline": 60.0,
+      "httpStatus": 200,
+      "contentType": "application/json",
+      "reasoningField": 81,
+      "chunks": 1,
+      "contentChars": 3,
+      "finishReason": "stop",
+      "elapsedSec": 0.7,
+      "usage": {
+        "input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "prompt_tokens": 70,
+        "completion_tokens": 33,
+        "total_tokens": 103
+      },
+      "outputSample": "OK.",
+      "runsAt": "2026-12-04T12:08:20+0100"
+    },
+    {
+      "id": "C1-deepseek-v4.1-flash-max131072-generation",
+      "model": "deepseek-v4.1-flash",
+      "deadline": 50.0,
+      "httpStatus": 200,
+      "contentType": "text/event-stream",
+      "closedEarly": "chars",
+      "chunks": 1631,
+      "contentChars": 6008,
+      "finishReason": null,
+      "elapsedSec": 9.5,
+      "runsAt": "2026-12-04T12:08:20+0100"
+    }
+  ],
+  "runs": [
+    "2026-12-04T12:08:20+0100",
+    "2026-12-04T12:08:38+0100"
+  ]
+}
