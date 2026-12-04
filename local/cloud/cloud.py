@@ -25,6 +25,24 @@ CATALOG = 'https://ollama.com/api/tags'
 REGISTRY = 'https://registry.ollama.ai/v2/library/'
 PROVIDER = 'ollama-cloud'
 INSTANCE = 'pi-ollama-cloud'
+# One explicit opt-in per named T3 provider instance. Each wrapper is a thin pi-cloud-* launcher
+# next to this file; registration only adds an instance and never edits INSTANCE or other providers.
+VARIANTS = {
+    'coding': {'binary': 'pi-cloud-coding', 'display': 'Pi · Ollama Cloud · coding',
+               'args': ('--cloud-profile', 'coding'), 'kind': 'budget'},
+    'long': {'binary': 'pi-cloud-long', 'display': 'Pi · Ollama Cloud · long',
+             'args': ('--cloud-profile', 'long'), 'kind': 'budget'},
+    'max': {'binary': 'pi-cloud-max', 'display': 'Pi · Ollama Cloud · MAX',
+            'args': ('--cloud-profile', 'max'), 'kind': 'budget'},
+    'summary': {'binary': 'pi-cloud-summary', 'display': 'Pi · Ollama Cloud · summary',
+                'args': ('--cloud-summary', 'on'), 'kind': 'summary'},
+    # Effort is rejected unless the startup model is eligible (reasoning_policy.report), so the
+    # wrapper pins one. The explicit pi-cloud-reasoning-high-gpt-oss:20b name is a symlink alias.
+    'reasoning-high': {'binary': 'pi-cloud-reasoning-high',
+                       'display': 'Pi · Ollama Cloud · reasoning high (gpt-oss:20b)',
+                       'args': ('--model', 'gpt-oss:20b', '--cloud-reasoning', 'high'),
+                       'kind': 'reasoning'},
+}
 
 
 class CloudError(Exception):
@@ -413,20 +431,71 @@ def launch(args):
         return code
 
 
-def register_t3(policy):
+def variant_plan(policy, variant):
+    """Validate one named opt-in variant offline; never resolves a key or starts a process."""
+    spec = VARIANTS.get(variant)
+    if spec is None:
+        raise CloudError('Unknown cloud variant; choose ' + ', '.join(VARIANTS))
+    wrapper = HERE / spec['binary']
+    if not wrapper.is_file():
+        raise CloudError('Variant launcher missing: ' + spec['binary'])
+    try:
+        profile, summary_request, rest = budget_policy.extract_launch(list(spec['args']))
+        reasoning, rest = reasoning_policy.extract(rest)
+        plans = budget_policy.launch_plans(policy, profile)
+        arguments = launch_args(rest, policy, {})
+        report = reasoning_policy.report(policy, reasoning, arguments[3])
+        summary = summary_launch(policy, summary_request) if summary_request is not None else None
+    except (budget_policy.BudgetError, reasoning_policy.ReasoningError) as error:
+        raise CloudError('Variant ' + variant + ': ' + str(error)) from None
+    models = policy['models']
+    if report['requestedLevel'] is not None:
+        # A reasoning instance is only meaningful for eligible models; keep the picker narrow.
+        models = [model for model in policy['models'] if model['id'] in reasoning_policy.ELIGIBLE]
+    return {'spec': spec, 'wrapper': wrapper, 'profile': profile, 'plans': plans,
+            'summary': summary, 'reasoning': report['requestedLevel'], 'models': models}
+
+
+def variant_argument(args):
+    """Parse the optional --variant of register-t3; no other register arguments are accepted."""
+    if not args:
+        return None
+    if len(args) == 2 and args[0] == '--variant':
+        value = args[1]
+    elif len(args) == 1 and args[0].startswith('--variant='):
+        value = args[0].split('=', 1)[1]
+    else:
+        raise CloudError('register-t3 accepts only --variant <name>; run cloud.py variants')
+    if not value:
+        raise CloudError('register-t3 --variant requires a variant name')
+    return value
+
+
+def register_t3(policy, variant=None):
+    """Add (never replace) the baseline or one variant instance; other providers are preserved."""
     validate(policy)
+    instance = INSTANCE
+    display = 'Pi · Ollama Cloud'
+    binary = ROOT / 'local/pi-cloud'
+    models = policy['models']
+    if variant is not None:
+        activation = variant_plan(policy, variant)
+        instance = INSTANCE + '-' + variant
+        display = activation['spec']['display']
+        binary = activation['wrapper']
+        models = activation['models']
     settings = Path.home() / '.t3/userdata/settings.json'
     data = json.loads(settings.read_text())
     backup = Path.home() / '.t3/caches/145-pi-cloud/settings.before-cloud.json'
     if not backup.exists():
         atomic_json(backup, data)
-    data.setdefault('providerInstances', {})[INSTANCE] = {
-        'driver': 'pi', 'displayName': 'Pi · Ollama Cloud', 'enabled': True,
-        'config': {'binaryPath': str(ROOT / 'local/pi-cloud'),
+    data.setdefault('providerInstances', {})[instance] = {
+        'driver': 'pi', 'displayName': display, 'enabled': True,
+        'config': {'binaryPath': str(binary),
                    'customModels': [{'slug': PROVIDER + '/' + m['id'], 'name': 'Ollama Cloud · ' + m['id']}
-                                    for m in policy['models']]}}
+                                    for m in models]}}
     atomic_json(settings, data)
-    print(f'Registered {INSTANCE}; existing providers preserved')
+    print(f'Registered {instance}; existing providers preserved')
 
 
 def smoke(policy):
@@ -475,7 +544,8 @@ def smoke_pi(policy):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('action', choices=['launch', 'refresh', 'list', 'set-default', 'register-t3', 'key-check', 'smoke', 'smoke-pi', 'plan-budget'])
+    parser.add_argument('action', choices=['launch', 'refresh', 'list', 'set-default', 'register-t3', 'variants',
+                                           'key-check', 'smoke', 'smoke-pi', 'plan-budget'])
     args, remainder = parser.parse_known_args()
     try:
         if args.action == 'launch':
@@ -498,8 +568,13 @@ def main():
                 policy['default'] = remainder[0]
                 atomic_json(POLICY, validate(policy))
                 print('Default for new cloud workers: ' + policy['default'])
+            elif args.action == 'variants':
+                for name, spec in VARIANTS.items():
+                    activation = variant_plan(policy, name)
+                    print(f'{name}\t{INSTANCE}-{name}\t{spec["kind"]}\t{activation["wrapper"]}\t'
+                          + ' '.join(spec['args']))
             elif args.action == 'register-t3':
-                register_t3(policy)
+                register_t3(policy, variant_argument(remainder))
             elif args.action == 'smoke':
                 smoke(policy)
             elif args.action == 'smoke-pi':

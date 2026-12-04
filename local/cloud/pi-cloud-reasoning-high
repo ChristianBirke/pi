@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# T3 variant launcher: GPT-OSS 20b startup with explicit high effort. Effort requires an
+# eligible --model at startup (reasoning_policy.report rejects any other startup model).
+set -euo pipefail
+cloud="$(dirname "${BASH_SOURCE[0]}")/cloud.py"
+# T3 probes --version/--help: keep them keyless and identical to the baseline launcher.
+case "${1:-}" in --version|-v|--help|-h) exec python3 "$cloud" launch "$@" ;; esac
+exec python3 "$cloud" launch --model gpt-oss:20b --cloud-reasoning high "$@"

@@ -2,6 +2,8 @@
 
 Use the **Pi · Ollama Cloud** T3 provider instance (`pi-ollama-cloud`). Its Pi sub-provider is `ollama-cloud`, using `openai-completions` at `https://ollama.com/v1`. The default is **deepseek-v4.1-flash**. Codex remains the orchestrator. The original `Pi` instance and `local/pi` remain generic upstream launchers.
 
+Activation of one opt-in per additive T3 instance (profiles, summary, reasoning) is documented in [ACTIVATION.md](ACTIVATION.md); the baseline below is unchanged.
+
 ## Change the model
 
 In T3, select **Pi · Ollama Cloud** and choose a named **Ollama Cloud · …** model in the model picker. Its full ID is, for example, `ollama-cloud/deepseek-v4.1-flash`, `ollama-cloud/glm-5.4`, `ollama-cloud/kimi-k2.7-code`, or `ollama-cloud/gpt-oss:120b`. T3's `default` entry follows the catalog's default on a new launch. A named T3 selection takes precedence over that default. Running workers keep their selected model until changed or restarted.
