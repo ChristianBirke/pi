@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+source "$(dirname "${BASH_SOURCE[0]}")/runtime.sh"
+cd "$pi_root"
+npm ci --ignore-scripts
+npm run build
+"$pi_root/local/pi" --version
+python3 "$pi_root/local/check-rpc.py"

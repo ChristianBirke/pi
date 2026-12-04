@@ -1,0 +1,213 @@
+glm-5.2
+GitHub
+189.1K
+Download
+Models
+Docs
+Pricing
+Sign in
+Download
+Models
+Docs
+Pricing
+Sign in
+glm-5.2
+395K
+Downloads
+Updated
+5 months ago
+GLM-5.2 is Z.ai’s flagship model for the era of long-horizon tasks.
+GLM-5.2 is Z.ai’s flagship model for the era of long-horizon tasks.
+Cancel
+tools
+thinking
+cloud
+Cost
+/1M tokens
+$1.40
+input
+$0.26
+cached
+$4.40
+output
+Context
+976K
+tokens
+Size
+756B
+parameters
+CLI
+cURL
+Python
+JavaScript
+Get API key
+Documentation
+Documentation
+ollama run glm-5.2:cloud
+curl https://ollama.com/api/chat \
+  -H "Authorization: Bearer $OLLAMA_API_KEY" \
+  -d '{
+    "model": "glm-5.2",
+    "messages": [{"role": "user", "content": "Hello!"}]
+  }'
+import
+os
+from
+ollama
+import
+Client
+
+client = Client(
+    host=
+'https://ollama.com'
+,
+    headers={
+'Authorization'
+:
+'Bearer '
++ os.environ[
+'OLLAMA_API_KEY'
+]},
+)
+
+response = client.chat(
+    model=
+'glm-5.2'
+,
+    messages=[{
+'role'
+:
+'user'
+,
+'content'
+:
+'Hello!'
+}],
+)
+print
+(response.message.content)
+import
+{ Ollama }
+from
+'ollama'
+const
+ollama =
+new
+Ollama({
+  host:
+'https://ollama.com'
+,
+  headers: { Authorization:
+'Bearer '
++ process.env.OLLAMA_API_KEY },
+})
+const
+response =
+await
+ollama.chat({
+  model:
+'glm-5.2'
+,
+  messages: [{role:
+'user'
+, content:
+'Hello!'
+}],
+})
+console.log(response.message.content)
+Applications
+Claude Code
+ollama launch claude --model glm-5.2:cloud
+OpenCode
+ollama launch opencode --model glm-5.2:cloud
+Hermes Agent
+ollama launch hermes --model glm-5.2:cloud
+OpenClaw
+ollama launch openclaw --model glm-5.2:cloud
+Models
+View all →
+Name
+1 model
+Size / Usage
+Context
+Input
+glm-5.2:cloud
+- · 976K context window · Text · 5 months ago
+glm-5.2:cloud
+-
+976K
+Text
+Readme
+GLM-5.2 is Z.ai’s flagship model for the era of long-horizon tasks.
+With a truly usable 1M-token context window, it can handle project-level engineering context, execute long-running tasks more reliably, follow engineering standards more consistently, and complete the full development workflow from requirements to multi-platform deployment in a single task.
+What’s new
+Solid 1M context
+: A 1M-token context that stably sustains long-horizon work, not just accepts more tokens.
+Advanced coding with flexible effort
+: Stronger coding capabilities with multiple thinking effort levels (High and Max) to balance performance against latency and compute.
+Pure open
+: An MIT open-source license — technical access without borders.
+Built for long-horizon tasks
+Supporting long-horizon tasks starts with making long context engineering-usable: the model must maintain quality across long, messy coding-agent trajectories, not just accept more tokens. A 1M context is easy to claim but much harder to keep reliable under real engineering pressure. To this end, Z.AI substantially expanded 1M-context training for coding-agent scenarios — large-scale implementation, automated research, performance optimization, and complex debugging — producing a long-context system that is both wide in scope and solid in execution.
+This shows up on three long-horizon coding benchmarks. On
+FrontierSWE
+, which measures whether an agent can complete open-ended technical projects at the scale of hours to tens of hours, GLM-5.2 trails Opus 4.8 by only 1% while edging out GPT-5.5 by 1% and Opus 4.7 by 11%. On
+PostTrainBench
+, where each agent is given an H100 GPU and judged by how much it improves small models through post-training, GLM-5.2 outperforms both Opus 4.7 and GPT-5.5, ranking second only to Opus 4.8. On
+SWE-Marathon
+, an ultra-long-horizon benchmark covering tasks like building compilers, optimizing kernels, and developing production-grade services, GLM-5.2 trails Opus 4.8 by 13% while remaining second only to the Opus series. Across all three, GLM-5.2 is the highest-ranked open-source model.
+Stronger coding
+On standard coding benchmarks, GLM-5.2 is the strongest open-source model, improving on GLM-5.1 by a wide margin: 81.0 vs. 62.0 on Terminal-Bench 2.1 and 62.1 vs. 58.4 on SWE-bench Pro. It also closes much of the gap to the closed-source frontier — on Terminal-Bench 2.1 (81.0) it lands within a few points of Claude Opus 4.8 (85.0) — while staying ahead of Gemini 3.1 Pro.
+GLM-5.2 also introduces
+effort level control
+, letting users explicitly balance capability against speed and cost. At comparable token budgets, GLM-5.2 delivers substantially stronger agentic coding than GLM-5.1, with capability roughly positioned between Claude Opus 4.7 and Claude Opus 4.8 under similar token consumption. The
+Max
+effort level allocates additional computation when higher performance is needed on challenging tasks.
+Full benchmark table
+Write
+Preview
+<img src="/assets/library/glm-4.7-flash/8e1f3c2e-cfb1-4516-a57c-312b7daac14a" width="128" />
+
+GLM-5.2 is Z.ai’s flagship model for the era of long-horizon tasks. 
+
+With a truly usable 1M-token context window, it can handle project-level engineering context, execute long-running tasks more reliably, follow engineering standards more consistently, and complete the full development workflow from requirements to multi-platform deployment in a single task.
+
+![image.png](/assets/library/glm-5.2/809da2e1-fa76-44e8-ae8b-c7730ebc90a3)
+
+## What's new
+
+- **Solid 1M context**: A 1M-token context that stably sustains long-horizon work, not just accepts more tokens.
+- **Advanced coding with flexible effort**: Stronger coding capabilities with multiple thinking effort levels (High and Max) to balance performance against latency and compute.
+- **Pure open**: An MIT open-source license — technical access without borders.
+
+![](/assets/library/glm-5.2/cb6fe6bd-5976-4140-9bf1-ed9d803dfb94)
+
+## Built for long-horizon tasks
+
+Supporting long-horizon tasks starts with making long context engineering-usable: the model must maintain quality across long, messy coding-agent trajectories, not just accept more tokens. A 1M context is easy to claim but much harder to keep reliable under real engineering pressure. To this end, Z.AI substantially expanded 1M-context training for coding-agent scenarios — large-scale implementation, automated research, performance optimization, and complex debugging — producing a long-context system that is both wide in scope and solid in execution.
+
+This shows up on three long-horizon coding benchmarks. On **FrontierSWE**, which measures whether an agent can complete open-ended technical projects at the scale of hours to tens of hours, GLM-5.2 trails Opus 4.8 by only 1% while edging out GPT-5.5 by 1% and Opus 4.7 by 11%. On **PostTrainBench**, where each agent is given an H100 GPU and judged by how much it improves small models through post-training, GLM-5.2 outperforms both Opus 4.7 and GPT-5.5, ranking second only to Opus 4.8. On **SWE-Marathon**, an ultra-long-horizon benchmark covering tasks like building compilers, optimizing kernels, and developing production-grade services, GLM-5.2 trails Opus 4.8 by 13% while remaining second only to the Opus series. Across all three, GLM-5.2 is the highest-ranked open-source model.
+
+## Stronger coding
+
+![image.png](/assets/library/glm-5.2/4e7adf9f-73bf-4f38-a9e4-029f7687012e)
+
+On standard coding benchmarks, GLM-5.2 is the strongest open-source model, improving on GLM-5.1 by a wide margin: 81.0 vs. 62.0 on Terminal-Bench 2.1 and 62.1 vs. 58.4 on SWE-bench Pro. It also closes much of the gap to the closed-source frontier — on Terminal-Bench 2.1 (81.0) it lands within a few points of Claude Opus 4.8 (85.0) — while staying ahead of Gemini 3.1 Pro.
+
+GLM-5.2 also introduces **effort level control**, letting users explicitly balance capability against speed and cost. At comparable token budgets, GLM-5.2 delivers substantially stronger agentic coding than GLM-5.1, with capability roughly positioned between Claude Opus 4.7 and Claude Opus 4.8 under similar token consumption. The **Max** effort level allocates additional computation when higher performance is needed on challenging tasks.
+
+## Full benchmark table 
+
+![full benchmark](/assets/library/glm-5.2/dfa7da24-c77b-414b-8d2e-b288e014e265)
+Paste, drop or click to upload images (.png, .jpeg, .jpg, .svg, .gif)
+© 2026 Ollama
+Blog
+Docs
+GitHub
+Discord
+X (Twitter)
+Support
+Meetups
+Careers
+Privacy
+Terms

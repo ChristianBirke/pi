@@ -1,0 +1,49 @@
+# Ollama Cloud context limits
+
+Verified: 2026-12-04T10:11:24.700298+00:00. All old context values were 65,536 tokens.
+
+| Model | Old context | New context | Exact config source | Manifest |
+| --- | ---: | ---: | --- | --- |
+| beam | 65,536 | 1,048,576 | [context_length](https://registry.ollama.ai/v2/library/beam/blobs/sha256:54ada1eb5e4ca79fb895e69b6d945657e88e9d77918a0b6863a87b69ab1aa9e6) | [cloud manifest](https://registry.ollama.ai/v2/library/beam/manifests/cloud) |
+| deepseek-v4-pro:0813 | 65,536 | 1,048,576 | [context_length](https://registry.ollama.ai/v2/library/deepseek-v4-pro/blobs/sha256:ecb497165d73b0caaf3752ff933f17749a150e89c8715555ab345b479feeba96) | [cloud manifest](https://registry.ollama.ai/v2/library/deepseek-v4-pro/manifests/0813-cloud) |
+| deepseek-v4.1-flash | 65,536 | 1,048,576 | [context_length](https://registry.ollama.ai/v2/library/deepseek-v4.1-flash/blobs/sha256:59e7a5e66b31901d6b949f68d965e2964be790c18b251e7299ef259751ae67e2) | [cloud manifest](https://registry.ollama.ai/v2/library/deepseek-v4.1-flash/manifests/cloud) |
+| deepseek-v4.1-flash:1017 | 65,536 | 1,048,576 | [context_length](https://registry.ollama.ai/v2/library/deepseek-v4.1-flash/blobs/sha256:59e7a5e66b31901d6b949f68d965e2964be790c18b251e7299ef259751ae67e2) | [cloud manifest](https://registry.ollama.ai/v2/library/deepseek-v4.1-flash/manifests/1017-cloud) |
+| ergo | 65,536 | 1,048,576 | [context_length](https://registry.ollama.ai/v2/library/ergo/blobs/sha256:0291ce8597ece0c7bbb6ca2780fcdabbee233dbcc9600b19758778caa04d1262) | [cloud manifest](https://registry.ollama.ai/v2/library/ergo/manifests/cloud) |
+| gemma4:31b | 65,536 | 262,144 | [context_length](https://registry.ollama.ai/v2/library/gemma4/blobs/sha256:b69d70e2f82294a6156922e0598c4a27e28b810c4c5eb67da19f43a9299193c7) | [cloud manifest](https://registry.ollama.ai/v2/library/gemma4/manifests/31b-cloud) |
+| glm-5.2 | 65,536 | 1,048,576 | [context_length](https://registry.ollama.ai/v2/library/glm-5.2/blobs/sha256:784a49461fd8d64e6562d72f44fc31e5fa87ff020b99446ea58f793b7b53245d) | [cloud manifest](https://registry.ollama.ai/v2/library/glm-5.2/manifests/cloud) |
+| glm-5.3 | 65,536 | 1,048,576 | [context_length](https://registry.ollama.ai/v2/library/glm-5.3/blobs/sha256:a010b879d3ae27da8d6c10f5e8cb9dda5b1b1e4f94f9d7353469c0d55e0877a0) | [cloud manifest](https://registry.ollama.ai/v2/library/glm-5.3/manifests/cloud) |
+| glm-5.3-flash | 65,536 | 1,048,576 | [context_length](https://registry.ollama.ai/v2/library/glm-5.3-flash/blobs/sha256:f44f41395572aefb66f407f3f47426c307801f0578986a6044ee277da82be2a8) | [cloud manifest](https://registry.ollama.ai/v2/library/glm-5.3-flash/manifests/cloud) |
+| glm-5.4 | 65,536 | 1,048,576 | [context_length](https://registry.ollama.ai/v2/library/glm-5.4/blobs/sha256:c928addf866ee7382e1031de6347496c25b849b86defbd91218b75ea98954916) | [cloud manifest](https://registry.ollama.ai/v2/library/glm-5.4/manifests/cloud) |
+| gpt-oss:120b | 65,536 | 131,072 | [context_length](https://registry.ollama.ai/v2/library/gpt-oss/blobs/sha256:dad8bd034e571c7856a11969a6a9d59a0b8a10a13a39b9f5899b308165d6ddb7) | [cloud manifest](https://registry.ollama.ai/v2/library/gpt-oss/manifests/120b-cloud) |
+| gpt-oss:20b | 65,536 | 131,072 | [context_length](https://registry.ollama.ai/v2/library/gpt-oss/blobs/sha256:1f04c2b2679d89bc42414b8a51376a78a70970260d6b27ca65f4e8ab899da158) | [cloud manifest](https://registry.ollama.ai/v2/library/gpt-oss/manifests/20b-cloud) |
+| hy4 | 65,536 | 1,048,576 | [context_length](https://registry.ollama.ai/v2/library/hy4/blobs/sha256:76d38435922a93085377992cec7d14f8072fce15bdbe671876ebc71aebf233f2) | [cloud manifest](https://registry.ollama.ai/v2/library/hy4/manifests/cloud) |
+| inkling-2-small | 65,536 | 1,048,576 | [context_length](https://registry.ollama.ai/v2/library/inkling-2-small/blobs/sha256:f7a06df13d4aa70386d5a3c20b76e72212c1116339131a1299c0e171f409d341) | [cloud manifest](https://registry.ollama.ai/v2/library/inkling-2-small/manifests/cloud) |
+| kimi-k2.6 | 65,536 | 262,144 | [context_length](https://registry.ollama.ai/v2/library/kimi-k2.6/blobs/sha256:9ed8ad7299718f198bd9dc8c133c258805455cabba5031ead61eacd0111f41fb) | [cloud manifest](https://registry.ollama.ai/v2/library/kimi-k2.6/manifests/cloud) |
+| kimi-k2.7-code | 65,536 | 262,144 | [context_length](https://registry.ollama.ai/v2/library/kimi-k2.7-code/blobs/sha256:d37d1e4e3542bed3592f75b9677dcb8d2a31ecf5041b7cea89d0fc4600984fb5) | [cloud manifest](https://registry.ollama.ai/v2/library/kimi-k2.7-code/manifests/cloud) |
+| kimi-k3 | 65,536 | 1,048,576 | [context_length](https://registry.ollama.ai/v2/library/kimi-k3/blobs/sha256:717e619d909ba685a830ad18585c04b0c75f96c1544825089636f803430e6776) | [cloud manifest](https://registry.ollama.ai/v2/library/kimi-k3/manifests/cloud) |
+| kimi-k3.1-pro | 65,536 | 1,048,576 | [context_length](https://registry.ollama.ai/v2/library/kimi-k3.1-pro/blobs/sha256:b1f6d3932cddb9285d76f8c4bb88e0d24fa61c56cf0fc98852ef14ea1d52c224) | [cloud manifest](https://registry.ollama.ai/v2/library/kimi-k3.1-pro/manifests/cloud) |
+| mimo-v2.6-flash | 65,536 | 1,048,576 | [context_length](https://registry.ollama.ai/v2/library/mimo-v2.6-flash/blobs/sha256:fd81276a634e2751c7f80357bc82dea14247a37a0b56876ffb272f476eff640d) | [cloud manifest](https://registry.ollama.ai/v2/library/mimo-v2.6-flash/manifests/cloud) |
+| mimo-v2.6-pro | 65,536 | 1,048,576 | [context_length](https://registry.ollama.ai/v2/library/mimo-v2.6-pro/blobs/sha256:ed79a8fe708ffde0fcf745d3cc3588f175cfa4a98bbe67d7e8d70b5ed03e1701) | [cloud manifest](https://registry.ollama.ai/v2/library/mimo-v2.6-pro/manifests/cloud) |
+| minimax-m3 | 65,536 | 512,000 | [context_length](https://registry.ollama.ai/v2/library/minimax-m3/blobs/sha256:5e095ca8737f01a76c76ac7ddb906e672a1dddbdcfbcadac594196d046184941) | [cloud manifest](https://registry.ollama.ai/v2/library/minimax-m3/manifests/cloud) |
+| minimax-m3.1-flash | 65,536 | 1,000,000 | [context_length](https://registry.ollama.ai/v2/library/minimax-m3.1-flash/blobs/sha256:3f0ecbb4f844956d417d41169eca329cd78a77124bd96be20ddd3b953fc8f53c) | [cloud manifest](https://registry.ollama.ai/v2/library/minimax-m3.1-flash/manifests/cloud) |
+| mistral-large-4 | 65,536 | 1,048,576 | [context_length](https://registry.ollama.ai/v2/library/mistral-large-4/blobs/sha256:e687409444e50659e8f0f2a6a671b4bf7989a58b9e2ab016952a5dc93179416e) | [cloud manifest](https://registry.ollama.ai/v2/library/mistral-large-4/manifests/cloud) |
+| muse-spark-open | 65,536 | 1,048,576 | [context_length](https://registry.ollama.ai/v2/library/muse-spark-open/blobs/sha256:eb816ac4f8f62bab68c785c31f8eaed24df7cf720b9d00df7df55f812caeedda) | [cloud manifest](https://registry.ollama.ai/v2/library/muse-spark-open/manifests/cloud) |
+| nemotron-3-super | 65,536 | 262,144 | [context_length](https://registry.ollama.ai/v2/library/nemotron-3-super/blobs/sha256:92024f171a62bb527846d0aba040446f887b14d7578ffb54c5c2255959bb817a) | [cloud manifest](https://registry.ollama.ai/v2/library/nemotron-3-super/manifests/cloud) |
+| nemotron-3-ultra | 65,536 | 262,144 | [context_length](https://registry.ollama.ai/v2/library/nemotron-3-ultra/blobs/sha256:9e6b331693705a653f96fd81d35f03e4a70949a0b32b57d0d98aa7cd31aa3d47) | [cloud manifest](https://registry.ollama.ai/v2/library/nemotron-3-ultra/manifests/cloud) |
+
+These are Ollama's served cloud registry limits. Cloud tags are used only for metadata lookup; inference keeps the original hosted IDs at https://ollama.com/v1. Registry aliases can resolve to a dated remote_model. The saved immutable config URLs identify the exact evidence rather than rounded web-page labels.
+
+## Application and scope
+
+Applied to future Pi processes through cloud.py pi_config(). No T3 settings, existing process configuration, model selection, or StudioPilot files were changed. T3 picker registrations carry only IDs/names; the session adapter reads contextWindow from Pi RPC. No register-t3 or restart was run. Existing processes retain their private startup snapshot, even if reused for another session. To use updated limits immediately in a standalone new process, run ./local/pi-cloud from this project. For existing T3 workers, wait until work finishes, then restart T3 normally before resuming; there is no verified safe per-worker reload command.
+
+At this context-update checkpoint, output was capped at 8,192 tokens. The subsequent output-policy update superseded that cap: current baseline allowances are 65,536 for Nemotron Super/Ultra and 131,072 for the other models. These are accepted request allowances, not measured generation maxima; see [OUTPUT-LIMITS.md](OUTPUT-LIMITS.md). Explicit fresh-process profiles and remaining staged work are documented in [BUDGET-POLICY.md](BUDGET-POLICY.md). Full-context inference was not measured for every model. Historical probes accepted 110,722 input tokens on gpt-oss:20b and rejected an over-limit prompt with an explicit context error; this does not prove overflow behavior for every model.
+
+## Files and validation
+
+Modified cloud.py, catalog.json, test_cloud.py, check-rpc.py, README.md, VALIDATION.md; added this report. Original copies are under backups/context-limits-20261204/. No tracked upstream files changed; no commit.
+
+Historical validation at the context-update checkpoint: 15 offline tests passed. A separate real Pi RPC process exposed all 26 exact contextWindow values and the then-unchanged 8,192 output cap, correct cloud endpoint/default, and hosted switching/rejection. RPC checks made no inference requests and switched only the disposable validation process.
+
+npm run check passed with Node v25.2.1 using PATH=/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin. The first run used Node v20.19.4 and failed because node:sqlite was not recognized as built-in. Existing npm warnings about min-release-age and min-release-age-exclude remain; no dependencies/configuration were changed.
+

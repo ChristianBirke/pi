@@ -1,0 +1,177 @@
+kimi-k3
+GitHub
+189.1K
+Download
+Models
+Docs
+Pricing
+Sign in
+Download
+Models
+Docs
+Pricing
+Sign in
+kimi-k3
+132.1K
+Downloads
+Updated
+4 months ago
+Kimi K3 is an open-weight, native multimodal agentic model and our most capable model to date.
+Kimi K3 is an open-weight, native multimodal agentic model and our most capable model to date.
+Cancel
+vision
+tools
+thinking
+cloud
+Cost
+/1M tokens
+$3.00
+input
+$0.30
+cached
+$15.00
+output
+Context
+1M
+tokens
+Size
+2.81T
+parameters
+CLI
+cURL
+Python
+JavaScript
+Get API key
+Documentation
+Documentation
+ollama run kimi-k3:cloud
+curl https://ollama.com/api/chat \
+  -H "Authorization: Bearer $OLLAMA_API_KEY" \
+  -d '{
+    "model": "kimi-k3",
+    "messages": [{"role": "user", "content": "Hello!"}]
+  }'
+import
+os
+from
+ollama
+import
+Client
+
+client = Client(
+    host=
+'https://ollama.com'
+,
+    headers={
+'Authorization'
+:
+'Bearer '
++ os.environ[
+'OLLAMA_API_KEY'
+]},
+)
+
+response = client.chat(
+    model=
+'kimi-k3'
+,
+    messages=[{
+'role'
+:
+'user'
+,
+'content'
+:
+'Hello!'
+}],
+)
+print
+(response.message.content)
+import
+{ Ollama }
+from
+'ollama'
+const
+ollama =
+new
+Ollama({
+  host:
+'https://ollama.com'
+,
+  headers: { Authorization:
+'Bearer '
++ process.env.OLLAMA_API_KEY },
+})
+const
+response =
+await
+ollama.chat({
+  model:
+'kimi-k3'
+,
+  messages: [{role:
+'user'
+, content:
+'Hello!'
+}],
+})
+console.log(response.message.content)
+Applications
+Claude Code
+ollama launch claude --model kimi-k3:cloud
+OpenCode
+ollama launch opencode --model kimi-k3:cloud
+Hermes Agent
+ollama launch hermes --model kimi-k3:cloud
+OpenClaw
+ollama launch openclaw --model kimi-k3:cloud
+Models
+View all →
+Name
+1 model
+Size / Usage
+Context
+Input
+kimi-k3:cloud
+- · 1M context window · Text, Image · 4 months ago
+kimi-k3:cloud
+-
+1M
+Text, Image
+Readme
+Kimi K3 is an open-weight, native multimodal agentic model and our most capable model to date. It is a 2.8T-parameter model built on Kimi Delta Attention (KDA) and Attention Residuals (AttnRes), with native vision capabilities and a 1-million-token context window. It is the world’s first open 3T-class model, designed for frontier intelligence across long-horizon coding, knowledge work, and reasoning.
+Key Features
+New Architecture
+: Kimi K3 is built on Kimi Delta Attention (KDA) and Attention Residuals (AttnRes), and scales up MoE sparsity with a Stable LatentMoE framework that activates 16 out of 896 experts — yielding an approximate 2.5× improvement in overall scaling efficiency over Kimi K2.
+Long-Horizon Coding
+: Operating with minimal human oversight, Kimi K3 sustains long engineering sessions, navigates massive repositories, and orchestrates terminal tools — from GPU kernel optimization and compiler development to vision-in-the-loop game dev, CAD, and even chip design.
+Agentic Knowledge Work
+: Kimi K3 advances end-to-end knowledge work, producing deep research with interactive visualizations, widgets and dashboards, and motion design and video editing, powered by its native multimodal architecture.
+Native Multimodality & Long Context
+: Kimi K3 understands text, images, and video within the same model, and supports a 1-million-token context window.
+Open Frontier Weights
+: We release the full Kimi K3 model weights under the Kimi K3 License, making frontier intelligence openly available for research, deployment, and further innovation.
+Write
+Preview
+<img src="/assets/library/kimi-k3/c63dc3d9-5214-4b0c-a56b-643fcba3319d" width="240" />
+
+Kimi K3 is an open-weight, native multimodal agentic model and our most capable model to date. It is a 2.8T-parameter model built on Kimi Delta Attention (KDA) and Attention Residuals (AttnRes), with native vision capabilities and a 1-million-token context window. It is the world's first open 3T-class model, designed for frontier intelligence across long-horizon coding, knowledge work, and reasoning.
+
+### Key Features
+- **New Architecture**: Kimi K3 is built on Kimi Delta Attention (KDA) and Attention Residuals (AttnRes), and scales up MoE sparsity with a Stable LatentMoE framework that activates 16 out of 896 experts — yielding an approximate 2.5× improvement in overall scaling efficiency over Kimi K2.
+- **Long-Horizon Coding**: Operating with minimal human oversight, Kimi K3 sustains long engineering sessions, navigates massive repositories, and orchestrates terminal tools — from GPU kernel optimization and compiler development to vision-in-the-loop game dev, CAD, and even chip design.
+- **Agentic Knowledge Work**: Kimi K3 advances end-to-end knowledge work, producing deep research with interactive visualizations, widgets and dashboards, and motion design and video editing, powered by its native multimodal architecture.
+- **Native Multimodality & Long Context**: Kimi K3 understands text, images, and video within the same model, and supports a 1-million-token context window.
+- **Open Frontier Weights**: We release the full Kimi K3 model weights under the Kimi K3 License, making frontier intelligence openly available for research, deployment, and further innovation.
+Paste, drop or click to upload images (.png, .jpeg, .jpg, .svg, .gif)
+© 2026 Ollama
+Blog
+Docs
+GitHub
+Discord
+X (Twitter)
+Support
+Meetups
+Careers
+Privacy
+Terms

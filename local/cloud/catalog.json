@@ -1,0 +1,415 @@
+{
+  "endpoint": "https://ollama.com/v1",
+  "source": "https://ollama.com/api/tags",
+  "checkedAt": "2026-12-04T10:11:24.700298+00:00",
+  "default": "deepseek-v4.1-flash",
+  "models": [
+    {
+      "id": "ergo",
+      "capabilities": [
+        "completion",
+        "thinking",
+        "tools"
+      ],
+      "contextWindow": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/ergo/blobs/sha256:0291ce8597ece0c7bbb6ca2780fcdabbee233dbcc9600b19758778caa04d1262",
+      "contextManifest": "https://registry.ollama.ai/v2/library/ergo/manifests/cloud",
+      "maxTokens": 131072,
+      "servedMaxTokens": 131072,
+      "outputSource": "https://ollama.com/v1/chat/completions",
+      "outputCheckedAt": "2026-12-04T10:17:10.931096+00:00"
+    },
+    {
+      "id": "kimi-k3",
+      "capabilities": [
+        "vision",
+        "thinking",
+        "completion",
+        "tools"
+      ],
+      "contextWindow": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/kimi-k3/blobs/sha256:717e619d909ba685a830ad18585c04b0c75f96c1544825089636f803430e6776",
+      "contextManifest": "https://registry.ollama.ai/v2/library/kimi-k3/manifests/cloud",
+      "maxTokens": 131072,
+      "servedMaxTokens": 1048576,
+      "outputSource": "https://ollama.com/v1/chat/completions",
+      "outputCheckedAt": "2026-12-04T10:17:10.931096+00:00"
+    },
+    {
+      "id": "deepseek-v4.1-flash",
+      "capabilities": [
+        "completion",
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "contextWindow": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/deepseek-v4.1-flash/blobs/sha256:59e7a5e66b31901d6b949f68d965e2964be790c18b251e7299ef259751ae67e2",
+      "contextManifest": "https://registry.ollama.ai/v2/library/deepseek-v4.1-flash/manifests/cloud",
+      "maxTokens": 131072,
+      "servedMaxTokens": 393216,
+      "outputSource": "https://ollama.com/v1/chat/completions",
+      "outputCheckedAt": "2026-12-04T10:17:10.931096+00:00"
+    },
+    {
+      "id": "nemotron-3-ultra",
+      "capabilities": [
+        "completion",
+        "thinking",
+        "tools"
+      ],
+      "contextWindow": 262144,
+      "contextSource": "https://registry.ollama.ai/v2/library/nemotron-3-ultra/blobs/sha256:9e6b331693705a653f96fd81d35f03e4a70949a0b32b57d0d98aa7cd31aa3d47",
+      "contextManifest": "https://registry.ollama.ai/v2/library/nemotron-3-ultra/manifests/cloud",
+      "maxTokens": 65536,
+      "servedMaxTokens": 65536,
+      "outputSource": "https://ollama.com/v1/chat/completions",
+      "outputCheckedAt": "2026-12-04T10:17:10.931096+00:00"
+    },
+    {
+      "id": "glm-5.2",
+      "capabilities": [
+        "thinking",
+        "completion",
+        "tools"
+      ],
+      "contextWindow": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/glm-5.2/blobs/sha256:784a49461fd8d64e6562d72f44fc31e5fa87ff020b99446ea58f793b7b53245d",
+      "contextManifest": "https://registry.ollama.ai/v2/library/glm-5.2/manifests/cloud",
+      "maxTokens": 131072,
+      "servedMaxTokens": 131072,
+      "outputSource": "https://ollama.com/v1/chat/completions",
+      "outputCheckedAt": "2026-12-04T10:17:10.931096+00:00"
+    },
+    {
+      "id": "mistral-large-4",
+      "capabilities": [
+        "completion",
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "contextWindow": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/mistral-large-4/blobs/sha256:e687409444e50659e8f0f2a6a671b4bf7989a58b9e2ab016952a5dc93179416e",
+      "contextManifest": "https://registry.ollama.ai/v2/library/mistral-large-4/manifests/cloud",
+      "maxTokens": 131072,
+      "servedMaxTokens": 262144,
+      "outputSource": "https://ollama.com/v1/chat/completions",
+      "outputCheckedAt": "2026-12-04T10:17:10.931096+00:00"
+    },
+    {
+      "id": "beam",
+      "capabilities": [
+        "completion",
+        "thinking",
+        "tools"
+      ],
+      "contextWindow": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/beam/blobs/sha256:54ada1eb5e4ca79fb895e69b6d945657e88e9d77918a0b6863a87b69ab1aa9e6",
+      "contextManifest": "https://registry.ollama.ai/v2/library/beam/manifests/cloud",
+      "maxTokens": 131072,
+      "servedMaxTokens": 131072,
+      "outputSource": "https://ollama.com/v1/chat/completions",
+      "outputCheckedAt": "2026-12-04T10:17:10.931096+00:00"
+    },
+    {
+      "id": "mimo-v2.6-pro",
+      "capabilities": [
+        "completion",
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "contextWindow": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/mimo-v2.6-pro/blobs/sha256:ed79a8fe708ffde0fcf745d3cc3588f175cfa4a98bbe67d7e8d70b5ed03e1701",
+      "contextManifest": "https://registry.ollama.ai/v2/library/mimo-v2.6-pro/manifests/cloud",
+      "maxTokens": 131072,
+      "servedMaxTokens": 131072,
+      "outputSource": "https://ollama.com/v1/chat/completions",
+      "outputCheckedAt": "2026-12-04T10:17:10.931096+00:00"
+    },
+    {
+      "id": "minimax-m3.1-flash",
+      "capabilities": [
+        "completion",
+        "tools",
+        "thinking",
+        "vision"
+      ],
+      "contextWindow": 1000000,
+      "contextSource": "https://registry.ollama.ai/v2/library/minimax-m3.1-flash/blobs/sha256:3f0ecbb4f844956d417d41169eca329cd78a77124bd96be20ddd3b953fc8f53c",
+      "contextManifest": "https://registry.ollama.ai/v2/library/minimax-m3.1-flash/manifests/cloud",
+      "maxTokens": 131072,
+      "servedMaxTokens": 524288,
+      "outputSource": "https://ollama.com/v1/chat/completions",
+      "outputCheckedAt": "2026-12-04T10:17:10.931096+00:00"
+    },
+    {
+      "id": "kimi-k2.6",
+      "capabilities": [
+        "vision",
+        "thinking",
+        "completion",
+        "tools"
+      ],
+      "contextWindow": 262144,
+      "contextSource": "https://registry.ollama.ai/v2/library/kimi-k2.6/blobs/sha256:9ed8ad7299718f198bd9dc8c133c258805455cabba5031ead61eacd0111f41fb",
+      "contextManifest": "https://registry.ollama.ai/v2/library/kimi-k2.6/manifests/cloud",
+      "maxTokens": 131072,
+      "servedMaxTokens": 262144,
+      "outputSource": "https://ollama.com/v1/chat/completions",
+      "outputCheckedAt": "2026-12-04T10:17:10.931096+00:00"
+    },
+    {
+      "id": "kimi-k2.7-code",
+      "capabilities": [
+        "vision",
+        "thinking",
+        "completion",
+        "tools"
+      ],
+      "contextWindow": 262144,
+      "contextSource": "https://registry.ollama.ai/v2/library/kimi-k2.7-code/blobs/sha256:d37d1e4e3542bed3592f75b9677dcb8d2a31ecf5041b7cea89d0fc4600984fb5",
+      "contextManifest": "https://registry.ollama.ai/v2/library/kimi-k2.7-code/manifests/cloud",
+      "maxTokens": 131072,
+      "servedMaxTokens": 262144,
+      "outputSource": "https://ollama.com/v1/chat/completions",
+      "outputCheckedAt": "2026-12-04T10:17:10.931096+00:00"
+    },
+    {
+      "id": "glm-5.3",
+      "capabilities": [
+        "completion",
+        "thinking",
+        "tools"
+      ],
+      "contextWindow": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/glm-5.3/blobs/sha256:a010b879d3ae27da8d6c10f5e8cb9dda5b1b1e4f94f9d7353469c0d55e0877a0",
+      "contextManifest": "https://registry.ollama.ai/v2/library/glm-5.3/manifests/cloud",
+      "maxTokens": 131072,
+      "servedMaxTokens": 1048576,
+      "outputSource": "https://ollama.com/v1/chat/completions",
+      "outputCheckedAt": "2026-12-04T10:17:10.931096+00:00"
+    },
+    {
+      "id": "muse-spark-open",
+      "capabilities": [
+        "completion",
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "contextWindow": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/muse-spark-open/blobs/sha256:eb816ac4f8f62bab68c785c31f8eaed24df7cf720b9d00df7df55f812caeedda",
+      "contextManifest": "https://registry.ollama.ai/v2/library/muse-spark-open/manifests/cloud",
+      "maxTokens": 131072,
+      "servedMaxTokens": 1048576,
+      "outputSource": "https://ollama.com/v1/chat/completions",
+      "outputCheckedAt": "2026-12-04T10:17:10.931096+00:00"
+    },
+    {
+      "id": "minimax-m3",
+      "capabilities": [
+        "completion",
+        "tools",
+        "thinking",
+        "vision"
+      ],
+      "contextWindow": 512000,
+      "contextSource": "https://registry.ollama.ai/v2/library/minimax-m3/blobs/sha256:5e095ca8737f01a76c76ac7ddb906e672a1dddbdcfbcadac594196d046184941",
+      "contextManifest": "https://registry.ollama.ai/v2/library/minimax-m3/manifests/cloud",
+      "maxTokens": 131072,
+      "servedMaxTokens": 131072,
+      "outputSource": "https://ollama.com/v1/chat/completions",
+      "outputCheckedAt": "2026-12-04T10:17:10.931096+00:00"
+    },
+    {
+      "id": "gemma4:31b",
+      "capabilities": [
+        "completion",
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "contextWindow": 262144,
+      "contextSource": "https://registry.ollama.ai/v2/library/gemma4/blobs/sha256:b69d70e2f82294a6156922e0598c4a27e28b810c4c5eb67da19f43a9299193c7",
+      "contextManifest": "https://registry.ollama.ai/v2/library/gemma4/manifests/31b-cloud",
+      "maxTokens": 131072,
+      "servedMaxTokens": 262144,
+      "outputSource": "https://ollama.com/v1/chat/completions",
+      "outputCheckedAt": "2026-12-04T10:17:10.931096+00:00"
+    },
+    {
+      "id": "nemotron-3-super",
+      "capabilities": [
+        "completion",
+        "thinking",
+        "tools"
+      ],
+      "contextWindow": 262144,
+      "contextSource": "https://registry.ollama.ai/v2/library/nemotron-3-super/blobs/sha256:92024f171a62bb527846d0aba040446f887b14d7578ffb54c5c2255959bb817a",
+      "contextManifest": "https://registry.ollama.ai/v2/library/nemotron-3-super/manifests/cloud",
+      "maxTokens": 65536,
+      "servedMaxTokens": 65536,
+      "outputSource": "https://ollama.com/v1/chat/completions",
+      "outputCheckedAt": "2026-12-04T10:17:10.931096+00:00"
+    },
+    {
+      "id": "glm-5.4",
+      "capabilities": [
+        "completion",
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "contextWindow": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/glm-5.4/blobs/sha256:c928addf866ee7382e1031de6347496c25b849b86defbd91218b75ea98954916",
+      "contextManifest": "https://registry.ollama.ai/v2/library/glm-5.4/manifests/cloud",
+      "maxTokens": 131072,
+      "servedMaxTokens": 1048576,
+      "outputSource": "https://ollama.com/v1/chat/completions",
+      "outputCheckedAt": "2026-12-04T10:17:10.931096+00:00"
+    },
+    {
+      "id": "deepseek-v4-pro:0813",
+      "capabilities": [
+        "completion",
+        "tools",
+        "thinking"
+      ],
+      "contextWindow": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/deepseek-v4-pro/blobs/sha256:ecb497165d73b0caaf3752ff933f17749a150e89c8715555ab345b479feeba96",
+      "contextManifest": "https://registry.ollama.ai/v2/library/deepseek-v4-pro/manifests/0813-cloud",
+      "maxTokens": 131072,
+      "servedMaxTokens": 393216,
+      "outputSource": "https://ollama.com/v1/chat/completions",
+      "outputCheckedAt": "2026-12-04T10:17:10.931096+00:00"
+    },
+    {
+      "id": "deepseek-v4.1-flash:1017",
+      "capabilities": [
+        "completion",
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "contextWindow": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/deepseek-v4.1-flash/blobs/sha256:59e7a5e66b31901d6b949f68d965e2964be790c18b251e7299ef259751ae67e2",
+      "contextManifest": "https://registry.ollama.ai/v2/library/deepseek-v4.1-flash/manifests/1017-cloud",
+      "maxTokens": 131072,
+      "servedMaxTokens": 393216,
+      "outputSource": "https://ollama.com/v1/chat/completions",
+      "outputCheckedAt": "2026-12-04T10:17:10.931096+00:00"
+    },
+    {
+      "id": "glm-5.3-flash",
+      "capabilities": [
+        "completion",
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "contextWindow": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/glm-5.3-flash/blobs/sha256:f44f41395572aefb66f407f3f47426c307801f0578986a6044ee277da82be2a8",
+      "contextManifest": "https://registry.ollama.ai/v2/library/glm-5.3-flash/manifests/cloud",
+      "maxTokens": 131072,
+      "servedMaxTokens": 1048576,
+      "outputSource": "https://ollama.com/v1/chat/completions",
+      "outputCheckedAt": "2026-12-04T10:17:10.931096+00:00"
+    },
+    {
+      "id": "gpt-oss:20b",
+      "capabilities": [
+        "completion",
+        "tools",
+        "thinking"
+      ],
+      "contextWindow": 131072,
+      "contextSource": "https://registry.ollama.ai/v2/library/gpt-oss/blobs/sha256:1f04c2b2679d89bc42414b8a51376a78a70970260d6b27ca65f4e8ab899da158",
+      "contextManifest": "https://registry.ollama.ai/v2/library/gpt-oss/manifests/20b-cloud",
+      "maxTokens": 131072,
+      "servedMaxTokens": 131072,
+      "outputSource": "https://ollama.com/v1/chat/completions",
+      "outputCheckedAt": "2026-12-04T10:17:10.931096+00:00"
+    },
+    {
+      "id": "mimo-v2.6-flash",
+      "capabilities": [
+        "completion",
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "contextWindow": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/mimo-v2.6-flash/blobs/sha256:fd81276a634e2751c7f80357bc82dea14247a37a0b56876ffb272f476eff640d",
+      "contextManifest": "https://registry.ollama.ai/v2/library/mimo-v2.6-flash/manifests/cloud",
+      "maxTokens": 131072,
+      "servedMaxTokens": 131072,
+      "outputSource": "https://ollama.com/v1/chat/completions",
+      "outputCheckedAt": "2026-12-04T10:17:10.931096+00:00"
+    },
+    {
+      "id": "hy4",
+      "capabilities": [
+        "thinking",
+        "completion",
+        "tools",
+        "vision"
+      ],
+      "contextWindow": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/hy4/blobs/sha256:76d38435922a93085377992cec7d14f8072fce15bdbe671876ebc71aebf233f2",
+      "contextManifest": "https://registry.ollama.ai/v2/library/hy4/manifests/cloud",
+      "maxTokens": 131072,
+      "servedMaxTokens": 131072,
+      "outputSource": "https://ollama.com/v1/chat/completions",
+      "outputCheckedAt": "2026-12-04T10:17:10.931096+00:00"
+    },
+    {
+      "id": "kimi-k3.1-pro",
+      "capabilities": [
+        "vision",
+        "thinking",
+        "completion",
+        "tools"
+      ],
+      "contextWindow": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/kimi-k3.1-pro/blobs/sha256:b1f6d3932cddb9285d76f8c4bb88e0d24fa61c56cf0fc98852ef14ea1d52c224",
+      "contextManifest": "https://registry.ollama.ai/v2/library/kimi-k3.1-pro/manifests/cloud",
+      "maxTokens": 131072,
+      "servedMaxTokens": 1048576,
+      "outputSource": "https://ollama.com/v1/chat/completions",
+      "outputCheckedAt": "2026-12-04T10:17:10.931096+00:00"
+    },
+    {
+      "id": "gpt-oss:120b",
+      "capabilities": [
+        "completion",
+        "tools",
+        "thinking"
+      ],
+      "contextWindow": 131072,
+      "contextSource": "https://registry.ollama.ai/v2/library/gpt-oss/blobs/sha256:dad8bd034e571c7856a11969a6a9d59a0b8a10a13a39b9f5899b308165d6ddb7",
+      "contextManifest": "https://registry.ollama.ai/v2/library/gpt-oss/manifests/120b-cloud",
+      "maxTokens": 131072,
+      "servedMaxTokens": 131072,
+      "outputSource": "https://ollama.com/v1/chat/completions",
+      "outputCheckedAt": "2026-12-04T10:17:10.931096+00:00"
+    },
+    {
+      "id": "inkling-2-small",
+      "capabilities": [
+        "completion",
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "contextWindow": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/inkling-2-small/blobs/sha256:f7a06df13d4aa70386d5a3c20b76e72212c1116339131a1299c0e171f409d341",
+      "contextManifest": "https://registry.ollama.ai/v2/library/inkling-2-small/manifests/cloud",
+      "maxTokens": 131072,
+      "servedMaxTokens": 131072,
+      "outputSource": "https://ollama.com/v1/chat/completions",
+      "outputCheckedAt": "2026-12-04T10:17:10.931096+00:00"
+    }
+  ]
+}

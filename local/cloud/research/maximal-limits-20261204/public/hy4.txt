@@ -1,0 +1,196 @@
+hy4
+GitHub
+189.1K
+Download
+Models
+Docs
+Pricing
+Sign in
+Download
+Models
+Docs
+Pricing
+Sign in
+hy4
+8,498
+Downloads
+Updated
+2 weeks ago
+Tencent's flagship 770B open-weight model for coding, office work and research, with a 1M-token context and image and video understanding.
+Tencent's flagship 770B open-weight model for coding, office work and research, with a 1M-token context and image and video understanding.
+Cancel
+vision
+tools
+thinking
+cloud
+Cost
+/1M tokens
+$0.834
+input
+$0.042
+cached
+$2.501
+output
+Context
+1M
+tokens
+Size
+774B
+parameters
+CLI
+cURL
+Python
+JavaScript
+Get API key
+Documentation
+Documentation
+ollama run hy4:cloud
+curl https://ollama.com/api/chat \
+  -H "Authorization: Bearer $OLLAMA_API_KEY" \
+  -d '{
+    "model": "hy4",
+    "messages": [{"role": "user", "content": "Hello!"}]
+  }'
+import
+os
+from
+ollama
+import
+Client
+
+client = Client(
+    host=
+'https://ollama.com'
+,
+    headers={
+'Authorization'
+:
+'Bearer '
++ os.environ[
+'OLLAMA_API_KEY'
+]},
+)
+
+response = client.chat(
+    model=
+'hy4'
+,
+    messages=[{
+'role'
+:
+'user'
+,
+'content'
+:
+'Hello!'
+}],
+)
+print
+(response.message.content)
+import
+{ Ollama }
+from
+'ollama'
+const
+ollama =
+new
+Ollama({
+  host:
+'https://ollama.com'
+,
+  headers: { Authorization:
+'Bearer '
++ process.env.OLLAMA_API_KEY },
+})
+const
+response =
+await
+ollama.chat({
+  model:
+'hy4'
+,
+  messages: [{role:
+'user'
+, content:
+'Hello!'
+}],
+})
+console.log(response.message.content)
+Applications
+Claude Code
+ollama launch claude --model hy4:cloud
+OpenCode
+ollama launch opencode --model hy4:cloud
+Hermes Agent
+ollama launch hermes --model hy4:cloud
+OpenClaw
+ollama launch openclaw --model hy4:cloud
+Models
+View all →
+Name
+1 model
+Size / Usage
+Context
+Input
+hy4:cloud
+- · 1M context window · Text, Image · 2 weeks ago
+hy4:cloud
+-
+1M
+Text, Image
+Readme
+Hy4 is Tencent Hy’s flagship open-weight model: a 770B-parameter mixture-of-experts with 49B active per token and a 1M-token context. It understands text and images, and is built for real-world work: coding, office tasks and scientific research. Compared with the preview, Tencent scaled up pre-training and post-training and added vision. Released under the Tencent Hy License.
+Get started
+ollama run hy4:cloud
+Key features
+Large and efficient:
+770B parameters with 49B active per token, plus a built-in draft model for faster decoding.
+Long context:
+up to 1M tokens.
+Vision:
+understands images, including screenshots and charts.
+Better than the preview:
+in Tencent’s internal evaluations, gains on game development and finance tasks, and a lower hallucination rate (5.5% vs 15.8%).
+Open weights:
+Tencent Hy License.
+Reference
+Tencent research page
+·
+Hugging Face
+·
+System card
+Write
+Preview
+<img src="/assets/library/hy4-flash/c7c94fe0-a70e-40b9-8117-a00a91c25429" width="400" alt="Tencent Hy" />
+
+Hy4 is Tencent Hy's flagship open-weight model: a 770B-parameter mixture-of-experts with 49B active per token and a 1M-token context. It understands text and images, and is built for real-world work: coding, office tasks and scientific research. Compared with the preview, Tencent scaled up pre-training and post-training and added vision. Released under the Tencent Hy License.
+
+## Get started
+
+```
+ollama run hy4:cloud
+```
+
+## Key features
+
+- **Large and efficient:** 770B parameters with 49B active per token, plus a built-in draft model for faster decoding.
+- **Long context:** up to 1M tokens.
+- **Vision:** understands images, including screenshots and charts.
+- **Better than the preview:** in Tencent's internal evaluations, gains on game development and finance tasks, and a lower hallucination rate (5.5% vs 15.8%).
+- **Open weights:** Tencent Hy License.
+
+## Reference
+
+[Tencent research page](https://hy.tencent.ai/research/hy4) · [Hugging Face](https://huggingface.co/tencent/Hy4) · [System card](https://hy.tencent.ai/Hy4_system_card.pdf)
+Paste, drop or click to upload images (.png, .jpeg, .jpg, .svg, .gif)
+© 2026 Ollama
+Blog
+Docs
+GitHub
+Discord
+X (Twitter)
+Support
+Meetups
+Careers
+Privacy
+Terms

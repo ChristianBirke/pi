@@ -1,0 +1,1274 @@
+{
+  "checkedAt": "2026-12-04T10:23:29.116613+00:00",
+  "inferenceRequests": 0,
+  "catalogIdsMatchLive": true,
+  "liveToolCompletionIds": [
+    "beam",
+    "deepseek-v4-pro:0813",
+    "deepseek-v4.1-flash",
+    "deepseek-v4.1-flash:1017",
+    "ergo",
+    "gemma4:31b",
+    "glm-5.2",
+    "glm-5.3",
+    "glm-5.3-flash",
+    "glm-5.4",
+    "gpt-oss:120b",
+    "gpt-oss:20b",
+    "hy4",
+    "inkling-2-small",
+    "kimi-k2.6",
+    "kimi-k2.7-code",
+    "kimi-k3",
+    "kimi-k3.1-pro",
+    "mimo-v2.6-flash",
+    "mimo-v2.6-pro",
+    "minimax-m3",
+    "minimax-m3.1-flash",
+    "mistral-large-4",
+    "muse-spark-open",
+    "nemotron-3-super",
+    "nemotron-3-ultra"
+  ],
+  "models": [
+    {
+      "id": "ergo",
+      "checkedAt": "2026-12-04T10:23:23.398822+00:00",
+      "registry": {
+        "url": "https://registry.ollama.ai/v2/library/ergo/blobs/sha256:0291ce8597ece0c7bbb6ca2780fcdabbee233dbcc9600b19758778caa04d1262",
+        "sha256": "0291ce8597ece0c7bbb6ca2780fcdabbee233dbcc9600b19758778caa04d1262",
+        "data": {
+          "architecture": "amd64",
+          "base_name": "ergo",
+          "capabilities": [
+            "completion",
+            "thinking",
+            "tools"
+          ],
+          "context_length": 1048576,
+          "embedding_length": 8192,
+          "file_type": "MXFP4",
+          "model_type": "1.1T",
+          "os": "linux",
+          "remote_host": "https://ollama.com",
+          "remote_model": "ergo",
+          "rootfs": {
+            "diff_ids": [],
+            "type": "layers"
+          }
+        }
+      },
+      "manifest": {
+        "url": "https://registry.ollama.ai/v2/library/ergo/manifests/cloud",
+        "sha256": "d0afdb7a95a48045cb5ae49ead618f6e1f6ff4fcbbd9d67e1393e1a47ac272bf",
+        "data": {
+          "config": {
+            "digest": "sha256:0291ce8597ece0c7bbb6ca2780fcdabbee233dbcc9600b19758778caa04d1262",
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "size": 292
+          },
+          "layers": [],
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "schemaVersion": 2
+        }
+      },
+      "page": {
+        "url": "https://ollama.com/library/ergo",
+        "sha256": "32a734b251f057b81b1229d24987b4c58d31c84ad44d8daa32e365e0c88a8544",
+        "localText": "public/ergo.txt"
+      }
+    },
+    {
+      "id": "kimi-k3",
+      "checkedAt": "2026-12-04T10:23:23.399202+00:00",
+      "registry": {
+        "url": "https://registry.ollama.ai/v2/library/kimi-k3/blobs/sha256:717e619d909ba685a830ad18585c04b0c75f96c1544825089636f803430e6776",
+        "sha256": "717e619d909ba685a830ad18585c04b0c75f96c1544825089636f803430e6776",
+        "data": {
+          "architecture": "amd64",
+          "base_name": "kimi-k3",
+          "capabilities": [
+            "vision",
+            "thinking",
+            "completion",
+            "tools"
+          ],
+          "context_length": 1048576,
+          "embedding_length": 7168,
+          "file_type": "MXFP4",
+          "model_type": "2.81T",
+          "os": "linux",
+          "remote_host": "https://ollama.com",
+          "remote_model": "kimi-k3",
+          "rootfs": {
+            "diff_ids": [],
+            "type": "layers"
+          }
+        }
+      },
+      "manifest": {
+        "url": "https://registry.ollama.ai/v2/library/kimi-k3/manifests/cloud",
+        "sha256": "630e737485bd19f7244fa91f135be116780a25e942ceed0d2aceabaccbd5bf99",
+        "data": {
+          "config": {
+            "digest": "sha256:717e619d909ba685a830ad18585c04b0c75f96c1544825089636f803430e6776",
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "size": 308
+          },
+          "layers": [],
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "schemaVersion": 2
+        }
+      },
+      "page": {
+        "url": "https://ollama.com/library/kimi-k3",
+        "sha256": "cc71546f5dda16d1c90296044b2b663570dea19b1762bfa44bf8b7a5bdf241e1",
+        "localText": "public/kimi-k3.txt"
+      }
+    },
+    {
+      "id": "deepseek-v4.1-flash",
+      "checkedAt": "2026-12-04T10:23:23.399394+00:00",
+      "registry": {
+        "url": "https://registry.ollama.ai/v2/library/deepseek-v4.1-flash/blobs/sha256:59e7a5e66b31901d6b949f68d965e2964be790c18b251e7299ef259751ae67e2",
+        "sha256": "59e7a5e66b31901d6b949f68d965e2964be790c18b251e7299ef259751ae67e2",
+        "data": {
+          "architecture": "amd64",
+          "base_name": "deepseek-v4.1-flash:1017",
+          "capabilities": [
+            "completion",
+            "thinking",
+            "tools",
+            "vision"
+          ],
+          "context_length": 1048576,
+          "embedding_length": 0,
+          "file_type": "FP8",
+          "model_type": "763B",
+          "os": "linux",
+          "remote_host": "https://ollama.com",
+          "remote_model": "deepseek-v4.1-flash:1017",
+          "rootfs": {
+            "diff_ids": [],
+            "type": "layers"
+          }
+        }
+      },
+      "manifest": {
+        "url": "https://registry.ollama.ai/v2/library/deepseek-v4.1-flash/manifests/cloud",
+        "sha256": "4ac3801a8d7e4cfdbc899090a136adf81dff821ccc600e0c9653e275000127ae",
+        "data": {
+          "config": {
+            "digest": "sha256:59e7a5e66b31901d6b949f68d965e2964be790c18b251e7299ef259751ae67e2",
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "size": 336
+          },
+          "layers": [],
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "schemaVersion": 2
+        }
+      },
+      "page": {
+        "url": "https://ollama.com/library/deepseek-v4.1-flash",
+        "sha256": "5ecfa1e3a2fda05b7fd597ea7a5199b61d783eabd227d7f722601819259d5e75",
+        "localText": "public/deepseek-v4.1-flash.txt"
+      }
+    },
+    {
+      "id": "nemotron-3-ultra",
+      "checkedAt": "2026-12-04T10:23:23.399572+00:00",
+      "registry": {
+        "url": "https://registry.ollama.ai/v2/library/nemotron-3-ultra/blobs/sha256:9e6b331693705a653f96fd81d35f03e4a70949a0b32b57d0d98aa7cd31aa3d47",
+        "sha256": "9e6b331693705a653f96fd81d35f03e4a70949a0b32b57d0d98aa7cd31aa3d47",
+        "data": {
+          "architecture": "amd64",
+          "base_name": "nemotron-3-ultra",
+          "capabilities": [
+            "completion",
+            "thinking",
+            "tools"
+          ],
+          "context_length": 262144,
+          "embedding_length": 4096,
+          "file_type": "",
+          "model_type": "550B",
+          "os": "linux",
+          "remote_host": "https://ollama.com",
+          "remote_model": "nemotron-3-ultra",
+          "rootfs": {
+            "diff_ids": [],
+            "type": "layers"
+          }
+        }
+      },
+      "manifest": {
+        "url": "https://registry.ollama.ai/v2/library/nemotron-3-ultra/manifests/cloud",
+        "sha256": "fc1664751465a5e51617ff404f0f9be8fd89aef8d8ce9dc32599a26e239dc100",
+        "data": {
+          "config": {
+            "digest": "sha256:9e6b331693705a653f96fd81d35f03e4a70949a0b32b57d0d98aa7cd31aa3d47",
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "size": 310
+          },
+          "layers": [],
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "schemaVersion": 2
+        }
+      },
+      "page": {
+        "url": "https://ollama.com/library/nemotron-3-ultra",
+        "sha256": "af79f86253d16c45ef5fc8f54f3450803948bd421fa67bd3b3ba1ed3a73924c1",
+        "localText": "public/nemotron-3-ultra.txt"
+      }
+    },
+    {
+      "id": "glm-5.2",
+      "checkedAt": "2026-12-04T10:23:24.228890+00:00",
+      "registry": {
+        "url": "https://registry.ollama.ai/v2/library/glm-5.2/blobs/sha256:784a49461fd8d64e6562d72f44fc31e5fa87ff020b99446ea58f793b7b53245d",
+        "sha256": "784a49461fd8d64e6562d72f44fc31e5fa87ff020b99446ea58f793b7b53245d",
+        "data": {
+          "architecture": "amd64",
+          "base_name": "glm-5.2",
+          "capabilities": [
+            "thinking",
+            "completion",
+            "tools"
+          ],
+          "context_length": 1048576,
+          "embedding_length": 0,
+          "file_type": "",
+          "model_type": "756B",
+          "os": "linux",
+          "remote_host": "https://ollama.com",
+          "remote_model": "glm-5.2",
+          "rootfs": {
+            "diff_ids": [],
+            "type": "layers"
+          }
+        }
+      },
+      "manifest": {
+        "url": "https://registry.ollama.ai/v2/library/glm-5.2/manifests/cloud",
+        "sha256": "09d3ded00dd7a4e6ab5a8869ce39a947e721cb111399ec1f5dc474d16ef541c1",
+        "data": {
+          "config": {
+            "digest": "sha256:784a49461fd8d64e6562d72f44fc31e5fa87ff020b99446ea58f793b7b53245d",
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "size": 290
+          },
+          "layers": [],
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "schemaVersion": 2
+        }
+      },
+      "page": {
+        "url": "https://ollama.com/library/glm-5.2",
+        "sha256": "2ece495f2bd2c5045f95a7ef662604d21249197af33b9658b04a5e168efe6ba7",
+        "localText": "public/glm-5.2.txt"
+      }
+    },
+    {
+      "id": "mistral-large-4",
+      "checkedAt": "2026-12-04T10:23:24.251778+00:00",
+      "registry": {
+        "url": "https://registry.ollama.ai/v2/library/mistral-large-4/blobs/sha256:e687409444e50659e8f0f2a6a671b4bf7989a58b9e2ab016952a5dc93179416e",
+        "sha256": "e687409444e50659e8f0f2a6a671b4bf7989a58b9e2ab016952a5dc93179416e",
+        "data": {
+          "architecture": "amd64",
+          "base_name": "mistral-large-4",
+          "capabilities": [
+            "completion",
+            "thinking",
+            "tools",
+            "vision"
+          ],
+          "context_length": 1048576,
+          "embedding_length": 0,
+          "file_type": "",
+          "model_type": "1.05T",
+          "os": "linux",
+          "remote_host": "https://ollama.com",
+          "remote_model": "mistral-large-4",
+          "rootfs": {
+            "diff_ids": [],
+            "type": "layers"
+          }
+        }
+      },
+      "manifest": {
+        "url": "https://registry.ollama.ai/v2/library/mistral-large-4/manifests/cloud",
+        "sha256": "45a25dbe7227b9a82da1ae76181138b2d7b24a69c21f788c17b40755086887de",
+        "data": {
+          "config": {
+            "digest": "sha256:e687409444e50659e8f0f2a6a671b4bf7989a58b9e2ab016952a5dc93179416e",
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "size": 316
+          },
+          "layers": [],
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "schemaVersion": 2
+        }
+      },
+      "page": {
+        "url": "https://ollama.com/library/mistral-large-4",
+        "sha256": "16112fc1fa3aca9974bd85965d575e903cb369ec09c814c87b7c21c316cfbcde",
+        "localText": "public/mistral-large-4.txt"
+      }
+    },
+    {
+      "id": "beam",
+      "checkedAt": "2026-12-04T10:23:24.257579+00:00",
+      "registry": {
+        "url": "https://registry.ollama.ai/v2/library/beam/blobs/sha256:54ada1eb5e4ca79fb895e69b6d945657e88e9d77918a0b6863a87b69ab1aa9e6",
+        "sha256": "54ada1eb5e4ca79fb895e69b6d945657e88e9d77918a0b6863a87b69ab1aa9e6",
+        "data": {
+          "architecture": "amd64",
+          "base_name": "beam",
+          "capabilities": [
+            "completion",
+            "thinking",
+            "tools"
+          ],
+          "context_length": 1048576,
+          "embedding_length": 0,
+          "file_type": "",
+          "model_type": "501B",
+          "os": "linux",
+          "remote_host": "https://ollama.com",
+          "remote_model": "beam",
+          "rootfs": {
+            "diff_ids": [],
+            "type": "layers"
+          }
+        }
+      },
+      "manifest": {
+        "url": "https://registry.ollama.ai/v2/library/beam/manifests/cloud",
+        "sha256": "6f9b20c827296f6a35976058facb0ff70d612985eceffbbc3e4454819f7a373f",
+        "data": {
+          "config": {
+            "digest": "sha256:54ada1eb5e4ca79fb895e69b6d945657e88e9d77918a0b6863a87b69ab1aa9e6",
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "size": 284
+          },
+          "layers": [],
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "schemaVersion": 2
+        }
+      },
+      "page": {
+        "url": "https://ollama.com/library/beam",
+        "sha256": "45d9bb2813ce8a1730b4f085970c7f829494463543ebd746346e90d9b08fa2a6",
+        "localText": "public/beam.txt"
+      }
+    },
+    {
+      "id": "mimo-v2.6-pro",
+      "checkedAt": "2026-12-04T10:23:24.269597+00:00",
+      "registry": {
+        "url": "https://registry.ollama.ai/v2/library/mimo-v2.6-pro/blobs/sha256:ed79a8fe708ffde0fcf745d3cc3588f175cfa4a98bbe67d7e8d70b5ed03e1701",
+        "sha256": "ed79a8fe708ffde0fcf745d3cc3588f175cfa4a98bbe67d7e8d70b5ed03e1701",
+        "data": {
+          "architecture": "amd64",
+          "base_name": "mimo-v2.6-pro",
+          "capabilities": [
+            "completion",
+            "thinking",
+            "tools",
+            "vision"
+          ],
+          "context_length": 1048576,
+          "embedding_length": 0,
+          "file_type": "FP8",
+          "model_type": "1.02T",
+          "os": "linux",
+          "remote_host": "https://ollama.com",
+          "remote_model": "mimo-v2.6-pro",
+          "rootfs": {
+            "diff_ids": [],
+            "type": "layers"
+          }
+        }
+      },
+      "manifest": {
+        "url": "https://registry.ollama.ai/v2/library/mimo-v2.6-pro/manifests/cloud",
+        "sha256": "9c3a731fc49d8d666e1c9df3bf0290fcb422d49a1c1cdc58035f2e48b74dfbaf",
+        "data": {
+          "config": {
+            "digest": "sha256:ed79a8fe708ffde0fcf745d3cc3588f175cfa4a98bbe67d7e8d70b5ed03e1701",
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "size": 315
+          },
+          "layers": [],
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "schemaVersion": 2
+        }
+      },
+      "page": {
+        "url": "https://ollama.com/library/mimo-v2.6-pro",
+        "sha256": "ba9d0954bb09119f106a1a0d7f57c55423b978828f815903e0af2181839d9670",
+        "localText": "public/mimo-v2.6-pro.txt"
+      }
+    },
+    {
+      "id": "minimax-m3.1-flash",
+      "checkedAt": "2026-12-04T10:23:24.996237+00:00",
+      "registry": {
+        "url": "https://registry.ollama.ai/v2/library/minimax-m3.1-flash/blobs/sha256:3f0ecbb4f844956d417d41169eca329cd78a77124bd96be20ddd3b953fc8f53c",
+        "sha256": "3f0ecbb4f844956d417d41169eca329cd78a77124bd96be20ddd3b953fc8f53c",
+        "data": {
+          "architecture": "amd64",
+          "base_name": "minimax-m3.1-flash",
+          "capabilities": [
+            "completion",
+            "tools",
+            "thinking",
+            "vision"
+          ],
+          "context_length": 1000000,
+          "embedding_length": 0,
+          "file_type": "",
+          "model_type": "428B",
+          "os": "linux",
+          "remote_host": "https://ollama.com",
+          "remote_model": "minimax-m3.1-flash",
+          "rootfs": {
+            "diff_ids": [],
+            "type": "layers"
+          }
+        }
+      },
+      "manifest": {
+        "url": "https://registry.ollama.ai/v2/library/minimax-m3.1-flash/manifests/cloud",
+        "sha256": "00b1891540960412330045b2f3d1050990c7a1506482c70cf8ffad66db19b4b7",
+        "data": {
+          "config": {
+            "digest": "sha256:3f0ecbb4f844956d417d41169eca329cd78a77124bd96be20ddd3b953fc8f53c",
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "size": 321
+          },
+          "layers": [],
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "schemaVersion": 2
+        }
+      },
+      "page": {
+        "url": "https://ollama.com/library/minimax-m3.1-flash",
+        "sha256": "d655deee6a49f0d218c4171d5648040733287a2c014e5db34ce0deb5ed39dbd7",
+        "localText": "public/minimax-m3.1-flash.txt"
+      }
+    },
+    {
+      "id": "kimi-k2.6",
+      "checkedAt": "2026-12-04T10:23:25.040224+00:00",
+      "registry": {
+        "url": "https://registry.ollama.ai/v2/library/kimi-k2.6/blobs/sha256:9ed8ad7299718f198bd9dc8c133c258805455cabba5031ead61eacd0111f41fb",
+        "sha256": "9ed8ad7299718f198bd9dc8c133c258805455cabba5031ead61eacd0111f41fb",
+        "data": {
+          "architecture": "amd64",
+          "base_name": "kimi-k2.6",
+          "capabilities": [
+            "vision",
+            "thinking",
+            "completion",
+            "tools"
+          ],
+          "context_length": 262144,
+          "embedding_length": 2048,
+          "file_type": "INT4",
+          "model_type": "1.04T",
+          "os": "linux",
+          "remote_host": "https://ollama.com",
+          "remote_model": "kimi-k2.6",
+          "rootfs": {
+            "diff_ids": [],
+            "type": "layers"
+          }
+        }
+      },
+      "manifest": {
+        "url": "https://registry.ollama.ai/v2/library/kimi-k2.6/manifests/cloud",
+        "sha256": "0d3854574c71904ea116a2de680f0d35d4bad047a5503b6eeb0601679c2c15c3",
+        "data": {
+          "config": {
+            "digest": "sha256:9ed8ad7299718f198bd9dc8c133c258805455cabba5031ead61eacd0111f41fb",
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "size": 310
+          },
+          "layers": [],
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "schemaVersion": 2
+        }
+      },
+      "page": {
+        "url": "https://ollama.com/library/kimi-k2.6",
+        "sha256": "2d45880d874a214f685a701f97cdd85b45b01e3bb714a3da98d53ba48372d116",
+        "localText": "public/kimi-k2.6.txt"
+      }
+    },
+    {
+      "id": "kimi-k2.7-code",
+      "checkedAt": "2026-12-04T10:23:25.095904+00:00",
+      "registry": {
+        "url": "https://registry.ollama.ai/v2/library/kimi-k2.7-code/blobs/sha256:d37d1e4e3542bed3592f75b9677dcb8d2a31ecf5041b7cea89d0fc4600984fb5",
+        "sha256": "d37d1e4e3542bed3592f75b9677dcb8d2a31ecf5041b7cea89d0fc4600984fb5",
+        "data": {
+          "architecture": "amd64",
+          "base_name": "kimi-k2.7-code",
+          "capabilities": [
+            "vision",
+            "thinking",
+            "completion",
+            "tools"
+          ],
+          "context_length": 262144,
+          "embedding_length": 2048,
+          "file_type": "INT4",
+          "model_type": "1.04T",
+          "os": "linux",
+          "remote_host": "https://ollama.com",
+          "remote_model": "kimi-k2.7-code",
+          "rootfs": {
+            "diff_ids": [],
+            "type": "layers"
+          }
+        }
+      },
+      "manifest": {
+        "url": "https://registry.ollama.ai/v2/library/kimi-k2.7-code/manifests/cloud",
+        "sha256": "e30d96cd393660995bd710d190440b53388b753086b9c2cf8fd098d16a567def",
+        "data": {
+          "config": {
+            "digest": "sha256:d37d1e4e3542bed3592f75b9677dcb8d2a31ecf5041b7cea89d0fc4600984fb5",
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "size": 320
+          },
+          "layers": [],
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "schemaVersion": 2
+        }
+      },
+      "page": {
+        "url": "https://ollama.com/library/kimi-k2.7-code",
+        "sha256": "eed10b6eead05ec8c18058071607e2a31a4aff6a1f64eb2499cc4ced72e0315a",
+        "localText": "public/kimi-k2.7-code.txt"
+      }
+    },
+    {
+      "id": "glm-5.3",
+      "checkedAt": "2026-12-04T10:23:25.436295+00:00",
+      "registry": {
+        "url": "https://registry.ollama.ai/v2/library/glm-5.3/blobs/sha256:a010b879d3ae27da8d6c10f5e8cb9dda5b1b1e4f94f9d7353469c0d55e0877a0",
+        "sha256": "a010b879d3ae27da8d6c10f5e8cb9dda5b1b1e4f94f9d7353469c0d55e0877a0",
+        "data": {
+          "architecture": "amd64",
+          "base_name": "glm-5.3",
+          "capabilities": [
+            "completion",
+            "thinking",
+            "tools"
+          ],
+          "context_length": 1048576,
+          "embedding_length": 0,
+          "file_type": "FP8",
+          "model_type": "753B",
+          "os": "linux",
+          "remote_host": "https://ollama.com",
+          "remote_model": "glm-5.3",
+          "rootfs": {
+            "diff_ids": [],
+            "type": "layers"
+          }
+        }
+      },
+      "manifest": {
+        "url": "https://registry.ollama.ai/v2/library/glm-5.3/manifests/cloud",
+        "sha256": "8477dab3e25bb0f93c468af220186f55394262ee5e9f39262af4b60b54a8c4ba",
+        "data": {
+          "config": {
+            "digest": "sha256:a010b879d3ae27da8d6c10f5e8cb9dda5b1b1e4f94f9d7353469c0d55e0877a0",
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "size": 293
+          },
+          "layers": [],
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "schemaVersion": 2
+        }
+      },
+      "page": {
+        "url": "https://ollama.com/library/glm-5.3",
+        "sha256": "d280ad9995a8173add7e99b7826c2e9a27472606230fa0d318eba0d25af96ffd",
+        "localText": "public/glm-5.3.txt"
+      }
+    },
+    {
+      "id": "muse-spark-open",
+      "checkedAt": "2026-12-04T10:23:25.838982+00:00",
+      "registry": {
+        "url": "https://registry.ollama.ai/v2/library/muse-spark-open/blobs/sha256:eb816ac4f8f62bab68c785c31f8eaed24df7cf720b9d00df7df55f812caeedda",
+        "sha256": "eb816ac4f8f62bab68c785c31f8eaed24df7cf720b9d00df7df55f812caeedda",
+        "data": {
+          "architecture": "amd64",
+          "base_name": "muse-spark-open",
+          "capabilities": [
+            "completion",
+            "thinking",
+            "tools",
+            "vision"
+          ],
+          "context_length": 1048576,
+          "embedding_length": 0,
+          "file_type": "FP8",
+          "model_type": "822B",
+          "os": "linux",
+          "remote_host": "https://ollama.com",
+          "remote_model": "muse-spark-open",
+          "rootfs": {
+            "diff_ids": [],
+            "type": "layers"
+          }
+        }
+      },
+      "manifest": {
+        "url": "https://registry.ollama.ai/v2/library/muse-spark-open/manifests/cloud",
+        "sha256": "09c763b7d0f4699c7be85f1299bbe48864fb0b3d3c8cae206bea3230ac62e3ba",
+        "data": {
+          "config": {
+            "digest": "sha256:eb816ac4f8f62bab68c785c31f8eaed24df7cf720b9d00df7df55f812caeedda",
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "size": 318
+          },
+          "layers": [],
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "schemaVersion": 2
+        }
+      },
+      "page": {
+        "url": "https://ollama.com/library/muse-spark-open",
+        "sha256": "f365b010c728ab4a96203b3b12ad7d2398bf26f2bce16638caad9576c0d235c0",
+        "localText": "public/muse-spark-open.txt"
+      }
+    },
+    {
+      "id": "minimax-m3",
+      "checkedAt": "2026-12-04T10:23:25.850875+00:00",
+      "registry": {
+        "url": "https://registry.ollama.ai/v2/library/minimax-m3/blobs/sha256:5e095ca8737f01a76c76ac7ddb906e672a1dddbdcfbcadac594196d046184941",
+        "sha256": "5e095ca8737f01a76c76ac7ddb906e672a1dddbdcfbcadac594196d046184941",
+        "data": {
+          "architecture": "amd64",
+          "base_name": "minimax-m3",
+          "capabilities": [
+            "completion",
+            "tools",
+            "thinking",
+            "vision"
+          ],
+          "context_length": 512000,
+          "embedding_length": 0,
+          "file_type": "",
+          "model_type": "0",
+          "os": "linux",
+          "remote_host": "https://ollama.com",
+          "remote_model": "minimax-m3",
+          "rootfs": {
+            "diff_ids": [],
+            "type": "layers"
+          }
+        }
+      },
+      "manifest": {
+        "url": "https://registry.ollama.ai/v2/library/minimax-m3/manifests/cloud",
+        "sha256": "6f927c9f5b085dba16863af475db4a6b34497be28b074b59d8906f91b38582db",
+        "data": {
+          "config": {
+            "digest": "sha256:5e095ca8737f01a76c76ac7ddb906e672a1dddbdcfbcadac594196d046184941",
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "size": 301
+          },
+          "layers": [],
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "schemaVersion": 2
+        }
+      },
+      "page": {
+        "url": "https://ollama.com/library/minimax-m3",
+        "sha256": "94fd48dad7b4a8da696df675c6adaa39aa8f4f40a94ce8304ffe1a79ad6194c2",
+        "localText": "public/minimax-m3.txt"
+      }
+    },
+    {
+      "id": "gemma4:31b",
+      "checkedAt": "2026-12-04T10:23:25.890617+00:00",
+      "registry": {
+        "url": "https://registry.ollama.ai/v2/library/gemma4/blobs/sha256:b69d70e2f82294a6156922e0598c4a27e28b810c4c5eb67da19f43a9299193c7",
+        "sha256": "b69d70e2f82294a6156922e0598c4a27e28b810c4c5eb67da19f43a9299193c7",
+        "data": {
+          "architecture": "amd64",
+          "base_name": "gemma4:31b",
+          "capabilities": [
+            "completion",
+            "thinking",
+            "tools",
+            "vision"
+          ],
+          "context_length": 262144,
+          "embedding_length": 5376,
+          "file_type": "BF16",
+          "model_type": "32.7B",
+          "os": "linux",
+          "remote_host": "https://ollama.com",
+          "remote_model": "gemma4:31b",
+          "rootfs": {
+            "diff_ids": [],
+            "type": "layers"
+          }
+        }
+      },
+      "manifest": {
+        "url": "https://registry.ollama.ai/v2/library/gemma4/manifests/31b-cloud",
+        "sha256": "ef09f235533c96cd75e8deed88c628335cb69e2b3ce96275d0d7a67fe9887aba",
+        "data": {
+          "config": {
+            "digest": "sha256:b69d70e2f82294a6156922e0598c4a27e28b810c4c5eb67da19f43a9299193c7",
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "size": 312
+          },
+          "layers": [],
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "schemaVersion": 2
+        }
+      },
+      "page": {
+        "url": "https://ollama.com/library/gemma4",
+        "sha256": "41afd38f52d48be17afd16edba073929d958e1201d4f851ed7cdb3c0a9c7bcb6",
+        "localText": "public/gemma4_31b.txt"
+      }
+    },
+    {
+      "id": "nemotron-3-super",
+      "checkedAt": "2026-12-04T10:23:26.224313+00:00",
+      "registry": {
+        "url": "https://registry.ollama.ai/v2/library/nemotron-3-super/blobs/sha256:92024f171a62bb527846d0aba040446f887b14d7578ffb54c5c2255959bb817a",
+        "sha256": "92024f171a62bb527846d0aba040446f887b14d7578ffb54c5c2255959bb817a",
+        "data": {
+          "architecture": "amd64",
+          "base_name": "nemotron-3-super",
+          "capabilities": [
+            "completion",
+            "thinking",
+            "tools"
+          ],
+          "context_length": 262144,
+          "embedding_length": 4096,
+          "file_type": "NVFP4",
+          "model_type": "120B",
+          "os": "linux",
+          "remote_host": "https://ollama.com",
+          "remote_model": "nemotron-3-super",
+          "rootfs": {
+            "diff_ids": [],
+            "type": "layers"
+          }
+        }
+      },
+      "manifest": {
+        "url": "https://registry.ollama.ai/v2/library/nemotron-3-super/manifests/cloud",
+        "sha256": "c6398e09afd407f9988333b6e48629c0afb143c1116f5f79e877552b68a684e4",
+        "data": {
+          "config": {
+            "digest": "sha256:92024f171a62bb527846d0aba040446f887b14d7578ffb54c5c2255959bb817a",
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "size": 315
+          },
+          "layers": [],
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "schemaVersion": 2
+        }
+      },
+      "page": {
+        "url": "https://ollama.com/library/nemotron-3-super",
+        "sha256": "e2ddf6a00c262801d692f3018fd12da04889fc5919ab9b004f2eb2a7ed245cf0",
+        "localText": "public/nemotron-3-super.txt"
+      }
+    },
+    {
+      "id": "glm-5.4",
+      "checkedAt": "2026-12-04T10:23:26.591599+00:00",
+      "registry": {
+        "url": "https://registry.ollama.ai/v2/library/glm-5.4/blobs/sha256:c928addf866ee7382e1031de6347496c25b849b86defbd91218b75ea98954916",
+        "sha256": "c928addf866ee7382e1031de6347496c25b849b86defbd91218b75ea98954916",
+        "data": {
+          "architecture": "amd64",
+          "base_name": "glm-5.4",
+          "capabilities": [
+            "completion",
+            "thinking",
+            "tools",
+            "vision"
+          ],
+          "context_length": 1048576,
+          "embedding_length": 0,
+          "file_type": "FP8",
+          "model_type": "744B",
+          "os": "linux",
+          "remote_host": "https://ollama.com",
+          "remote_model": "glm-5.4",
+          "rootfs": {
+            "diff_ids": [],
+            "type": "layers"
+          }
+        }
+      },
+      "manifest": {
+        "url": "https://registry.ollama.ai/v2/library/glm-5.4/manifests/cloud",
+        "sha256": "8699a08638363e6ce6ae766555182554acf963e1c14540118aecaf0f191b04a6",
+        "data": {
+          "config": {
+            "digest": "sha256:c928addf866ee7382e1031de6347496c25b849b86defbd91218b75ea98954916",
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "size": 302
+          },
+          "layers": [],
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "schemaVersion": 2
+        }
+      },
+      "page": {
+        "url": "https://ollama.com/library/glm-5.4",
+        "sha256": "fdaf8477103ec1ee6b6c2881ddefd94a09e05084dca4b3c807b89f7cf8a55d23",
+        "localText": "public/glm-5.4.txt"
+      }
+    },
+    {
+      "id": "deepseek-v4-pro:0813",
+      "checkedAt": "2026-12-04T10:23:26.665766+00:00",
+      "registry": {
+        "url": "https://registry.ollama.ai/v2/library/deepseek-v4-pro/blobs/sha256:ecb497165d73b0caaf3752ff933f17749a150e89c8715555ab345b479feeba96",
+        "sha256": "ecb497165d73b0caaf3752ff933f17749a150e89c8715555ab345b479feeba96",
+        "data": {
+          "architecture": "amd64",
+          "base_name": "deepseek-v4-pro:0813",
+          "capabilities": [
+            "completion",
+            "tools",
+            "thinking"
+          ],
+          "context_length": 1048576,
+          "embedding_length": 4096,
+          "file_type": "FP8",
+          "model_type": "1.65T",
+          "os": "linux",
+          "remote_host": "https://ollama.com",
+          "remote_model": "deepseek-v4-pro:0813",
+          "rootfs": {
+            "diff_ids": [],
+            "type": "layers"
+          }
+        }
+      },
+      "manifest": {
+        "url": "https://registry.ollama.ai/v2/library/deepseek-v4-pro/manifests/0813-cloud",
+        "sha256": "47d1ad2bea02fdccfcd32868838fe2d3e7eb9d07529ae80ed0cb00e248879678",
+        "data": {
+          "config": {
+            "digest": "sha256:ecb497165d73b0caaf3752ff933f17749a150e89c8715555ab345b479feeba96",
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "size": 323
+          },
+          "layers": [],
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "schemaVersion": 2
+        }
+      },
+      "page": {
+        "url": "https://ollama.com/library/deepseek-v4-pro",
+        "sha256": "9ebc05b9fad504cc130190f9529c62ff48adbea6fb53446d3ef4986553b3cdd8",
+        "localText": "public/deepseek-v4-pro_0813.txt"
+      }
+    },
+    {
+      "id": "deepseek-v4.1-flash:1017",
+      "checkedAt": "2026-12-04T10:23:26.682568+00:00",
+      "registry": {
+        "url": "https://registry.ollama.ai/v2/library/deepseek-v4.1-flash/blobs/sha256:59e7a5e66b31901d6b949f68d965e2964be790c18b251e7299ef259751ae67e2",
+        "sha256": "59e7a5e66b31901d6b949f68d965e2964be790c18b251e7299ef259751ae67e2",
+        "data": {
+          "architecture": "amd64",
+          "base_name": "deepseek-v4.1-flash:1017",
+          "capabilities": [
+            "completion",
+            "thinking",
+            "tools",
+            "vision"
+          ],
+          "context_length": 1048576,
+          "embedding_length": 0,
+          "file_type": "FP8",
+          "model_type": "763B",
+          "os": "linux",
+          "remote_host": "https://ollama.com",
+          "remote_model": "deepseek-v4.1-flash:1017",
+          "rootfs": {
+            "diff_ids": [],
+            "type": "layers"
+          }
+        }
+      },
+      "manifest": {
+        "url": "https://registry.ollama.ai/v2/library/deepseek-v4.1-flash/manifests/1017-cloud",
+        "sha256": "4ac3801a8d7e4cfdbc899090a136adf81dff821ccc600e0c9653e275000127ae",
+        "data": {
+          "config": {
+            "digest": "sha256:59e7a5e66b31901d6b949f68d965e2964be790c18b251e7299ef259751ae67e2",
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "size": 336
+          },
+          "layers": [],
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "schemaVersion": 2
+        }
+      },
+      "page": {
+        "url": "https://ollama.com/library/deepseek-v4.1-flash",
+        "sha256": "5ecfa1e3a2fda05b7fd597ea7a5199b61d783eabd227d7f722601819259d5e75",
+        "localText": "public/deepseek-v4.1-flash_1017.txt"
+      }
+    },
+    {
+      "id": "glm-5.3-flash",
+      "checkedAt": "2026-12-04T10:23:27.057399+00:00",
+      "registry": {
+        "url": "https://registry.ollama.ai/v2/library/glm-5.3-flash/blobs/sha256:f44f41395572aefb66f407f3f47426c307801f0578986a6044ee277da82be2a8",
+        "sha256": "f44f41395572aefb66f407f3f47426c307801f0578986a6044ee277da82be2a8",
+        "data": {
+          "architecture": "amd64",
+          "base_name": "glm-5.3-flash",
+          "capabilities": [
+            "completion",
+            "thinking",
+            "tools",
+            "vision"
+          ],
+          "context_length": 1048576,
+          "embedding_length": 4096,
+          "file_type": "FP8",
+          "model_type": "321B",
+          "os": "linux",
+          "remote_host": "https://ollama.com",
+          "remote_model": "glm-5.3-flash",
+          "rootfs": {
+            "diff_ids": [],
+            "type": "layers"
+          }
+        }
+      },
+      "manifest": {
+        "url": "https://registry.ollama.ai/v2/library/glm-5.3-flash/manifests/cloud",
+        "sha256": "3e780905abc0e7240dd1489935ec1e3c7fcf1854a6f4e7f8688f9bb0bdacb1a5",
+        "data": {
+          "config": {
+            "digest": "sha256:f44f41395572aefb66f407f3f47426c307801f0578986a6044ee277da82be2a8",
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "size": 317
+          },
+          "layers": [],
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "schemaVersion": 2
+        }
+      },
+      "page": {
+        "url": "https://ollama.com/library/glm-5.3-flash",
+        "sha256": "37d4ef0b34f20423b1bfad536c5159a954c893811411663d10a972ffdaba7655",
+        "localText": "public/glm-5.3-flash.txt"
+      }
+    },
+    {
+      "id": "gpt-oss:20b",
+      "checkedAt": "2026-12-04T10:23:27.303279+00:00",
+      "registry": {
+        "url": "https://registry.ollama.ai/v2/library/gpt-oss/blobs/sha256:1f04c2b2679d89bc42414b8a51376a78a70970260d6b27ca65f4e8ab899da158",
+        "sha256": "1f04c2b2679d89bc42414b8a51376a78a70970260d6b27ca65f4e8ab899da158",
+        "data": {
+          "architecture": "amd64",
+          "base_name": "gpt-oss:20b",
+          "capabilities": [
+            "completion",
+            "tools",
+            "thinking"
+          ],
+          "context_length": 131072,
+          "embedding_length": 2880,
+          "file_type": "MXFP4",
+          "model_type": "20.9B",
+          "os": "linux",
+          "remote_host": "https://ollama.com",
+          "remote_model": "gpt-oss:20b",
+          "rootfs": {
+            "diff_ids": [],
+            "type": "layers"
+          }
+        }
+      },
+      "manifest": {
+        "url": "https://registry.ollama.ai/v2/library/gpt-oss/manifests/20b-cloud",
+        "sha256": "9a01793d9ef8de5309f157c06dbcbadfb598001b4a6f13cbc699cdff5042eaae",
+        "data": {
+          "config": {
+            "digest": "sha256:1f04c2b2679d89bc42414b8a51376a78a70970260d6b27ca65f4e8ab899da158",
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "size": 306
+          },
+          "layers": [],
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "schemaVersion": 2
+        }
+      },
+      "page": {
+        "url": "https://ollama.com/library/gpt-oss",
+        "sha256": "ce397b932e7576f965e0c84443e19911f3fb84218113fbf30de7aa839bfd11ac",
+        "localText": "public/gpt-oss_20b.txt"
+      }
+    },
+    {
+      "id": "mimo-v2.6-flash",
+      "checkedAt": "2026-12-04T10:23:27.422218+00:00",
+      "registry": {
+        "url": "https://registry.ollama.ai/v2/library/mimo-v2.6-flash/blobs/sha256:fd81276a634e2751c7f80357bc82dea14247a37a0b56876ffb272f476eff640d",
+        "sha256": "fd81276a634e2751c7f80357bc82dea14247a37a0b56876ffb272f476eff640d",
+        "data": {
+          "architecture": "amd64",
+          "base_name": "mimo-v2.6-flash",
+          "capabilities": [
+            "completion",
+            "thinking",
+            "tools",
+            "vision"
+          ],
+          "context_length": 1048576,
+          "embedding_length": 0,
+          "file_type": "FP8",
+          "model_type": "309B",
+          "os": "linux",
+          "remote_host": "https://ollama.com",
+          "remote_model": "mimo-v2.6-flash",
+          "rootfs": {
+            "diff_ids": [],
+            "type": "layers"
+          }
+        }
+      },
+      "manifest": {
+        "url": "https://registry.ollama.ai/v2/library/mimo-v2.6-flash/manifests/cloud",
+        "sha256": "5cd3734800bdca42741aa3e322c4565a55d86a8b6985eb5140517520cf2d48bb",
+        "data": {
+          "config": {
+            "digest": "sha256:fd81276a634e2751c7f80357bc82dea14247a37a0b56876ffb272f476eff640d",
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "size": 318
+          },
+          "layers": [],
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "schemaVersion": 2
+        }
+      },
+      "page": {
+        "url": "https://ollama.com/library/mimo-v2.6-flash",
+        "sha256": "e6533e8bb8da6eec1e8a56c228fb9f703340c74fb791eedb4f3fae50f65148b2",
+        "localText": "public/mimo-v2.6-flash.txt"
+      }
+    },
+    {
+      "id": "hy4",
+      "checkedAt": "2026-12-04T10:23:27.447471+00:00",
+      "registry": {
+        "url": "https://registry.ollama.ai/v2/library/hy4/blobs/sha256:76d38435922a93085377992cec7d14f8072fce15bdbe671876ebc71aebf233f2",
+        "sha256": "76d38435922a93085377992cec7d14f8072fce15bdbe671876ebc71aebf233f2",
+        "data": {
+          "architecture": "amd64",
+          "base_name": "hy4",
+          "capabilities": [
+            "thinking",
+            "completion",
+            "tools",
+            "vision"
+          ],
+          "context_length": 1048576,
+          "embedding_length": 6144,
+          "file_type": "BF16",
+          "model_type": "774B",
+          "os": "linux",
+          "remote_host": "https://ollama.com",
+          "remote_model": "hy4",
+          "rootfs": {
+            "diff_ids": [],
+            "type": "layers"
+          }
+        }
+      },
+      "manifest": {
+        "url": "https://registry.ollama.ai/v2/library/hy4/manifests/cloud",
+        "sha256": "b64f2670523f77c65c05689e4906e0121662aaa32e423729d9355fbbd54a0efd",
+        "data": {
+          "config": {
+            "digest": "sha256:76d38435922a93085377992cec7d14f8072fce15bdbe671876ebc71aebf233f2",
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "size": 298
+          },
+          "layers": [],
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "schemaVersion": 2
+        }
+      },
+      "page": {
+        "url": "https://ollama.com/library/hy4",
+        "sha256": "1f727cfe346d2655ce780b83d1cfd1276b23d204877e9d58b74a09113c56706e",
+        "localText": "public/hy4.txt"
+      }
+    },
+    {
+      "id": "kimi-k3.1-pro",
+      "checkedAt": "2026-12-04T10:23:27.828988+00:00",
+      "registry": {
+        "url": "https://registry.ollama.ai/v2/library/kimi-k3.1-pro/blobs/sha256:b1f6d3932cddb9285d76f8c4bb88e0d24fa61c56cf0fc98852ef14ea1d52c224",
+        "sha256": "b1f6d3932cddb9285d76f8c4bb88e0d24fa61c56cf0fc98852ef14ea1d52c224",
+        "data": {
+          "architecture": "amd64",
+          "base_name": "kimi-k3.1-pro",
+          "capabilities": [
+            "vision",
+            "thinking",
+            "completion",
+            "tools"
+          ],
+          "context_length": 1048576,
+          "embedding_length": 7168,
+          "file_type": "MXFP4",
+          "model_type": "2.81T",
+          "os": "linux",
+          "remote_host": "https://ollama.com",
+          "remote_model": "kimi-k3.1-pro",
+          "rootfs": {
+            "diff_ids": [],
+            "type": "layers"
+          }
+        }
+      },
+      "manifest": {
+        "url": "https://registry.ollama.ai/v2/library/kimi-k3.1-pro/manifests/cloud",
+        "sha256": "f9d7b437bb5a35bfa7eb046527b99b662a6bf826d5be107d144d0564610d7e3e",
+        "data": {
+          "config": {
+            "digest": "sha256:b1f6d3932cddb9285d76f8c4bb88e0d24fa61c56cf0fc98852ef14ea1d52c224",
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "size": 320
+          },
+          "layers": [],
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "schemaVersion": 2
+        }
+      },
+      "page": {
+        "url": "https://ollama.com/library/kimi-k3.1-pro",
+        "sha256": "feac293293993e4591ed4146a4102ec0d87d8d4b4af81ce83d536e4676ff5504",
+        "localText": "public/kimi-k3.1-pro.txt"
+      }
+    },
+    {
+      "id": "gpt-oss:120b",
+      "checkedAt": "2026-12-04T10:23:28.157964+00:00",
+      "registry": {
+        "url": "https://registry.ollama.ai/v2/library/gpt-oss/blobs/sha256:dad8bd034e571c7856a11969a6a9d59a0b8a10a13a39b9f5899b308165d6ddb7",
+        "sha256": "dad8bd034e571c7856a11969a6a9d59a0b8a10a13a39b9f5899b308165d6ddb7",
+        "data": {
+          "architecture": "amd64",
+          "base_name": "gpt-oss:120b",
+          "capabilities": [
+            "completion",
+            "tools",
+            "thinking"
+          ],
+          "context_length": 131072,
+          "embedding_length": 2880,
+          "file_type": "MXFP4",
+          "model_type": "117B",
+          "os": "linux",
+          "remote_host": "https://ollama.com",
+          "remote_model": "gpt-oss:120b",
+          "rootfs": {
+            "diff_ids": [],
+            "type": "layers"
+          }
+        }
+      },
+      "manifest": {
+        "url": "https://registry.ollama.ai/v2/library/gpt-oss/manifests/120b-cloud",
+        "sha256": "ac7f7a1e778577c4418f6a25e46e0b45dced6746c75422d4b343aa1495a022ed",
+        "data": {
+          "config": {
+            "digest": "sha256:dad8bd034e571c7856a11969a6a9d59a0b8a10a13a39b9f5899b308165d6ddb7",
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "size": 307
+          },
+          "layers": [],
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "schemaVersion": 2
+        }
+      },
+      "page": {
+        "url": "https://ollama.com/library/gpt-oss",
+        "sha256": "ce397b932e7576f965e0c84443e19911f3fb84218113fbf30de7aa839bfd11ac",
+        "localText": "public/gpt-oss_120b.txt"
+      }
+    },
+    {
+      "id": "inkling-2-small",
+      "checkedAt": "2026-12-04T10:23:28.182724+00:00",
+      "registry": {
+        "url": "https://registry.ollama.ai/v2/library/inkling-2-small/blobs/sha256:f7a06df13d4aa70386d5a3c20b76e72212c1116339131a1299c0e171f409d341",
+        "sha256": "f7a06df13d4aa70386d5a3c20b76e72212c1116339131a1299c0e171f409d341",
+        "data": {
+          "architecture": "amd64",
+          "base_name": "inkling-2-small",
+          "capabilities": [
+            "completion",
+            "thinking",
+            "tools",
+            "vision"
+          ],
+          "context_length": 1048576,
+          "embedding_length": 4608,
+          "file_type": "NVFP4",
+          "model_type": "594B",
+          "os": "linux",
+          "remote_host": "https://ollama.com",
+          "remote_model": "inkling-2-small",
+          "rootfs": {
+            "diff_ids": [],
+            "type": "layers"
+          }
+        }
+      },
+      "manifest": {
+        "url": "https://registry.ollama.ai/v2/library/inkling-2-small/manifests/cloud",
+        "sha256": "741c3e9e5a2613d647bc3cbc921fd059c58670f91283e42bc91f94195d963e28",
+        "data": {
+          "config": {
+            "digest": "sha256:f7a06df13d4aa70386d5a3c20b76e72212c1116339131a1299c0e171f409d341",
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "size": 323
+          },
+          "layers": [],
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "schemaVersion": 2
+        }
+      },
+      "page": {
+        "url": "https://ollama.com/library/inkling-2-small",
+        "sha256": "47faa71fce7256ee05a53a22e9524bb426ea86ef6d9ae303218f97c4493c02ca",
+        "localText": "public/inkling-2-small.txt"
+      }
+    }
+  ]
+}

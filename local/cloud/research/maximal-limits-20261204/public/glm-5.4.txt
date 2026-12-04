@@ -1,0 +1,189 @@
+glm-5.4
+GitHub
+189.1K
+Download
+Models
+Docs
+Pricing
+Sign in
+Download
+Models
+Docs
+Pricing
+Sign in
+glm-5.4
+3,185
+Downloads
+Updated
+2 days ago
+GLM-5.4 is Z.ai’s new flagship model built on a Loop Transformer architecture.
+GLM-5.4 is Z.ai’s new flagship model built on a Loop Transformer architecture.
+Cancel
+vision
+tools
+thinking
+cloud
+Cost
+/1M tokens
+$1.40
+input
+$0.26
+cached
+$4.40
+output
+Context
+1M
+tokens
+Size
+744B
+parameters
+CLI
+cURL
+Python
+JavaScript
+Get API key
+Documentation
+Documentation
+ollama run glm-5.4:cloud
+curl https://ollama.com/api/chat \
+  -H "Authorization: Bearer $OLLAMA_API_KEY" \
+  -d '{
+    "model": "glm-5.4",
+    "messages": [{"role": "user", "content": "Hello!"}]
+  }'
+import
+os
+from
+ollama
+import
+Client
+
+client = Client(
+    host=
+'https://ollama.com'
+,
+    headers={
+'Authorization'
+:
+'Bearer '
++ os.environ[
+'OLLAMA_API_KEY'
+]},
+)
+
+response = client.chat(
+    model=
+'glm-5.4'
+,
+    messages=[{
+'role'
+:
+'user'
+,
+'content'
+:
+'Hello!'
+}],
+)
+print
+(response.message.content)
+import
+{ Ollama }
+from
+'ollama'
+const
+ollama =
+new
+Ollama({
+  host:
+'https://ollama.com'
+,
+  headers: { Authorization:
+'Bearer '
++ process.env.OLLAMA_API_KEY },
+})
+const
+response =
+await
+ollama.chat({
+  model:
+'glm-5.4'
+,
+  messages: [{role:
+'user'
+, content:
+'Hello!'
+}],
+})
+console.log(response.message.content)
+Applications
+Claude Code
+ollama launch claude --model glm-5.4:cloud
+OpenCode
+ollama launch opencode --model glm-5.4:cloud
+Hermes Agent
+ollama launch hermes --model glm-5.4:cloud
+OpenClaw
+ollama launch openclaw --model glm-5.4:cloud
+Models
+View all →
+Name
+1 model
+Size / Usage
+Context
+Input
+glm-5.4:cloud
+- · 1M context window · Text, Image · 2 days ago
+glm-5.4:cloud
+-
+1M
+Text, Image
+Readme
+GLM-5.4 is Z.ai’s new flagship model built on a Loop Transformer architecture so the model gets more compute per token with the same number of parameters to be more efficient when compared to larger models.
+Highlights
+1M token context window and up to 128K output tokens
+Uses 10 to 14% fewer output tokens than a non-looped model of the same size in Z.ai’s tests, mostly from shorter thinking
+Largest gains in math, science, and long-context tasks
+Supports tool calling and structured output
+Z.ai has been training GLM-5.4 to use code for work outside regular software development. It can write code to edit a music video, design a robotic arm in FreeCAD, build a full game with physics and combat, and render a 3D scene with custom GLSL shaders.
+Known limitations
+On hard problems GLM-5.4 can think for a very long time before answering. Z.ai says the extra thinking usually improves accuracy, but expect slower responses.
+References
+Z.ai blog post
+Z.ai documentation
+Write
+Preview
+<img src="/assets/library/glm-4.7-flash/8e1f3c2e-cfb1-4516-a57c-312b7daac14a" width="128" />
+
+GLM-5.4 is Z.ai's new flagship model built on a Loop Transformer architecture so the model gets more compute per token with the same number of parameters to be more efficient when compared to larger models. 
+
+### Highlights
+
+- 1M token context window and up to 128K output tokens
+- Uses 10 to 14% fewer output tokens than a non-looped model of the same size in Z.ai's tests, mostly from shorter thinking
+- Largest gains in math, science, and long-context tasks
+- Supports tool calling and structured output
+
+Z.ai has been training GLM-5.4 to use code for work outside regular software development. It can write code to edit a music video, design a robotic arm in FreeCAD, build a full game with physics and combat, and render a 3D scene with custom GLSL shaders.
+
+
+### Known limitations
+
+On hard problems GLM-5.4 can think for a very long time before answering. Z.ai says the extra thinking usually improves accuracy, but expect slower responses.
+
+## References
+
+- [Z.ai blog post](https://z.ai/blog/glm-5.4)
+- [Z.ai documentation](https://docs.z.ai/guides/llm/glm-5.4)
+Paste, drop or click to upload images (.png, .jpeg, .jpg, .svg, .gif)
+© 2026 Ollama
+Blog
+Docs
+GitHub
+Discord
+X (Twitter)
+Support
+Meetups
+Careers
+Privacy
+Terms

@@ -1,0 +1,185 @@
+nemotron-3-ultra
+GitHub
+189.1K
+Download
+Models
+Docs
+Pricing
+Sign in
+Download
+Models
+Docs
+Pricing
+Sign in
+nemotron-3-ultra
+164.6K
+Downloads
+Updated
+6 months ago
+NVIDIA Nemotron 3 Ultra is built for high-throughput reasoning and long-running agent workflows.
+NVIDIA Nemotron 3 Ultra is built for high-throughput reasoning and long-running agent workflows.
+Cancel
+tools
+thinking
+cloud
+Cost
+/1M tokens
+$0.10
+input
+$0.10
+cached
+$3.00
+output
+Context
+256K
+tokens
+Size
+550B
+parameters
+CLI
+cURL
+Python
+JavaScript
+Get API key
+Documentation
+Documentation
+ollama run nemotron-3-ultra:cloud
+curl https://ollama.com/api/chat \
+  -H "Authorization: Bearer $OLLAMA_API_KEY" \
+  -d '{
+    "model": "nemotron-3-ultra",
+    "messages": [{"role": "user", "content": "Hello!"}]
+  }'
+import
+os
+from
+ollama
+import
+Client
+
+client = Client(
+    host=
+'https://ollama.com'
+,
+    headers={
+'Authorization'
+:
+'Bearer '
++ os.environ[
+'OLLAMA_API_KEY'
+]},
+)
+
+response = client.chat(
+    model=
+'nemotron-3-ultra'
+,
+    messages=[{
+'role'
+:
+'user'
+,
+'content'
+:
+'Hello!'
+}],
+)
+print
+(response.message.content)
+import
+{ Ollama }
+from
+'ollama'
+const
+ollama =
+new
+Ollama({
+  host:
+'https://ollama.com'
+,
+  headers: { Authorization:
+'Bearer '
++ process.env.OLLAMA_API_KEY },
+})
+const
+response =
+await
+ollama.chat({
+  model:
+'nemotron-3-ultra'
+,
+  messages: [{role:
+'user'
+, content:
+'Hello!'
+}],
+})
+console.log(response.message.content)
+Applications
+Claude Code
+ollama launch claude --model nemotron-3-ultra:cloud
+OpenCode
+ollama launch opencode --model nemotron-3-ultra:cloud
+Hermes Agent
+ollama launch hermes --model nemotron-3-ultra:cloud
+OpenClaw
+ollama launch openclaw --model nemotron-3-ultra:cloud
+Models
+View all →
+Name
+1 model
+Size / Usage
+Context
+Input
+nemotron-3-ultra:cloud
+- · 256K context window · Text · 6 months ago
+nemotron-3-ultra:cloud
+-
+256K
+Text
+Readme
+NVIDIA Nemotron 3 Ultra is a 550 billion parameter (55B active) open model from NVIDIA built for long-running, agentic workflows with fast and affordable performance across hundreds of tool calls.
+Model highlights
+Built for long-running agents:
+Tuned for agent orchestration, coding agents, deep research, and complex enterprise workflows that run across hundreds of steps.
+1M token context:
+Keep entire codebases, long tool histories, and research trails in context without losing the thread.
+Frontier reasoning, high efficiency:
+550B total parameters with only 55B active per token, and optimized for NVFP4, NVIDIA’s 4-bit floating point format that packs the model into less memory and runs faster.
+Benchmarks
+Nemotron 3 Ultra leads on accuracy across agent productivity, instruction following, and long-context tasks, while delivering leading throughput—saving up to 30% on costs compared to other leading open models.
+Figure 1: Nemotron 3 Ultra leads among open models on agentic benchmarks for agent productivity, coding, and instruction following.
+Reference
+NVIDIA Nemotron 3 Ultra blog
+Write
+Preview
+NVIDIA Nemotron 3 Ultra is a 550 billion parameter (55B active) open model from NVIDIA built for long-running, agentic workflows with fast and affordable performance across hundreds of tool calls.
+
+### Model highlights
+
+- **Built for long-running agents:** Tuned for agent orchestration, coding agents, deep research, and complex enterprise workflows that run across hundreds of steps.
+- **1M token context:** Keep entire codebases, long tool histories, and research trails in context without losing the thread.
+- **Frontier reasoning, high efficiency:** 550B total parameters with only 55B active per token, and optimized for NVFP4, NVIDIA’s 4-bit floating point format that packs the model into less memory and runs faster.
+
+### Benchmarks
+
+Nemotron 3 Ultra leads on accuracy across agent productivity, instruction following, and long-context tasks, while delivering leading throughput—saving up to 30% on costs compared to other leading open models.
+
+![Table showing Nemotron 3 Ultra leading among open models on agentic benchmarks for agent productivity, coding, and instruction following.](https://files.ollama.com/nemotron-3-ultra-agentic-benchmarks.png)
+*Figure 1: Nemotron 3 Ultra leads among open models on agentic benchmarks for agent productivity, coding, and instruction following.*
+
+### Reference
+
+- [NVIDIA Nemotron 3 Ultra blog](https://developer.nvidia.com/blog/nvidia-nemotron-3-ultra-powers-faster-more-efficient-reasoning-for-long-running-agents/)
+Paste, drop or click to upload images (.png, .jpeg, .jpg, .svg, .gif)
+© 2026 Ollama
+Blog
+Docs
+GitHub
+Discord
+X (Twitter)
+Support
+Meetups
+Careers
+Privacy
+Terms

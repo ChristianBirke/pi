@@ -1,0 +1,2776 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-04T10:33:16.872614+00:00",
+  "catalogSha256": "acf90a42212abfab70708fc7650bde38644854af32b0146ab5a82941dc2d36c8",
+  "piCommit": "867444aa64f64a5dd69efe74a620530fa5fd37ea",
+  "piVersion": "1.8.0",
+  "t3Version": "0.1.13",
+  "t3Commit": "bc0f04da94f6",
+  "modelCount": 26,
+  "unknownMeaning": "null means unknown or not measured, never zero or unsupported",
+  "liveConfigChangesApplied": false,
+  "models": [
+    {
+      "id": "beam",
+      "registryContextTokens": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/beam/blobs/sha256:54ada1eb5e4ca79fb895e69b6d945657e88e9d77918a0b6863a87b69ab1aa9e6",
+      "contextManifest": "https://registry.ollama.ai/v2/library/beam/manifests/cloud",
+      "registryVerifiedAt": "2026-12-04T10:23:24.257579+00:00",
+      "registryRemoteModel": "beam",
+      "registryDigestVerified": true,
+      "apiReportedOutputCeilingTokens": 131072,
+      "apiCeilingCheckedAt": "2026-12-04T10:17:10.931096+00:00",
+      "apiCeilingMethod": "prior numeric HTTP400 validation; not repeated here",
+      "apiCeilingSource": "https://ollama.com/v1/chat/completions",
+      "configuredMaxTokens": 131072,
+      "configuredAcceptanceStatus": 200,
+      "configuredAcceptanceProvenance": "../../output-limits.json",
+      "publishedOutputMaximum": null,
+      "architectureContextMaximumTokens": null,
+      "architectureContextEvidence": "Exact theoretical maximum not established; rounded model-page claims and contradictions are documented in report. Served registry value is authoritative for this profile.",
+      "measuredMaximumGeneratedLengthTokens": null,
+      "actualShortProbeObservations": [],
+      "usefulContextQualityMeasured": false,
+      "independentReasoningMaximumTokens": null,
+      "sharedInputOutputPolicy": "Pi uses one context window for estimated input plus output and margin; hosted accounting not benchmarked per model",
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "reasoning_effort / reasoning.effort; exact hosted model levels not retrieved",
+        "source": "https://docs.ollama.com/api/openai-compatibility"
+      },
+      "rateTokensPerMinute": null,
+      "rateRequestsPerMinute": null,
+      "serviceTimeoutSeconds": null,
+      "streamDurationLimitSeconds": null,
+      "clientTimeoutPolicy": "Pi SDK request timeout and HTTP idle default 300000ms; T3 worker duration limit unknown",
+      "defaultProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 1048576,
+        "thinking": "existing lowest/off behavior until verified control mapping"
+      },
+      "maxCapabilityProfile": {
+        "maxTokens": 131072,
+        "contextWindow": 1048576,
+        "status": "proposal",
+        "basis": "API envelope only; experimental generation capability",
+        "thinking": "highest verified hosted effort for complex tasks after model-level mapping validation; not currently configurable"
+      },
+      "experimentalApiEnvelope": {
+        "maxTokens": 131072,
+        "fullGenerationValidated": false
+      },
+      "occupancyExamples": [
+        {
+          "fraction": 0.25,
+          "estimatedInputTokens": 262144,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 131072
+        },
+        {
+          "fraction": 0.5,
+          "estimatedInputTokens": 524288,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 131072
+        },
+        {
+          "fraction": 0.75,
+          "estimatedInputTokens": 786432,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 131072
+        },
+        {
+          "fraction": 0.9,
+          "estimatedInputTokens": 943718,
+          "currentBudget": 32768,
+          "defaultBudget": 32768,
+          "maxProfileBudget": 32768,
+          "experimentalApiEnvelopeBudget": 32768
+        },
+        {
+          "fraction": 0.98,
+          "estimatedInputTokens": 1027604,
+          "currentBudget": 16876,
+          "defaultBudget": 16876,
+          "maxProfileBudget": 16876,
+          "experimentalApiEnvelopeBudget": 16876
+        }
+      ],
+      "bottleneck": "context clamp near fullness; startup snapshots; reasoning controls hidden",
+      "modelPage": "https://ollama.com/library/beam",
+      "modelPageText": "public/beam.txt",
+      "notes": [
+        "MAX is a bounded request-envelope proposal, not a proven generation maximum; acceptance at raised budget pending"
+      ]
+    },
+    {
+      "id": "deepseek-v4-pro:0813",
+      "registryContextTokens": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/deepseek-v4-pro/blobs/sha256:ecb497165d73b0caaf3752ff933f17749a150e89c8715555ab345b479feeba96",
+      "contextManifest": "https://registry.ollama.ai/v2/library/deepseek-v4-pro/manifests/0813-cloud",
+      "registryVerifiedAt": "2026-12-04T10:23:26.665766+00:00",
+      "registryRemoteModel": "deepseek-v4-pro:0813",
+      "registryDigestVerified": true,
+      "apiReportedOutputCeilingTokens": 393216,
+      "apiCeilingCheckedAt": "2026-12-04T10:17:10.931096+00:00",
+      "apiCeilingMethod": "prior numeric HTTP400 validation; not repeated here",
+      "apiCeilingSource": "https://ollama.com/v1/chat/completions",
+      "configuredMaxTokens": 131072,
+      "configuredAcceptanceStatus": 200,
+      "configuredAcceptanceProvenance": "../../output-limits.json",
+      "publishedOutputMaximum": {
+        "label": "384K",
+        "source": "https://api-docs.deepseek.com/quick_start/pricing/",
+        "checkedDate": "2026-12-04",
+        "profileInterpretationTokens": 393216,
+        "rounding": "K kept as publisher label; binary interpretation for profile is a policy choice, not publisher exact integer"
+      },
+      "architectureContextMaximumTokens": null,
+      "architectureContextEvidence": "Exact theoretical maximum not established; rounded model-page claims and contradictions are documented in report. Served registry value is authoritative for this profile.",
+      "measuredMaximumGeneratedLengthTokens": null,
+      "actualShortProbeObservations": [],
+      "usefulContextQualityMeasured": false,
+      "independentReasoningMaximumTokens": null,
+      "sharedInputOutputPolicy": "Pi uses one context window for estimated input plus output and margin; hosted accounting not benchmarked per model",
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "reasoning_effort / reasoning.effort; exact hosted model levels not retrieved",
+        "source": "https://docs.ollama.com/api/openai-compatibility",
+        "publisherControl": "non-thinking and thinking supported; hosted effort ladder unverified"
+      },
+      "rateTokensPerMinute": null,
+      "rateRequestsPerMinute": null,
+      "serviceTimeoutSeconds": null,
+      "streamDurationLimitSeconds": null,
+      "clientTimeoutPolicy": "Pi SDK request timeout and HTTP idle default 300000ms; T3 worker duration limit unknown",
+      "defaultProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 1048576,
+        "thinking": "existing lowest/off behavior until verified control mapping"
+      },
+      "maxCapabilityProfile": {
+        "maxTokens": 393216,
+        "contextWindow": 1048576,
+        "status": "proposal",
+        "basis": "published output and API envelope",
+        "thinking": "highest verified hosted effort for complex tasks after model-level mapping validation; not currently configurable"
+      },
+      "experimentalApiEnvelope": {
+        "maxTokens": 393216,
+        "fullGenerationValidated": false
+      },
+      "occupancyExamples": [
+        {
+          "fraction": 0.25,
+          "estimatedInputTokens": 262144,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 393216,
+          "experimentalApiEnvelopeBudget": 393216
+        },
+        {
+          "fraction": 0.5,
+          "estimatedInputTokens": 524288,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 393216,
+          "experimentalApiEnvelopeBudget": 393216
+        },
+        {
+          "fraction": 0.75,
+          "estimatedInputTokens": 786432,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 144179,
+          "experimentalApiEnvelopeBudget": 144179
+        },
+        {
+          "fraction": 0.9,
+          "estimatedInputTokens": 943718,
+          "currentBudget": 32768,
+          "defaultBudget": 32768,
+          "maxProfileBudget": 32768,
+          "experimentalApiEnvelopeBudget": 32768
+        },
+        {
+          "fraction": 0.98,
+          "estimatedInputTokens": 1027604,
+          "currentBudget": 16876,
+          "defaultBudget": 16876,
+          "maxProfileBudget": 16876,
+          "experimentalApiEnvelopeBudget": 16876
+        }
+      ],
+      "bottleneck": "context clamp near fullness; startup snapshots; reasoning controls hidden; chosen 128K cap below API ceiling",
+      "modelPage": "https://ollama.com/library/deepseek-v4-pro",
+      "modelPageText": "public/deepseek-v4-pro_0813.txt",
+      "notes": []
+    },
+    {
+      "id": "deepseek-v4.1-flash",
+      "registryContextTokens": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/deepseek-v4.1-flash/blobs/sha256:59e7a5e66b31901d6b949f68d965e2964be790c18b251e7299ef259751ae67e2",
+      "contextManifest": "https://registry.ollama.ai/v2/library/deepseek-v4.1-flash/manifests/cloud",
+      "registryVerifiedAt": "2026-12-04T10:23:23.399394+00:00",
+      "registryRemoteModel": "deepseek-v4.1-flash:1017",
+      "registryDigestVerified": true,
+      "apiReportedOutputCeilingTokens": 393216,
+      "apiCeilingCheckedAt": "2026-12-04T10:17:10.931096+00:00",
+      "apiCeilingMethod": "prior numeric HTTP400 validation; not repeated here",
+      "apiCeilingSource": "https://ollama.com/v1/chat/completions",
+      "configuredMaxTokens": 131072,
+      "configuredAcceptanceStatus": 200,
+      "configuredAcceptanceProvenance": "../../output-limits.json",
+      "publishedOutputMaximum": {
+        "label": "384K",
+        "source": "https://api-docs.deepseek.com/quick_start/pricing/",
+        "checkedDate": "2026-12-04",
+        "profileInterpretationTokens": 393216,
+        "rounding": "K kept as publisher label; binary interpretation for profile is a policy choice, not publisher exact integer"
+      },
+      "architectureContextMaximumTokens": null,
+      "architectureContextEvidence": "Exact theoretical maximum not established; rounded model-page claims and contradictions are documented in report. Served registry value is authoritative for this profile.",
+      "measuredMaximumGeneratedLengthTokens": null,
+      "actualShortProbeObservations": [
+        {
+          "model": "deepseek-v4.1-flash",
+          "field": "max_tokens",
+          "budget": 393216,
+          "acceptanceOnly": true,
+          "endpoint": "https://ollama.com/v1/chat/completions",
+          "checkedAt": "2026-12-04T10:26:41.323020+00:00",
+          "status": 200,
+          "finishReasons": [],
+          "clientStop": "closed_after_headers",
+          "receivedTextCharacters": 0,
+          "elapsedSeconds": 0.684
+        }
+      ],
+      "usefulContextQualityMeasured": false,
+      "independentReasoningMaximumTokens": null,
+      "sharedInputOutputPolicy": "Pi uses one context window for estimated input plus output and margin; hosted accounting not benchmarked per model",
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "reasoning_effort / reasoning.effort; exact hosted model levels not retrieved",
+        "source": "https://docs.ollama.com/api/openai-compatibility",
+        "publisherControl": "non-thinking and thinking supported; hosted effort ladder unverified"
+      },
+      "rateTokensPerMinute": null,
+      "rateRequestsPerMinute": null,
+      "serviceTimeoutSeconds": null,
+      "streamDurationLimitSeconds": null,
+      "clientTimeoutPolicy": "Pi SDK request timeout and HTTP idle default 300000ms; T3 worker duration limit unknown",
+      "defaultProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 1048576,
+        "thinking": "existing lowest/off behavior until verified control mapping"
+      },
+      "maxCapabilityProfile": {
+        "maxTokens": 393216,
+        "contextWindow": 1048576,
+        "status": "proposal",
+        "basis": "published output and API envelope",
+        "thinking": "highest verified hosted effort for complex tasks after model-level mapping validation; not currently configurable"
+      },
+      "experimentalApiEnvelope": {
+        "maxTokens": 393216,
+        "fullGenerationValidated": false
+      },
+      "occupancyExamples": [
+        {
+          "fraction": 0.25,
+          "estimatedInputTokens": 262144,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 393216,
+          "experimentalApiEnvelopeBudget": 393216
+        },
+        {
+          "fraction": 0.5,
+          "estimatedInputTokens": 524288,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 393216,
+          "experimentalApiEnvelopeBudget": 393216
+        },
+        {
+          "fraction": 0.75,
+          "estimatedInputTokens": 786432,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 144179,
+          "experimentalApiEnvelopeBudget": 144179
+        },
+        {
+          "fraction": 0.9,
+          "estimatedInputTokens": 943718,
+          "currentBudget": 32768,
+          "defaultBudget": 32768,
+          "maxProfileBudget": 32768,
+          "experimentalApiEnvelopeBudget": 32768
+        },
+        {
+          "fraction": 0.98,
+          "estimatedInputTokens": 1027604,
+          "currentBudget": 16876,
+          "defaultBudget": 16876,
+          "maxProfileBudget": 16876,
+          "experimentalApiEnvelopeBudget": 16876
+        }
+      ],
+      "bottleneck": "context clamp near fullness; startup snapshots; reasoning controls hidden; chosen 128K cap below API ceiling",
+      "modelPage": "https://ollama.com/library/deepseek-v4.1-flash",
+      "modelPageText": "public/deepseek-v4.1-flash.txt",
+      "notes": []
+    },
+    {
+      "id": "deepseek-v4.1-flash:1017",
+      "registryContextTokens": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/deepseek-v4.1-flash/blobs/sha256:59e7a5e66b31901d6b949f68d965e2964be790c18b251e7299ef259751ae67e2",
+      "contextManifest": "https://registry.ollama.ai/v2/library/deepseek-v4.1-flash/manifests/1017-cloud",
+      "registryVerifiedAt": "2026-12-04T10:23:26.682568+00:00",
+      "registryRemoteModel": "deepseek-v4.1-flash:1017",
+      "registryDigestVerified": true,
+      "apiReportedOutputCeilingTokens": 393216,
+      "apiCeilingCheckedAt": "2026-12-04T10:17:10.931096+00:00",
+      "apiCeilingMethod": "prior numeric HTTP400 validation; not repeated here",
+      "apiCeilingSource": "https://ollama.com/v1/chat/completions",
+      "configuredMaxTokens": 131072,
+      "configuredAcceptanceStatus": 200,
+      "configuredAcceptanceProvenance": "../../output-limits.json",
+      "publishedOutputMaximum": {
+        "label": "384K",
+        "source": "https://api-docs.deepseek.com/quick_start/pricing/",
+        "checkedDate": "2026-12-04",
+        "profileInterpretationTokens": 393216,
+        "rounding": "K kept as publisher label; binary interpretation for profile is a policy choice, not publisher exact integer"
+      },
+      "architectureContextMaximumTokens": null,
+      "architectureContextEvidence": "Exact theoretical maximum not established; rounded model-page claims and contradictions are documented in report. Served registry value is authoritative for this profile.",
+      "measuredMaximumGeneratedLengthTokens": null,
+      "actualShortProbeObservations": [],
+      "usefulContextQualityMeasured": false,
+      "independentReasoningMaximumTokens": null,
+      "sharedInputOutputPolicy": "Pi uses one context window for estimated input plus output and margin; hosted accounting not benchmarked per model",
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "reasoning_effort / reasoning.effort; exact hosted model levels not retrieved",
+        "source": "https://docs.ollama.com/api/openai-compatibility",
+        "publisherControl": "non-thinking and thinking supported; hosted effort ladder unverified"
+      },
+      "rateTokensPerMinute": null,
+      "rateRequestsPerMinute": null,
+      "serviceTimeoutSeconds": null,
+      "streamDurationLimitSeconds": null,
+      "clientTimeoutPolicy": "Pi SDK request timeout and HTTP idle default 300000ms; T3 worker duration limit unknown",
+      "defaultProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 1048576,
+        "thinking": "existing lowest/off behavior until verified control mapping"
+      },
+      "maxCapabilityProfile": {
+        "maxTokens": 393216,
+        "contextWindow": 1048576,
+        "status": "proposal",
+        "basis": "published output and API envelope",
+        "thinking": "highest verified hosted effort for complex tasks after model-level mapping validation; not currently configurable"
+      },
+      "experimentalApiEnvelope": {
+        "maxTokens": 393216,
+        "fullGenerationValidated": false
+      },
+      "occupancyExamples": [
+        {
+          "fraction": 0.25,
+          "estimatedInputTokens": 262144,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 393216,
+          "experimentalApiEnvelopeBudget": 393216
+        },
+        {
+          "fraction": 0.5,
+          "estimatedInputTokens": 524288,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 393216,
+          "experimentalApiEnvelopeBudget": 393216
+        },
+        {
+          "fraction": 0.75,
+          "estimatedInputTokens": 786432,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 144179,
+          "experimentalApiEnvelopeBudget": 144179
+        },
+        {
+          "fraction": 0.9,
+          "estimatedInputTokens": 943718,
+          "currentBudget": 32768,
+          "defaultBudget": 32768,
+          "maxProfileBudget": 32768,
+          "experimentalApiEnvelopeBudget": 32768
+        },
+        {
+          "fraction": 0.98,
+          "estimatedInputTokens": 1027604,
+          "currentBudget": 16876,
+          "defaultBudget": 16876,
+          "maxProfileBudget": 16876,
+          "experimentalApiEnvelopeBudget": 16876
+        }
+      ],
+      "bottleneck": "context clamp near fullness; startup snapshots; reasoning controls hidden; chosen 128K cap below API ceiling",
+      "modelPage": "https://ollama.com/library/deepseek-v4.1-flash",
+      "modelPageText": "public/deepseek-v4.1-flash_1017.txt",
+      "notes": []
+    },
+    {
+      "id": "ergo",
+      "registryContextTokens": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/ergo/blobs/sha256:0291ce8597ece0c7bbb6ca2780fcdabbee233dbcc9600b19758778caa04d1262",
+      "contextManifest": "https://registry.ollama.ai/v2/library/ergo/manifests/cloud",
+      "registryVerifiedAt": "2026-12-04T10:23:23.398822+00:00",
+      "registryRemoteModel": "ergo",
+      "registryDigestVerified": true,
+      "apiReportedOutputCeilingTokens": 131072,
+      "apiCeilingCheckedAt": "2026-12-04T10:17:10.931096+00:00",
+      "apiCeilingMethod": "prior numeric HTTP400 validation; not repeated here",
+      "apiCeilingSource": "https://ollama.com/v1/chat/completions",
+      "configuredMaxTokens": 131072,
+      "configuredAcceptanceStatus": 200,
+      "configuredAcceptanceProvenance": "../../output-limits.json",
+      "publishedOutputMaximum": {
+        "label": "128K",
+        "source": "https://ollama.com/library/ergo",
+        "checkedDate": "2026-12-04",
+        "profileInterpretationTokens": 131072,
+        "rounding": "K kept as publisher label; binary interpretation for profile is a policy choice, not publisher exact integer"
+      },
+      "architectureContextMaximumTokens": null,
+      "architectureContextEvidence": "Exact theoretical maximum not established; rounded model-page claims and contradictions are documented in report. Served registry value is authoritative for this profile.",
+      "measuredMaximumGeneratedLengthTokens": null,
+      "actualShortProbeObservations": [
+        {
+          "model": "ergo",
+          "field": "max_tokens",
+          "budget": 8,
+          "acceptanceOnly": false,
+          "endpoint": "https://ollama.com/v1/chat/completions",
+          "checkedAt": "2026-12-04T10:26:42.007127+00:00",
+          "status": 200,
+          "finishReasons": [
+            "length"
+          ],
+          "clientStop": "done",
+          "usage": {
+            "prompt_tokens": 86,
+            "completion_tokens": 16,
+            "total_tokens": 102,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "receivedTextCharacters": 58,
+          "elapsedSeconds": 2.322
+        },
+        {
+          "model": "ergo",
+          "field": "max_completion_tokens",
+          "budget": 8,
+          "acceptanceOnly": false,
+          "endpoint": "https://ollama.com/v1/chat/completions",
+          "checkedAt": "2026-12-04T10:26:44.329556+00:00",
+          "status": 200,
+          "finishReasons": [
+            "stop"
+          ],
+          "clientStop": "done",
+          "usage": {
+            "prompt_tokens": 86,
+            "completion_tokens": 377,
+            "total_tokens": 463,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "receivedTextCharacters": 348,
+          "elapsedSeconds": 2.405
+        }
+      ],
+      "usefulContextQualityMeasured": false,
+      "independentReasoningMaximumTokens": null,
+      "sharedInputOutputPolicy": "Pi uses one context window for estimated input plus output and margin; hosted accounting not benchmarked per model",
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "reasoning_effort / reasoning.effort; exact hosted model levels not retrieved",
+        "source": "https://docs.ollama.com/api/openai-compatibility"
+      },
+      "rateTokensPerMinute": null,
+      "rateRequestsPerMinute": null,
+      "serviceTimeoutSeconds": null,
+      "streamDurationLimitSeconds": null,
+      "clientTimeoutPolicy": "Pi SDK request timeout and HTTP idle default 300000ms; T3 worker duration limit unknown",
+      "defaultProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 1048576,
+        "thinking": "existing lowest/off behavior until verified control mapping"
+      },
+      "maxCapabilityProfile": {
+        "maxTokens": 131072,
+        "contextWindow": 1048576,
+        "status": "proposal",
+        "basis": "published output and API envelope",
+        "thinking": "highest verified hosted effort for complex tasks after model-level mapping validation; not currently configurable"
+      },
+      "experimentalApiEnvelope": {
+        "maxTokens": 131072,
+        "fullGenerationValidated": false
+      },
+      "occupancyExamples": [
+        {
+          "fraction": 0.25,
+          "estimatedInputTokens": 262144,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 131072
+        },
+        {
+          "fraction": 0.5,
+          "estimatedInputTokens": 524288,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 131072
+        },
+        {
+          "fraction": 0.75,
+          "estimatedInputTokens": 786432,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 131072
+        },
+        {
+          "fraction": 0.9,
+          "estimatedInputTokens": 943718,
+          "currentBudget": 32768,
+          "defaultBudget": 32768,
+          "maxProfileBudget": 32768,
+          "experimentalApiEnvelopeBudget": 32768
+        },
+        {
+          "fraction": 0.98,
+          "estimatedInputTokens": 1027604,
+          "currentBudget": 16876,
+          "defaultBudget": 16876,
+          "maxProfileBudget": 16876,
+          "experimentalApiEnvelopeBudget": 16876
+        }
+      ],
+      "bottleneck": "context clamp near fullness; startup snapshots; reasoning controls hidden",
+      "modelPage": "https://ollama.com/library/ergo",
+      "modelPageText": "public/ergo.txt",
+      "notes": []
+    },
+    {
+      "id": "gemma4:31b",
+      "registryContextTokens": 262144,
+      "contextSource": "https://registry.ollama.ai/v2/library/gemma4/blobs/sha256:b69d70e2f82294a6156922e0598c4a27e28b810c4c5eb67da19f43a9299193c7",
+      "contextManifest": "https://registry.ollama.ai/v2/library/gemma4/manifests/31b-cloud",
+      "registryVerifiedAt": "2026-12-04T10:23:25.890617+00:00",
+      "registryRemoteModel": "gemma4:31b",
+      "registryDigestVerified": true,
+      "apiReportedOutputCeilingTokens": 262144,
+      "apiCeilingCheckedAt": "2026-12-04T10:17:10.931096+00:00",
+      "apiCeilingMethod": "prior numeric HTTP400 validation; not repeated here",
+      "apiCeilingSource": "https://ollama.com/v1/chat/completions",
+      "configuredMaxTokens": 131072,
+      "configuredAcceptanceStatus": 200,
+      "configuredAcceptanceProvenance": "../../output-limits.json",
+      "publishedOutputMaximum": null,
+      "architectureContextMaximumTokens": null,
+      "architectureContextEvidence": "Exact theoretical maximum not established; rounded model-page claims and contradictions are documented in report. Served registry value is authoritative for this profile.",
+      "measuredMaximumGeneratedLengthTokens": null,
+      "actualShortProbeObservations": [],
+      "usefulContextQualityMeasured": false,
+      "independentReasoningMaximumTokens": null,
+      "sharedInputOutputPolicy": "Pi uses one context window for estimated input plus output and margin; hosted accounting not benchmarked per model",
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "reasoning_effort / reasoning.effort; exact hosted model levels not retrieved",
+        "source": "https://docs.ollama.com/api/openai-compatibility"
+      },
+      "rateTokensPerMinute": null,
+      "rateRequestsPerMinute": null,
+      "serviceTimeoutSeconds": null,
+      "streamDurationLimitSeconds": null,
+      "clientTimeoutPolicy": "Pi SDK request timeout and HTTP idle default 300000ms; T3 worker duration limit unknown",
+      "defaultProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 262144,
+        "thinking": "existing lowest/off behavior until verified control mapping"
+      },
+      "maxCapabilityProfile": {
+        "maxTokens": 262144,
+        "contextWindow": 262144,
+        "status": "proposal",
+        "basis": "API envelope only; experimental generation capability",
+        "thinking": "highest verified hosted effort for complex tasks after model-level mapping validation; not currently configurable"
+      },
+      "experimentalApiEnvelope": {
+        "maxTokens": 262144,
+        "fullGenerationValidated": false
+      },
+      "occupancyExamples": [
+        {
+          "fraction": 0.25,
+          "estimatedInputTokens": 65536,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 186777,
+          "experimentalApiEnvelopeBudget": 186777
+        },
+        {
+          "fraction": 0.5,
+          "estimatedInputTokens": 131072,
+          "currentBudget": 111411,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 111411,
+          "experimentalApiEnvelopeBudget": 111411
+        },
+        {
+          "fraction": 0.75,
+          "estimatedInputTokens": 196608,
+          "currentBudget": 36044,
+          "defaultBudget": 36044,
+          "maxProfileBudget": 36044,
+          "experimentalApiEnvelopeBudget": 36044
+        },
+        {
+          "fraction": 0.9,
+          "estimatedInputTokens": 235929,
+          "currentBudget": 22119,
+          "defaultBudget": 22119,
+          "maxProfileBudget": 22119,
+          "experimentalApiEnvelopeBudget": 22119
+        },
+        {
+          "fraction": 0.98,
+          "estimatedInputTokens": 256901,
+          "currentBudget": 1147,
+          "defaultBudget": 1147,
+          "maxProfileBudget": 1147,
+          "experimentalApiEnvelopeBudget": 1147
+        }
+      ],
+      "bottleneck": "context clamp near fullness; startup snapshots; reasoning controls hidden; chosen 128K cap below API ceiling",
+      "modelPage": "https://ollama.com/library/gemma4",
+      "modelPageText": "public/gemma4_31b.txt",
+      "notes": [
+        "MAX is a bounded request-envelope proposal, not a proven generation maximum; acceptance at raised budget pending"
+      ]
+    },
+    {
+      "id": "glm-5.2",
+      "registryContextTokens": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/glm-5.2/blobs/sha256:784a49461fd8d64e6562d72f44fc31e5fa87ff020b99446ea58f793b7b53245d",
+      "contextManifest": "https://registry.ollama.ai/v2/library/glm-5.2/manifests/cloud",
+      "registryVerifiedAt": "2026-12-04T10:23:24.228890+00:00",
+      "registryRemoteModel": "glm-5.2",
+      "registryDigestVerified": true,
+      "apiReportedOutputCeilingTokens": 131072,
+      "apiCeilingCheckedAt": "2026-12-04T10:17:10.931096+00:00",
+      "apiCeilingMethod": "prior numeric HTTP400 validation; not repeated here",
+      "apiCeilingSource": "https://ollama.com/v1/chat/completions",
+      "configuredMaxTokens": 131072,
+      "configuredAcceptanceStatus": 200,
+      "configuredAcceptanceProvenance": "../../output-limits.json",
+      "publishedOutputMaximum": {
+        "label": "128K",
+        "source": "https://docs.z.ai/guides/llm/glm-5.2",
+        "checkedDate": "2026-12-04",
+        "profileInterpretationTokens": 131072,
+        "rounding": "K kept as publisher label; binary interpretation for profile is a policy choice, not publisher exact integer"
+      },
+      "architectureContextMaximumTokens": null,
+      "architectureContextEvidence": "Exact theoretical maximum not established; rounded model-page claims and contradictions are documented in report. Served registry value is authoritative for this profile.",
+      "measuredMaximumGeneratedLengthTokens": null,
+      "actualShortProbeObservations": [],
+      "usefulContextQualityMeasured": false,
+      "independentReasoningMaximumTokens": null,
+      "sharedInputOutputPolicy": "Pi uses one context window for estimated input plus output and margin; hosted accounting not benchmarked per model",
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "reasoning_effort / reasoning.effort; exact hosted model levels not retrieved",
+        "source": "https://docs.ollama.com/api/openai-compatibility"
+      },
+      "rateTokensPerMinute": null,
+      "rateRequestsPerMinute": null,
+      "serviceTimeoutSeconds": null,
+      "streamDurationLimitSeconds": null,
+      "clientTimeoutPolicy": "Pi SDK request timeout and HTTP idle default 300000ms; T3 worker duration limit unknown",
+      "defaultProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 1048576,
+        "thinking": "existing lowest/off behavior until verified control mapping"
+      },
+      "maxCapabilityProfile": {
+        "maxTokens": 131072,
+        "contextWindow": 1048576,
+        "status": "proposal",
+        "basis": "published output and API envelope",
+        "thinking": "highest verified hosted effort for complex tasks after model-level mapping validation; not currently configurable"
+      },
+      "experimentalApiEnvelope": {
+        "maxTokens": 131072,
+        "fullGenerationValidated": false
+      },
+      "occupancyExamples": [
+        {
+          "fraction": 0.25,
+          "estimatedInputTokens": 262144,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 131072
+        },
+        {
+          "fraction": 0.5,
+          "estimatedInputTokens": 524288,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 131072
+        },
+        {
+          "fraction": 0.75,
+          "estimatedInputTokens": 786432,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 131072
+        },
+        {
+          "fraction": 0.9,
+          "estimatedInputTokens": 943718,
+          "currentBudget": 32768,
+          "defaultBudget": 32768,
+          "maxProfileBudget": 32768,
+          "experimentalApiEnvelopeBudget": 32768
+        },
+        {
+          "fraction": 0.98,
+          "estimatedInputTokens": 1027604,
+          "currentBudget": 16876,
+          "defaultBudget": 16876,
+          "maxProfileBudget": 16876,
+          "experimentalApiEnvelopeBudget": 16876
+        }
+      ],
+      "bottleneck": "context clamp near fullness; startup snapshots; reasoning controls hidden",
+      "modelPage": "https://ollama.com/library/glm-5.2",
+      "modelPageText": "public/glm-5.2.txt",
+      "notes": []
+    },
+    {
+      "id": "glm-5.3",
+      "registryContextTokens": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/glm-5.3/blobs/sha256:a010b879d3ae27da8d6c10f5e8cb9dda5b1b1e4f94f9d7353469c0d55e0877a0",
+      "contextManifest": "https://registry.ollama.ai/v2/library/glm-5.3/manifests/cloud",
+      "registryVerifiedAt": "2026-12-04T10:23:25.436295+00:00",
+      "registryRemoteModel": "glm-5.3",
+      "registryDigestVerified": true,
+      "apiReportedOutputCeilingTokens": 1048576,
+      "apiCeilingCheckedAt": "2026-12-04T10:17:10.931096+00:00",
+      "apiCeilingMethod": "prior numeric HTTP400 validation; not repeated here",
+      "apiCeilingSource": "https://ollama.com/v1/chat/completions",
+      "configuredMaxTokens": 131072,
+      "configuredAcceptanceStatus": 200,
+      "configuredAcceptanceProvenance": "../../output-limits.json",
+      "publishedOutputMaximum": {
+        "label": "128K",
+        "source": "https://docs.z.ai/guides/llm/glm-5.3",
+        "checkedDate": "2026-12-04",
+        "profileInterpretationTokens": 131072,
+        "rounding": "K kept as publisher label; binary interpretation for profile is a policy choice, not publisher exact integer"
+      },
+      "architectureContextMaximumTokens": null,
+      "architectureContextEvidence": "Exact theoretical maximum not established; rounded model-page claims and contradictions are documented in report. Served registry value is authoritative for this profile.",
+      "measuredMaximumGeneratedLengthTokens": null,
+      "actualShortProbeObservations": [],
+      "usefulContextQualityMeasured": false,
+      "independentReasoningMaximumTokens": null,
+      "sharedInputOutputPolicy": "Pi uses one context window for estimated input plus output and margin; hosted accounting not benchmarked per model",
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "reasoning_effort / reasoning.effort; exact hosted model levels not retrieved",
+        "source": "https://docs.ollama.com/api/openai-compatibility",
+        "publisherControl": "always reasoning; low/high/max; hosted mapping not verified"
+      },
+      "rateTokensPerMinute": null,
+      "rateRequestsPerMinute": null,
+      "serviceTimeoutSeconds": null,
+      "streamDurationLimitSeconds": null,
+      "clientTimeoutPolicy": "Pi SDK request timeout and HTTP idle default 300000ms; T3 worker duration limit unknown",
+      "defaultProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 1048576,
+        "thinking": "existing lowest/off behavior until verified control mapping"
+      },
+      "maxCapabilityProfile": {
+        "maxTokens": 131072,
+        "contextWindow": 1048576,
+        "status": "proposal",
+        "basis": "published output and API envelope",
+        "thinking": "highest verified hosted effort for complex tasks after model-level mapping validation; not currently configurable"
+      },
+      "experimentalApiEnvelope": {
+        "maxTokens": 1048576,
+        "fullGenerationValidated": false
+      },
+      "occupancyExamples": [
+        {
+          "fraction": 0.25,
+          "estimatedInputTokens": 262144,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 747110
+        },
+        {
+          "fraction": 0.5,
+          "estimatedInputTokens": 524288,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 445644
+        },
+        {
+          "fraction": 0.75,
+          "estimatedInputTokens": 786432,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 144179
+        },
+        {
+          "fraction": 0.9,
+          "estimatedInputTokens": 943718,
+          "currentBudget": 32768,
+          "defaultBudget": 32768,
+          "maxProfileBudget": 32768,
+          "experimentalApiEnvelopeBudget": 32768
+        },
+        {
+          "fraction": 0.98,
+          "estimatedInputTokens": 1027604,
+          "currentBudget": 16876,
+          "defaultBudget": 16876,
+          "maxProfileBudget": 16876,
+          "experimentalApiEnvelopeBudget": 16876
+        }
+      ],
+      "bottleneck": "context clamp near fullness; startup snapshots; reasoning controls hidden; chosen 128K cap below API ceiling",
+      "modelPage": "https://ollama.com/library/glm-5.3",
+      "modelPageText": "public/glm-5.3.txt",
+      "notes": [
+        "API ceiling exceeds documented output; MAX keeps documented 128K policy; larger ceiling experimental only"
+      ]
+    },
+    {
+      "id": "glm-5.3-flash",
+      "registryContextTokens": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/glm-5.3-flash/blobs/sha256:f44f41395572aefb66f407f3f47426c307801f0578986a6044ee277da82be2a8",
+      "contextManifest": "https://registry.ollama.ai/v2/library/glm-5.3-flash/manifests/cloud",
+      "registryVerifiedAt": "2026-12-04T10:23:27.057399+00:00",
+      "registryRemoteModel": "glm-5.3-flash",
+      "registryDigestVerified": true,
+      "apiReportedOutputCeilingTokens": 1048576,
+      "apiCeilingCheckedAt": "2026-12-04T10:17:10.931096+00:00",
+      "apiCeilingMethod": "prior numeric HTTP400 validation; not repeated here",
+      "apiCeilingSource": "https://ollama.com/v1/chat/completions",
+      "configuredMaxTokens": 131072,
+      "configuredAcceptanceStatus": 200,
+      "configuredAcceptanceProvenance": "../../output-limits.json",
+      "publishedOutputMaximum": {
+        "label": "128K",
+        "source": "https://docs.z.ai/guides/llm/glm-5.3-flash",
+        "checkedDate": "2026-12-04",
+        "profileInterpretationTokens": 131072,
+        "rounding": "K kept as publisher label; binary interpretation for profile is a policy choice, not publisher exact integer"
+      },
+      "architectureContextMaximumTokens": null,
+      "architectureContextEvidence": "Exact theoretical maximum not established; rounded model-page claims and contradictions are documented in report. Served registry value is authoritative for this profile.",
+      "measuredMaximumGeneratedLengthTokens": null,
+      "actualShortProbeObservations": [],
+      "usefulContextQualityMeasured": false,
+      "independentReasoningMaximumTokens": null,
+      "sharedInputOutputPolicy": "Pi uses one context window for estimated input plus output and margin; hosted accounting not benchmarked per model",
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "reasoning_effort / reasoning.effort; exact hosted model levels not retrieved",
+        "source": "https://docs.ollama.com/api/openai-compatibility",
+        "publisherControl": "always reasoning; low/high/max; hosted mapping not verified"
+      },
+      "rateTokensPerMinute": null,
+      "rateRequestsPerMinute": null,
+      "serviceTimeoutSeconds": null,
+      "streamDurationLimitSeconds": null,
+      "clientTimeoutPolicy": "Pi SDK request timeout and HTTP idle default 300000ms; T3 worker duration limit unknown",
+      "defaultProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 1048576,
+        "thinking": "existing lowest/off behavior until verified control mapping"
+      },
+      "maxCapabilityProfile": {
+        "maxTokens": 131072,
+        "contextWindow": 1048576,
+        "status": "proposal",
+        "basis": "published output and API envelope",
+        "thinking": "highest verified hosted effort for complex tasks after model-level mapping validation; not currently configurable"
+      },
+      "experimentalApiEnvelope": {
+        "maxTokens": 1048576,
+        "fullGenerationValidated": false
+      },
+      "occupancyExamples": [
+        {
+          "fraction": 0.25,
+          "estimatedInputTokens": 262144,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 747110
+        },
+        {
+          "fraction": 0.5,
+          "estimatedInputTokens": 524288,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 445644
+        },
+        {
+          "fraction": 0.75,
+          "estimatedInputTokens": 786432,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 144179
+        },
+        {
+          "fraction": 0.9,
+          "estimatedInputTokens": 943718,
+          "currentBudget": 32768,
+          "defaultBudget": 32768,
+          "maxProfileBudget": 32768,
+          "experimentalApiEnvelopeBudget": 32768
+        },
+        {
+          "fraction": 0.98,
+          "estimatedInputTokens": 1027604,
+          "currentBudget": 16876,
+          "defaultBudget": 16876,
+          "maxProfileBudget": 16876,
+          "experimentalApiEnvelopeBudget": 16876
+        }
+      ],
+      "bottleneck": "context clamp near fullness; startup snapshots; reasoning controls hidden; chosen 128K cap below API ceiling",
+      "modelPage": "https://ollama.com/library/glm-5.3-flash",
+      "modelPageText": "public/glm-5.3-flash.txt",
+      "notes": [
+        "API ceiling exceeds documented output; MAX keeps documented 128K policy; larger ceiling experimental only"
+      ]
+    },
+    {
+      "id": "glm-5.4",
+      "registryContextTokens": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/glm-5.4/blobs/sha256:c928addf866ee7382e1031de6347496c25b849b86defbd91218b75ea98954916",
+      "contextManifest": "https://registry.ollama.ai/v2/library/glm-5.4/manifests/cloud",
+      "registryVerifiedAt": "2026-12-04T10:23:26.591599+00:00",
+      "registryRemoteModel": "glm-5.4",
+      "registryDigestVerified": true,
+      "apiReportedOutputCeilingTokens": 1048576,
+      "apiCeilingCheckedAt": "2026-12-04T10:17:10.931096+00:00",
+      "apiCeilingMethod": "prior numeric HTTP400 validation; not repeated here",
+      "apiCeilingSource": "https://ollama.com/v1/chat/completions",
+      "configuredMaxTokens": 131072,
+      "configuredAcceptanceStatus": 200,
+      "configuredAcceptanceProvenance": "../../output-limits.json",
+      "publishedOutputMaximum": {
+        "label": "128K",
+        "source": "https://docs.z.ai/guides/llm/glm-5.4",
+        "checkedDate": "2026-12-04",
+        "profileInterpretationTokens": 131072,
+        "rounding": "K kept as publisher label; binary interpretation for profile is a policy choice, not publisher exact integer"
+      },
+      "architectureContextMaximumTokens": null,
+      "architectureContextEvidence": "Exact theoretical maximum not established; rounded model-page claims and contradictions are documented in report. Served registry value is authoritative for this profile.",
+      "measuredMaximumGeneratedLengthTokens": null,
+      "actualShortProbeObservations": [],
+      "usefulContextQualityMeasured": false,
+      "independentReasoningMaximumTokens": null,
+      "sharedInputOutputPolicy": "Pi uses one context window for estimated input plus output and margin; hosted accounting not benchmarked per model",
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "reasoning_effort / reasoning.effort; exact hosted model levels not retrieved",
+        "source": "https://docs.ollama.com/api/openai-compatibility",
+        "publisherControl": "always reasoning; low/high/max; hosted mapping not verified"
+      },
+      "rateTokensPerMinute": null,
+      "rateRequestsPerMinute": null,
+      "serviceTimeoutSeconds": null,
+      "streamDurationLimitSeconds": null,
+      "clientTimeoutPolicy": "Pi SDK request timeout and HTTP idle default 300000ms; T3 worker duration limit unknown",
+      "defaultProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 1048576,
+        "thinking": "existing lowest/off behavior until verified control mapping"
+      },
+      "maxCapabilityProfile": {
+        "maxTokens": 131072,
+        "contextWindow": 1048576,
+        "status": "proposal",
+        "basis": "published output and API envelope",
+        "thinking": "highest verified hosted effort for complex tasks after model-level mapping validation; not currently configurable"
+      },
+      "experimentalApiEnvelope": {
+        "maxTokens": 1048576,
+        "fullGenerationValidated": false
+      },
+      "occupancyExamples": [
+        {
+          "fraction": 0.25,
+          "estimatedInputTokens": 262144,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 747110
+        },
+        {
+          "fraction": 0.5,
+          "estimatedInputTokens": 524288,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 445644
+        },
+        {
+          "fraction": 0.75,
+          "estimatedInputTokens": 786432,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 144179
+        },
+        {
+          "fraction": 0.9,
+          "estimatedInputTokens": 943718,
+          "currentBudget": 32768,
+          "defaultBudget": 32768,
+          "maxProfileBudget": 32768,
+          "experimentalApiEnvelopeBudget": 32768
+        },
+        {
+          "fraction": 0.98,
+          "estimatedInputTokens": 1027604,
+          "currentBudget": 16876,
+          "defaultBudget": 16876,
+          "maxProfileBudget": 16876,
+          "experimentalApiEnvelopeBudget": 16876
+        }
+      ],
+      "bottleneck": "context clamp near fullness; startup snapshots; reasoning controls hidden; chosen 128K cap below API ceiling",
+      "modelPage": "https://ollama.com/library/glm-5.4",
+      "modelPageText": "public/glm-5.4.txt",
+      "notes": [
+        "API ceiling exceeds documented output; MAX keeps documented 128K policy; larger ceiling experimental only"
+      ]
+    },
+    {
+      "id": "gpt-oss:120b",
+      "registryContextTokens": 131072,
+      "contextSource": "https://registry.ollama.ai/v2/library/gpt-oss/blobs/sha256:dad8bd034e571c7856a11969a6a9d59a0b8a10a13a39b9f5899b308165d6ddb7",
+      "contextManifest": "https://registry.ollama.ai/v2/library/gpt-oss/manifests/120b-cloud",
+      "registryVerifiedAt": "2026-12-04T10:23:28.157964+00:00",
+      "registryRemoteModel": "gpt-oss:120b",
+      "registryDigestVerified": true,
+      "apiReportedOutputCeilingTokens": 131072,
+      "apiCeilingCheckedAt": "2026-12-04T10:17:10.931096+00:00",
+      "apiCeilingMethod": "prior numeric HTTP400 validation; not repeated here",
+      "apiCeilingSource": "https://ollama.com/v1/chat/completions",
+      "configuredMaxTokens": 131072,
+      "configuredAcceptanceStatus": 200,
+      "configuredAcceptanceProvenance": "../../output-limits.json",
+      "publishedOutputMaximum": {
+        "label": "131072",
+        "source": "https://developers.openai.com/api/docs/models/gpt-oss-120b",
+        "checkedDate": "2026-12-04",
+        "profileInterpretationTokens": 131072,
+        "rounding": "K kept as publisher label; binary interpretation for profile is a policy choice, not publisher exact integer"
+      },
+      "architectureContextMaximumTokens": null,
+      "architectureContextEvidence": "Exact theoretical maximum not established; rounded model-page claims and contradictions are documented in report. Served registry value is authoritative for this profile.",
+      "measuredMaximumGeneratedLengthTokens": null,
+      "actualShortProbeObservations": [],
+      "usefulContextQualityMeasured": false,
+      "independentReasoningMaximumTokens": null,
+      "sharedInputOutputPolicy": "Pi uses one context window for estimated input plus output and margin; hosted accounting not benchmarked per model",
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "low/medium/high; none maps to low, cannot disable (Ollama compatibility docs)",
+        "source": "https://docs.ollama.com/api/openai-compatibility"
+      },
+      "rateTokensPerMinute": null,
+      "rateRequestsPerMinute": null,
+      "serviceTimeoutSeconds": null,
+      "streamDurationLimitSeconds": null,
+      "clientTimeoutPolicy": "Pi SDK request timeout and HTTP idle default 300000ms; T3 worker duration limit unknown",
+      "defaultProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 131072,
+        "thinking": "existing lowest/off behavior until verified control mapping"
+      },
+      "maxCapabilityProfile": {
+        "maxTokens": 131072,
+        "contextWindow": 131072,
+        "status": "proposal",
+        "basis": "published output and API envelope",
+        "thinking": "highest verified hosted effort for complex tasks after model-level mapping validation; not currently configurable"
+      },
+      "experimentalApiEnvelope": {
+        "maxTokens": 131072,
+        "fullGenerationValidated": false
+      },
+      "occupancyExamples": [
+        {
+          "fraction": 0.25,
+          "estimatedInputTokens": 32768,
+          "currentBudget": 93388,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 93388,
+          "experimentalApiEnvelopeBudget": 93388
+        },
+        {
+          "fraction": 0.5,
+          "estimatedInputTokens": 65536,
+          "currentBudget": 55705,
+          "defaultBudget": 55705,
+          "maxProfileBudget": 55705,
+          "experimentalApiEnvelopeBudget": 55705
+        },
+        {
+          "fraction": 0.75,
+          "estimatedInputTokens": 98304,
+          "currentBudget": 28672,
+          "defaultBudget": 28672,
+          "maxProfileBudget": 28672,
+          "experimentalApiEnvelopeBudget": 28672
+        },
+        {
+          "fraction": 0.9,
+          "estimatedInputTokens": 117964,
+          "currentBudget": 9012,
+          "defaultBudget": 9012,
+          "maxProfileBudget": 9012,
+          "experimentalApiEnvelopeBudget": 9012
+        },
+        {
+          "fraction": 0.98,
+          "estimatedInputTokens": 128450,
+          "currentBudget": 1,
+          "defaultBudget": 1,
+          "maxProfileBudget": 1,
+          "experimentalApiEnvelopeBudget": 1
+        }
+      ],
+      "bottleneck": "context clamp near fullness; startup snapshots; reasoning controls hidden",
+      "modelPage": "https://ollama.com/library/gpt-oss",
+      "modelPageText": "public/gpt-oss_120b.txt",
+      "notes": [
+        "Shared context plus safety margin prevents full 131072 output even at minimal input"
+      ]
+    },
+    {
+      "id": "gpt-oss:20b",
+      "registryContextTokens": 131072,
+      "contextSource": "https://registry.ollama.ai/v2/library/gpt-oss/blobs/sha256:1f04c2b2679d89bc42414b8a51376a78a70970260d6b27ca65f4e8ab899da158",
+      "contextManifest": "https://registry.ollama.ai/v2/library/gpt-oss/manifests/20b-cloud",
+      "registryVerifiedAt": "2026-12-04T10:23:27.303279+00:00",
+      "registryRemoteModel": "gpt-oss:20b",
+      "registryDigestVerified": true,
+      "apiReportedOutputCeilingTokens": 131072,
+      "apiCeilingCheckedAt": "2026-12-04T10:17:10.931096+00:00",
+      "apiCeilingMethod": "prior numeric HTTP400 validation; not repeated here",
+      "apiCeilingSource": "https://ollama.com/v1/chat/completions",
+      "configuredMaxTokens": 131072,
+      "configuredAcceptanceStatus": 200,
+      "configuredAcceptanceProvenance": "../../output-limits.json",
+      "publishedOutputMaximum": {
+        "label": "131072",
+        "source": "https://developers.openai.com/api/docs/models/gpt-oss-20b",
+        "checkedDate": "2026-12-04",
+        "profileInterpretationTokens": 131072,
+        "rounding": "K kept as publisher label; binary interpretation for profile is a policy choice, not publisher exact integer"
+      },
+      "architectureContextMaximumTokens": null,
+      "architectureContextEvidence": "Exact theoretical maximum not established; rounded model-page claims and contradictions are documented in report. Served registry value is authoritative for this profile.",
+      "measuredMaximumGeneratedLengthTokens": null,
+      "actualShortProbeObservations": [],
+      "usefulContextQualityMeasured": false,
+      "independentReasoningMaximumTokens": null,
+      "sharedInputOutputPolicy": "Pi uses one context window for estimated input plus output and margin; hosted accounting not benchmarked per model",
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "low/medium/high; none maps to low, cannot disable (Ollama compatibility docs)",
+        "source": "https://docs.ollama.com/api/openai-compatibility"
+      },
+      "rateTokensPerMinute": null,
+      "rateRequestsPerMinute": null,
+      "serviceTimeoutSeconds": null,
+      "streamDurationLimitSeconds": null,
+      "clientTimeoutPolicy": "Pi SDK request timeout and HTTP idle default 300000ms; T3 worker duration limit unknown",
+      "defaultProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 131072,
+        "thinking": "existing lowest/off behavior until verified control mapping"
+      },
+      "maxCapabilityProfile": {
+        "maxTokens": 131072,
+        "contextWindow": 131072,
+        "status": "proposal",
+        "basis": "published output and API envelope",
+        "thinking": "highest verified hosted effort for complex tasks after model-level mapping validation; not currently configurable"
+      },
+      "experimentalApiEnvelope": {
+        "maxTokens": 131072,
+        "fullGenerationValidated": false
+      },
+      "occupancyExamples": [
+        {
+          "fraction": 0.25,
+          "estimatedInputTokens": 32768,
+          "currentBudget": 93388,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 93388,
+          "experimentalApiEnvelopeBudget": 93388
+        },
+        {
+          "fraction": 0.5,
+          "estimatedInputTokens": 65536,
+          "currentBudget": 55705,
+          "defaultBudget": 55705,
+          "maxProfileBudget": 55705,
+          "experimentalApiEnvelopeBudget": 55705
+        },
+        {
+          "fraction": 0.75,
+          "estimatedInputTokens": 98304,
+          "currentBudget": 28672,
+          "defaultBudget": 28672,
+          "maxProfileBudget": 28672,
+          "experimentalApiEnvelopeBudget": 28672
+        },
+        {
+          "fraction": 0.9,
+          "estimatedInputTokens": 117964,
+          "currentBudget": 9012,
+          "defaultBudget": 9012,
+          "maxProfileBudget": 9012,
+          "experimentalApiEnvelopeBudget": 9012
+        },
+        {
+          "fraction": 0.98,
+          "estimatedInputTokens": 128450,
+          "currentBudget": 1,
+          "defaultBudget": 1,
+          "maxProfileBudget": 1,
+          "experimentalApiEnvelopeBudget": 1
+        }
+      ],
+      "bottleneck": "context clamp near fullness; startup snapshots; reasoning controls hidden",
+      "modelPage": "https://ollama.com/library/gpt-oss",
+      "modelPageText": "public/gpt-oss_20b.txt",
+      "notes": [
+        "Shared context plus safety margin prevents full 131072 output even at minimal input"
+      ]
+    },
+    {
+      "id": "hy4",
+      "registryContextTokens": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/hy4/blobs/sha256:76d38435922a93085377992cec7d14f8072fce15bdbe671876ebc71aebf233f2",
+      "contextManifest": "https://registry.ollama.ai/v2/library/hy4/manifests/cloud",
+      "registryVerifiedAt": "2026-12-04T10:23:27.447471+00:00",
+      "registryRemoteModel": "hy4",
+      "registryDigestVerified": true,
+      "apiReportedOutputCeilingTokens": 131072,
+      "apiCeilingCheckedAt": "2026-12-04T10:17:10.931096+00:00",
+      "apiCeilingMethod": "prior numeric HTTP400 validation; not repeated here",
+      "apiCeilingSource": "https://ollama.com/v1/chat/completions",
+      "configuredMaxTokens": 131072,
+      "configuredAcceptanceStatus": 200,
+      "configuredAcceptanceProvenance": "../../output-limits.json",
+      "publishedOutputMaximum": null,
+      "architectureContextMaximumTokens": null,
+      "architectureContextEvidence": "Exact theoretical maximum not established; rounded model-page claims and contradictions are documented in report. Served registry value is authoritative for this profile.",
+      "measuredMaximumGeneratedLengthTokens": null,
+      "actualShortProbeObservations": [],
+      "usefulContextQualityMeasured": false,
+      "independentReasoningMaximumTokens": null,
+      "sharedInputOutputPolicy": "Pi uses one context window for estimated input plus output and margin; hosted accounting not benchmarked per model",
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "reasoning_effort / reasoning.effort; exact hosted model levels not retrieved",
+        "source": "https://docs.ollama.com/api/openai-compatibility"
+      },
+      "rateTokensPerMinute": null,
+      "rateRequestsPerMinute": null,
+      "serviceTimeoutSeconds": null,
+      "streamDurationLimitSeconds": null,
+      "clientTimeoutPolicy": "Pi SDK request timeout and HTTP idle default 300000ms; T3 worker duration limit unknown",
+      "defaultProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 1048576,
+        "thinking": "existing lowest/off behavior until verified control mapping"
+      },
+      "maxCapabilityProfile": {
+        "maxTokens": 131072,
+        "contextWindow": 1048576,
+        "status": "proposal",
+        "basis": "API envelope only; experimental generation capability",
+        "thinking": "highest verified hosted effort for complex tasks after model-level mapping validation; not currently configurable"
+      },
+      "experimentalApiEnvelope": {
+        "maxTokens": 131072,
+        "fullGenerationValidated": false
+      },
+      "occupancyExamples": [
+        {
+          "fraction": 0.25,
+          "estimatedInputTokens": 262144,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 131072
+        },
+        {
+          "fraction": 0.5,
+          "estimatedInputTokens": 524288,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 131072
+        },
+        {
+          "fraction": 0.75,
+          "estimatedInputTokens": 786432,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 131072
+        },
+        {
+          "fraction": 0.9,
+          "estimatedInputTokens": 943718,
+          "currentBudget": 32768,
+          "defaultBudget": 32768,
+          "maxProfileBudget": 32768,
+          "experimentalApiEnvelopeBudget": 32768
+        },
+        {
+          "fraction": 0.98,
+          "estimatedInputTokens": 1027604,
+          "currentBudget": 16876,
+          "defaultBudget": 16876,
+          "maxProfileBudget": 16876,
+          "experimentalApiEnvelopeBudget": 16876
+        }
+      ],
+      "bottleneck": "context clamp near fullness; startup snapshots; reasoning controls hidden",
+      "modelPage": "https://ollama.com/library/hy4",
+      "modelPageText": "public/hy4.txt",
+      "notes": [
+        "MAX is a bounded request-envelope proposal, not a proven generation maximum; acceptance at raised budget pending"
+      ]
+    },
+    {
+      "id": "inkling-2-small",
+      "registryContextTokens": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/inkling-2-small/blobs/sha256:f7a06df13d4aa70386d5a3c20b76e72212c1116339131a1299c0e171f409d341",
+      "contextManifest": "https://registry.ollama.ai/v2/library/inkling-2-small/manifests/cloud",
+      "registryVerifiedAt": "2026-12-04T10:23:28.182724+00:00",
+      "registryRemoteModel": "inkling-2-small",
+      "registryDigestVerified": true,
+      "apiReportedOutputCeilingTokens": 131072,
+      "apiCeilingCheckedAt": "2026-12-04T10:17:10.931096+00:00",
+      "apiCeilingMethod": "prior numeric HTTP400 validation; not repeated here",
+      "apiCeilingSource": "https://ollama.com/v1/chat/completions",
+      "configuredMaxTokens": 131072,
+      "configuredAcceptanceStatus": 200,
+      "configuredAcceptanceProvenance": "../../output-limits.json",
+      "publishedOutputMaximum": null,
+      "architectureContextMaximumTokens": null,
+      "architectureContextEvidence": "Exact theoretical maximum not established; rounded model-page claims and contradictions are documented in report. Served registry value is authoritative for this profile.",
+      "measuredMaximumGeneratedLengthTokens": null,
+      "actualShortProbeObservations": [],
+      "usefulContextQualityMeasured": false,
+      "independentReasoningMaximumTokens": null,
+      "sharedInputOutputPolicy": "Pi uses one context window for estimated input plus output and margin; hosted accounting not benchmarked per model",
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "reasoning_effort / reasoning.effort; exact hosted model levels not retrieved",
+        "source": "https://docs.ollama.com/api/openai-compatibility"
+      },
+      "rateTokensPerMinute": null,
+      "rateRequestsPerMinute": null,
+      "serviceTimeoutSeconds": null,
+      "streamDurationLimitSeconds": null,
+      "clientTimeoutPolicy": "Pi SDK request timeout and HTTP idle default 300000ms; T3 worker duration limit unknown",
+      "defaultProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 1048576,
+        "thinking": "existing lowest/off behavior until verified control mapping"
+      },
+      "maxCapabilityProfile": {
+        "maxTokens": 131072,
+        "contextWindow": 1048576,
+        "status": "proposal",
+        "basis": "API envelope only; experimental generation capability",
+        "thinking": "highest verified hosted effort for complex tasks after model-level mapping validation; not currently configurable"
+      },
+      "experimentalApiEnvelope": {
+        "maxTokens": 131072,
+        "fullGenerationValidated": false
+      },
+      "occupancyExamples": [
+        {
+          "fraction": 0.25,
+          "estimatedInputTokens": 262144,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 131072
+        },
+        {
+          "fraction": 0.5,
+          "estimatedInputTokens": 524288,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 131072
+        },
+        {
+          "fraction": 0.75,
+          "estimatedInputTokens": 786432,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 131072
+        },
+        {
+          "fraction": 0.9,
+          "estimatedInputTokens": 943718,
+          "currentBudget": 32768,
+          "defaultBudget": 32768,
+          "maxProfileBudget": 32768,
+          "experimentalApiEnvelopeBudget": 32768
+        },
+        {
+          "fraction": 0.98,
+          "estimatedInputTokens": 1027604,
+          "currentBudget": 16876,
+          "defaultBudget": 16876,
+          "maxProfileBudget": 16876,
+          "experimentalApiEnvelopeBudget": 16876
+        }
+      ],
+      "bottleneck": "context clamp near fullness; startup snapshots; reasoning controls hidden",
+      "modelPage": "https://ollama.com/library/inkling-2-small",
+      "modelPageText": "public/inkling-2-small.txt",
+      "notes": [
+        "MAX is a bounded request-envelope proposal, not a proven generation maximum; acceptance at raised budget pending"
+      ]
+    },
+    {
+      "id": "kimi-k2.6",
+      "registryContextTokens": 262144,
+      "contextSource": "https://registry.ollama.ai/v2/library/kimi-k2.6/blobs/sha256:9ed8ad7299718f198bd9dc8c133c258805455cabba5031ead61eacd0111f41fb",
+      "contextManifest": "https://registry.ollama.ai/v2/library/kimi-k2.6/manifests/cloud",
+      "registryVerifiedAt": "2026-12-04T10:23:25.040224+00:00",
+      "registryRemoteModel": "kimi-k2.6",
+      "registryDigestVerified": true,
+      "apiReportedOutputCeilingTokens": 262144,
+      "apiCeilingCheckedAt": "2026-12-04T10:17:10.931096+00:00",
+      "apiCeilingMethod": "prior numeric HTTP400 validation; not repeated here",
+      "apiCeilingSource": "https://ollama.com/v1/chat/completions",
+      "configuredMaxTokens": 131072,
+      "configuredAcceptanceStatus": 200,
+      "configuredAcceptanceProvenance": "../../output-limits.json",
+      "publishedOutputMaximum": null,
+      "architectureContextMaximumTokens": null,
+      "architectureContextEvidence": "Exact theoretical maximum not established; rounded model-page claims and contradictions are documented in report. Served registry value is authoritative for this profile.",
+      "measuredMaximumGeneratedLengthTokens": null,
+      "actualShortProbeObservations": [],
+      "usefulContextQualityMeasured": false,
+      "independentReasoningMaximumTokens": null,
+      "sharedInputOutputPolicy": "Pi uses one context window for estimated input plus output and margin; hosted accounting not benchmarked per model",
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "reasoning_effort / reasoning.effort; exact hosted model levels not retrieved",
+        "source": "https://docs.ollama.com/api/openai-compatibility"
+      },
+      "rateTokensPerMinute": null,
+      "rateRequestsPerMinute": null,
+      "serviceTimeoutSeconds": null,
+      "streamDurationLimitSeconds": null,
+      "clientTimeoutPolicy": "Pi SDK request timeout and HTTP idle default 300000ms; T3 worker duration limit unknown",
+      "defaultProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 262144,
+        "thinking": "existing lowest/off behavior until verified control mapping"
+      },
+      "maxCapabilityProfile": {
+        "maxTokens": 262144,
+        "contextWindow": 262144,
+        "status": "proposal",
+        "basis": "API envelope only; experimental generation capability",
+        "thinking": "highest verified hosted effort for complex tasks after model-level mapping validation; not currently configurable"
+      },
+      "experimentalApiEnvelope": {
+        "maxTokens": 262144,
+        "fullGenerationValidated": false
+      },
+      "occupancyExamples": [
+        {
+          "fraction": 0.25,
+          "estimatedInputTokens": 65536,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 186777,
+          "experimentalApiEnvelopeBudget": 186777
+        },
+        {
+          "fraction": 0.5,
+          "estimatedInputTokens": 131072,
+          "currentBudget": 111411,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 111411,
+          "experimentalApiEnvelopeBudget": 111411
+        },
+        {
+          "fraction": 0.75,
+          "estimatedInputTokens": 196608,
+          "currentBudget": 36044,
+          "defaultBudget": 36044,
+          "maxProfileBudget": 36044,
+          "experimentalApiEnvelopeBudget": 36044
+        },
+        {
+          "fraction": 0.9,
+          "estimatedInputTokens": 235929,
+          "currentBudget": 22119,
+          "defaultBudget": 22119,
+          "maxProfileBudget": 22119,
+          "experimentalApiEnvelopeBudget": 22119
+        },
+        {
+          "fraction": 0.98,
+          "estimatedInputTokens": 256901,
+          "currentBudget": 1147,
+          "defaultBudget": 1147,
+          "maxProfileBudget": 1147,
+          "experimentalApiEnvelopeBudget": 1147
+        }
+      ],
+      "bottleneck": "context clamp near fullness; startup snapshots; reasoning controls hidden; chosen 128K cap below API ceiling",
+      "modelPage": "https://ollama.com/library/kimi-k2.6",
+      "modelPageText": "public/kimi-k2.6.txt",
+      "notes": [
+        "MAX is a bounded request-envelope proposal, not a proven generation maximum; acceptance at raised budget pending"
+      ]
+    },
+    {
+      "id": "kimi-k2.7-code",
+      "registryContextTokens": 262144,
+      "contextSource": "https://registry.ollama.ai/v2/library/kimi-k2.7-code/blobs/sha256:d37d1e4e3542bed3592f75b9677dcb8d2a31ecf5041b7cea89d0fc4600984fb5",
+      "contextManifest": "https://registry.ollama.ai/v2/library/kimi-k2.7-code/manifests/cloud",
+      "registryVerifiedAt": "2026-12-04T10:23:25.095904+00:00",
+      "registryRemoteModel": "kimi-k2.7-code",
+      "registryDigestVerified": true,
+      "apiReportedOutputCeilingTokens": 262144,
+      "apiCeilingCheckedAt": "2026-12-04T10:17:10.931096+00:00",
+      "apiCeilingMethod": "prior numeric HTTP400 validation; not repeated here",
+      "apiCeilingSource": "https://ollama.com/v1/chat/completions",
+      "configuredMaxTokens": 131072,
+      "configuredAcceptanceStatus": 200,
+      "configuredAcceptanceProvenance": "../../output-limits.json",
+      "publishedOutputMaximum": null,
+      "architectureContextMaximumTokens": null,
+      "architectureContextEvidence": "Exact theoretical maximum not established; rounded model-page claims and contradictions are documented in report. Served registry value is authoritative for this profile.",
+      "measuredMaximumGeneratedLengthTokens": null,
+      "actualShortProbeObservations": [],
+      "usefulContextQualityMeasured": false,
+      "independentReasoningMaximumTokens": null,
+      "sharedInputOutputPolicy": "Pi uses one context window for estimated input plus output and margin; hosted accounting not benchmarked per model",
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "reasoning_effort / reasoning.effort; exact hosted model levels not retrieved",
+        "source": "https://docs.ollama.com/api/openai-compatibility"
+      },
+      "rateTokensPerMinute": null,
+      "rateRequestsPerMinute": null,
+      "serviceTimeoutSeconds": null,
+      "streamDurationLimitSeconds": null,
+      "clientTimeoutPolicy": "Pi SDK request timeout and HTTP idle default 300000ms; T3 worker duration limit unknown",
+      "defaultProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 262144,
+        "thinking": "existing lowest/off behavior until verified control mapping"
+      },
+      "maxCapabilityProfile": {
+        "maxTokens": 262144,
+        "contextWindow": 262144,
+        "status": "proposal",
+        "basis": "API envelope only; experimental generation capability",
+        "thinking": "highest verified hosted effort for complex tasks after model-level mapping validation; not currently configurable"
+      },
+      "experimentalApiEnvelope": {
+        "maxTokens": 262144,
+        "fullGenerationValidated": false
+      },
+      "occupancyExamples": [
+        {
+          "fraction": 0.25,
+          "estimatedInputTokens": 65536,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 186777,
+          "experimentalApiEnvelopeBudget": 186777
+        },
+        {
+          "fraction": 0.5,
+          "estimatedInputTokens": 131072,
+          "currentBudget": 111411,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 111411,
+          "experimentalApiEnvelopeBudget": 111411
+        },
+        {
+          "fraction": 0.75,
+          "estimatedInputTokens": 196608,
+          "currentBudget": 36044,
+          "defaultBudget": 36044,
+          "maxProfileBudget": 36044,
+          "experimentalApiEnvelopeBudget": 36044
+        },
+        {
+          "fraction": 0.9,
+          "estimatedInputTokens": 235929,
+          "currentBudget": 22119,
+          "defaultBudget": 22119,
+          "maxProfileBudget": 22119,
+          "experimentalApiEnvelopeBudget": 22119
+        },
+        {
+          "fraction": 0.98,
+          "estimatedInputTokens": 256901,
+          "currentBudget": 1147,
+          "defaultBudget": 1147,
+          "maxProfileBudget": 1147,
+          "experimentalApiEnvelopeBudget": 1147
+        }
+      ],
+      "bottleneck": "context clamp near fullness; startup snapshots; reasoning controls hidden; chosen 128K cap below API ceiling",
+      "modelPage": "https://ollama.com/library/kimi-k2.7-code",
+      "modelPageText": "public/kimi-k2.7-code.txt",
+      "notes": [
+        "MAX is a bounded request-envelope proposal, not a proven generation maximum; acceptance at raised budget pending"
+      ]
+    },
+    {
+      "id": "kimi-k3",
+      "registryContextTokens": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/kimi-k3/blobs/sha256:717e619d909ba685a830ad18585c04b0c75f96c1544825089636f803430e6776",
+      "contextManifest": "https://registry.ollama.ai/v2/library/kimi-k3/manifests/cloud",
+      "registryVerifiedAt": "2026-12-04T10:23:23.399202+00:00",
+      "registryRemoteModel": "kimi-k3",
+      "registryDigestVerified": true,
+      "apiReportedOutputCeilingTokens": 1048576,
+      "apiCeilingCheckedAt": "2026-12-04T10:17:10.931096+00:00",
+      "apiCeilingMethod": "prior numeric HTTP400 validation; not repeated here",
+      "apiCeilingSource": "https://ollama.com/v1/chat/completions",
+      "configuredMaxTokens": 131072,
+      "configuredAcceptanceStatus": 200,
+      "configuredAcceptanceProvenance": "../../output-limits.json",
+      "publishedOutputMaximum": null,
+      "architectureContextMaximumTokens": null,
+      "architectureContextEvidence": "Exact theoretical maximum not established; rounded model-page claims and contradictions are documented in report. Served registry value is authoritative for this profile.",
+      "measuredMaximumGeneratedLengthTokens": null,
+      "actualShortProbeObservations": [],
+      "usefulContextQualityMeasured": false,
+      "independentReasoningMaximumTokens": null,
+      "sharedInputOutputPolicy": "Pi uses one context window for estimated input plus output and margin; hosted accounting not benchmarked per model",
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "reasoning_effort / reasoning.effort; exact hosted model levels not retrieved",
+        "source": "https://docs.ollama.com/api/openai-compatibility"
+      },
+      "rateTokensPerMinute": null,
+      "rateRequestsPerMinute": null,
+      "serviceTimeoutSeconds": null,
+      "streamDurationLimitSeconds": null,
+      "clientTimeoutPolicy": "Pi SDK request timeout and HTTP idle default 300000ms; T3 worker duration limit unknown",
+      "defaultProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 1048576,
+        "thinking": "existing lowest/off behavior until verified control mapping"
+      },
+      "maxCapabilityProfile": {
+        "maxTokens": 1048576,
+        "contextWindow": 1048576,
+        "status": "proposal",
+        "basis": "API envelope only; experimental generation capability",
+        "thinking": "highest verified hosted effort for complex tasks after model-level mapping validation; not currently configurable"
+      },
+      "experimentalApiEnvelope": {
+        "maxTokens": 1048576,
+        "fullGenerationValidated": false
+      },
+      "occupancyExamples": [
+        {
+          "fraction": 0.25,
+          "estimatedInputTokens": 262144,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 747110,
+          "experimentalApiEnvelopeBudget": 747110
+        },
+        {
+          "fraction": 0.5,
+          "estimatedInputTokens": 524288,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 445644,
+          "experimentalApiEnvelopeBudget": 445644
+        },
+        {
+          "fraction": 0.75,
+          "estimatedInputTokens": 786432,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 144179,
+          "experimentalApiEnvelopeBudget": 144179
+        },
+        {
+          "fraction": 0.9,
+          "estimatedInputTokens": 943718,
+          "currentBudget": 32768,
+          "defaultBudget": 32768,
+          "maxProfileBudget": 32768,
+          "experimentalApiEnvelopeBudget": 32768
+        },
+        {
+          "fraction": 0.98,
+          "estimatedInputTokens": 1027604,
+          "currentBudget": 16876,
+          "defaultBudget": 16876,
+          "maxProfileBudget": 16876,
+          "experimentalApiEnvelopeBudget": 16876
+        }
+      ],
+      "bottleneck": "context clamp near fullness; startup snapshots; reasoning controls hidden; chosen 128K cap below API ceiling",
+      "modelPage": "https://ollama.com/library/kimi-k3",
+      "modelPageText": "public/kimi-k3.txt",
+      "notes": [
+        "MAX is a bounded request-envelope proposal, not a proven generation maximum; acceptance at raised budget pending"
+      ]
+    },
+    {
+      "id": "kimi-k3.1-pro",
+      "registryContextTokens": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/kimi-k3.1-pro/blobs/sha256:b1f6d3932cddb9285d76f8c4bb88e0d24fa61c56cf0fc98852ef14ea1d52c224",
+      "contextManifest": "https://registry.ollama.ai/v2/library/kimi-k3.1-pro/manifests/cloud",
+      "registryVerifiedAt": "2026-12-04T10:23:27.828988+00:00",
+      "registryRemoteModel": "kimi-k3.1-pro",
+      "registryDigestVerified": true,
+      "apiReportedOutputCeilingTokens": 1048576,
+      "apiCeilingCheckedAt": "2026-12-04T10:17:10.931096+00:00",
+      "apiCeilingMethod": "prior numeric HTTP400 validation; not repeated here",
+      "apiCeilingSource": "https://ollama.com/v1/chat/completions",
+      "configuredMaxTokens": 131072,
+      "configuredAcceptanceStatus": 200,
+      "configuredAcceptanceProvenance": "../../output-limits.json",
+      "publishedOutputMaximum": null,
+      "architectureContextMaximumTokens": null,
+      "architectureContextEvidence": "Exact theoretical maximum not established; rounded model-page claims and contradictions are documented in report. Served registry value is authoritative for this profile.",
+      "measuredMaximumGeneratedLengthTokens": null,
+      "actualShortProbeObservations": [],
+      "usefulContextQualityMeasured": false,
+      "independentReasoningMaximumTokens": null,
+      "sharedInputOutputPolicy": "Pi uses one context window for estimated input plus output and margin; hosted accounting not benchmarked per model",
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "reasoning_effort / reasoning.effort; exact hosted model levels not retrieved",
+        "source": "https://docs.ollama.com/api/openai-compatibility"
+      },
+      "rateTokensPerMinute": null,
+      "rateRequestsPerMinute": null,
+      "serviceTimeoutSeconds": null,
+      "streamDurationLimitSeconds": null,
+      "clientTimeoutPolicy": "Pi SDK request timeout and HTTP idle default 300000ms; T3 worker duration limit unknown",
+      "defaultProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 1048576,
+        "thinking": "existing lowest/off behavior until verified control mapping"
+      },
+      "maxCapabilityProfile": {
+        "maxTokens": 1048576,
+        "contextWindow": 1048576,
+        "status": "proposal",
+        "basis": "API envelope only; experimental generation capability",
+        "thinking": "highest verified hosted effort for complex tasks after model-level mapping validation; not currently configurable"
+      },
+      "experimentalApiEnvelope": {
+        "maxTokens": 1048576,
+        "fullGenerationValidated": false
+      },
+      "occupancyExamples": [
+        {
+          "fraction": 0.25,
+          "estimatedInputTokens": 262144,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 747110,
+          "experimentalApiEnvelopeBudget": 747110
+        },
+        {
+          "fraction": 0.5,
+          "estimatedInputTokens": 524288,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 445644,
+          "experimentalApiEnvelopeBudget": 445644
+        },
+        {
+          "fraction": 0.75,
+          "estimatedInputTokens": 786432,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 144179,
+          "experimentalApiEnvelopeBudget": 144179
+        },
+        {
+          "fraction": 0.9,
+          "estimatedInputTokens": 943718,
+          "currentBudget": 32768,
+          "defaultBudget": 32768,
+          "maxProfileBudget": 32768,
+          "experimentalApiEnvelopeBudget": 32768
+        },
+        {
+          "fraction": 0.98,
+          "estimatedInputTokens": 1027604,
+          "currentBudget": 16876,
+          "defaultBudget": 16876,
+          "maxProfileBudget": 16876,
+          "experimentalApiEnvelopeBudget": 16876
+        }
+      ],
+      "bottleneck": "context clamp near fullness; startup snapshots; reasoning controls hidden; chosen 128K cap below API ceiling",
+      "modelPage": "https://ollama.com/library/kimi-k3.1-pro",
+      "modelPageText": "public/kimi-k3.1-pro.txt",
+      "notes": [
+        "MAX is a bounded request-envelope proposal, not a proven generation maximum; acceptance at raised budget pending"
+      ]
+    },
+    {
+      "id": "mimo-v2.6-flash",
+      "registryContextTokens": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/mimo-v2.6-flash/blobs/sha256:fd81276a634e2751c7f80357bc82dea14247a37a0b56876ffb272f476eff640d",
+      "contextManifest": "https://registry.ollama.ai/v2/library/mimo-v2.6-flash/manifests/cloud",
+      "registryVerifiedAt": "2026-12-04T10:23:27.422218+00:00",
+      "registryRemoteModel": "mimo-v2.6-flash",
+      "registryDigestVerified": true,
+      "apiReportedOutputCeilingTokens": 131072,
+      "apiCeilingCheckedAt": "2026-12-04T10:17:10.931096+00:00",
+      "apiCeilingMethod": "prior numeric HTTP400 validation; not repeated here",
+      "apiCeilingSource": "https://ollama.com/v1/chat/completions",
+      "configuredMaxTokens": 131072,
+      "configuredAcceptanceStatus": 200,
+      "configuredAcceptanceProvenance": "../../output-limits.json",
+      "publishedOutputMaximum": null,
+      "architectureContextMaximumTokens": null,
+      "architectureContextEvidence": "Exact theoretical maximum not established; rounded model-page claims and contradictions are documented in report. Served registry value is authoritative for this profile.",
+      "measuredMaximumGeneratedLengthTokens": null,
+      "actualShortProbeObservations": [],
+      "usefulContextQualityMeasured": false,
+      "independentReasoningMaximumTokens": null,
+      "sharedInputOutputPolicy": "Pi uses one context window for estimated input plus output and margin; hosted accounting not benchmarked per model",
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "reasoning_effort / reasoning.effort; exact hosted model levels not retrieved",
+        "source": "https://docs.ollama.com/api/openai-compatibility"
+      },
+      "rateTokensPerMinute": null,
+      "rateRequestsPerMinute": null,
+      "serviceTimeoutSeconds": null,
+      "streamDurationLimitSeconds": null,
+      "clientTimeoutPolicy": "Pi SDK request timeout and HTTP idle default 300000ms; T3 worker duration limit unknown",
+      "defaultProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 1048576,
+        "thinking": "existing lowest/off behavior until verified control mapping"
+      },
+      "maxCapabilityProfile": {
+        "maxTokens": 131072,
+        "contextWindow": 1048576,
+        "status": "proposal",
+        "basis": "API envelope only; experimental generation capability",
+        "thinking": "highest verified hosted effort for complex tasks after model-level mapping validation; not currently configurable"
+      },
+      "experimentalApiEnvelope": {
+        "maxTokens": 131072,
+        "fullGenerationValidated": false
+      },
+      "occupancyExamples": [
+        {
+          "fraction": 0.25,
+          "estimatedInputTokens": 262144,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 131072
+        },
+        {
+          "fraction": 0.5,
+          "estimatedInputTokens": 524288,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 131072
+        },
+        {
+          "fraction": 0.75,
+          "estimatedInputTokens": 786432,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 131072
+        },
+        {
+          "fraction": 0.9,
+          "estimatedInputTokens": 943718,
+          "currentBudget": 32768,
+          "defaultBudget": 32768,
+          "maxProfileBudget": 32768,
+          "experimentalApiEnvelopeBudget": 32768
+        },
+        {
+          "fraction": 0.98,
+          "estimatedInputTokens": 1027604,
+          "currentBudget": 16876,
+          "defaultBudget": 16876,
+          "maxProfileBudget": 16876,
+          "experimentalApiEnvelopeBudget": 16876
+        }
+      ],
+      "bottleneck": "context clamp near fullness; startup snapshots; reasoning controls hidden",
+      "modelPage": "https://ollama.com/library/mimo-v2.6-flash",
+      "modelPageText": "public/mimo-v2.6-flash.txt",
+      "notes": [
+        "MAX is a bounded request-envelope proposal, not a proven generation maximum; acceptance at raised budget pending"
+      ]
+    },
+    {
+      "id": "mimo-v2.6-pro",
+      "registryContextTokens": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/mimo-v2.6-pro/blobs/sha256:ed79a8fe708ffde0fcf745d3cc3588f175cfa4a98bbe67d7e8d70b5ed03e1701",
+      "contextManifest": "https://registry.ollama.ai/v2/library/mimo-v2.6-pro/manifests/cloud",
+      "registryVerifiedAt": "2026-12-04T10:23:24.269597+00:00",
+      "registryRemoteModel": "mimo-v2.6-pro",
+      "registryDigestVerified": true,
+      "apiReportedOutputCeilingTokens": 131072,
+      "apiCeilingCheckedAt": "2026-12-04T10:17:10.931096+00:00",
+      "apiCeilingMethod": "prior numeric HTTP400 validation; not repeated here",
+      "apiCeilingSource": "https://ollama.com/v1/chat/completions",
+      "configuredMaxTokens": 131072,
+      "configuredAcceptanceStatus": 200,
+      "configuredAcceptanceProvenance": "../../output-limits.json",
+      "publishedOutputMaximum": null,
+      "architectureContextMaximumTokens": null,
+      "architectureContextEvidence": "Exact theoretical maximum not established; rounded model-page claims and contradictions are documented in report. Served registry value is authoritative for this profile.",
+      "measuredMaximumGeneratedLengthTokens": null,
+      "actualShortProbeObservations": [],
+      "usefulContextQualityMeasured": false,
+      "independentReasoningMaximumTokens": null,
+      "sharedInputOutputPolicy": "Pi uses one context window for estimated input plus output and margin; hosted accounting not benchmarked per model",
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "reasoning_effort / reasoning.effort; exact hosted model levels not retrieved",
+        "source": "https://docs.ollama.com/api/openai-compatibility"
+      },
+      "rateTokensPerMinute": null,
+      "rateRequestsPerMinute": null,
+      "serviceTimeoutSeconds": null,
+      "streamDurationLimitSeconds": null,
+      "clientTimeoutPolicy": "Pi SDK request timeout and HTTP idle default 300000ms; T3 worker duration limit unknown",
+      "defaultProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 1048576,
+        "thinking": "existing lowest/off behavior until verified control mapping"
+      },
+      "maxCapabilityProfile": {
+        "maxTokens": 131072,
+        "contextWindow": 1048576,
+        "status": "proposal",
+        "basis": "API envelope only; experimental generation capability",
+        "thinking": "highest verified hosted effort for complex tasks after model-level mapping validation; not currently configurable"
+      },
+      "experimentalApiEnvelope": {
+        "maxTokens": 131072,
+        "fullGenerationValidated": false
+      },
+      "occupancyExamples": [
+        {
+          "fraction": 0.25,
+          "estimatedInputTokens": 262144,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 131072
+        },
+        {
+          "fraction": 0.5,
+          "estimatedInputTokens": 524288,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 131072
+        },
+        {
+          "fraction": 0.75,
+          "estimatedInputTokens": 786432,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 131072
+        },
+        {
+          "fraction": 0.9,
+          "estimatedInputTokens": 943718,
+          "currentBudget": 32768,
+          "defaultBudget": 32768,
+          "maxProfileBudget": 32768,
+          "experimentalApiEnvelopeBudget": 32768
+        },
+        {
+          "fraction": 0.98,
+          "estimatedInputTokens": 1027604,
+          "currentBudget": 16876,
+          "defaultBudget": 16876,
+          "maxProfileBudget": 16876,
+          "experimentalApiEnvelopeBudget": 16876
+        }
+      ],
+      "bottleneck": "context clamp near fullness; startup snapshots; reasoning controls hidden",
+      "modelPage": "https://ollama.com/library/mimo-v2.6-pro",
+      "modelPageText": "public/mimo-v2.6-pro.txt",
+      "notes": [
+        "MAX is a bounded request-envelope proposal, not a proven generation maximum; acceptance at raised budget pending"
+      ]
+    },
+    {
+      "id": "minimax-m3",
+      "registryContextTokens": 512000,
+      "contextSource": "https://registry.ollama.ai/v2/library/minimax-m3/blobs/sha256:5e095ca8737f01a76c76ac7ddb906e672a1dddbdcfbcadac594196d046184941",
+      "contextManifest": "https://registry.ollama.ai/v2/library/minimax-m3/manifests/cloud",
+      "registryVerifiedAt": "2026-12-04T10:23:25.850875+00:00",
+      "registryRemoteModel": "minimax-m3",
+      "registryDigestVerified": true,
+      "apiReportedOutputCeilingTokens": 131072,
+      "apiCeilingCheckedAt": "2026-12-04T10:17:10.931096+00:00",
+      "apiCeilingMethod": "prior numeric HTTP400 validation; not repeated here",
+      "apiCeilingSource": "https://ollama.com/v1/chat/completions",
+      "configuredMaxTokens": 131072,
+      "configuredAcceptanceStatus": 200,
+      "configuredAcceptanceProvenance": "../../output-limits.json",
+      "publishedOutputMaximum": null,
+      "architectureContextMaximumTokens": null,
+      "architectureContextEvidence": "Exact theoretical maximum not established; rounded model-page claims and contradictions are documented in report. Served registry value is authoritative for this profile.",
+      "measuredMaximumGeneratedLengthTokens": null,
+      "actualShortProbeObservations": [],
+      "usefulContextQualityMeasured": false,
+      "independentReasoningMaximumTokens": null,
+      "sharedInputOutputPolicy": "Pi uses one context window for estimated input plus output and margin; hosted accounting not benchmarked per model",
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "reasoning_effort / reasoning.effort; exact hosted model levels not retrieved",
+        "source": "https://docs.ollama.com/api/openai-compatibility"
+      },
+      "rateTokensPerMinute": null,
+      "rateRequestsPerMinute": null,
+      "serviceTimeoutSeconds": null,
+      "streamDurationLimitSeconds": null,
+      "clientTimeoutPolicy": "Pi SDK request timeout and HTTP idle default 300000ms; T3 worker duration limit unknown",
+      "defaultProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 512000,
+        "thinking": "existing lowest/off behavior until verified control mapping"
+      },
+      "maxCapabilityProfile": {
+        "maxTokens": 131072,
+        "contextWindow": 512000,
+        "status": "proposal",
+        "basis": "API envelope only; experimental generation capability",
+        "thinking": "highest verified hosted effort for complex tasks after model-level mapping validation; not currently configurable"
+      },
+      "experimentalApiEnvelope": {
+        "maxTokens": 131072,
+        "fullGenerationValidated": false
+      },
+      "occupancyExamples": [
+        {
+          "fraction": 0.25,
+          "estimatedInputTokens": 128000,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 131072
+        },
+        {
+          "fraction": 0.5,
+          "estimatedInputTokens": 256000,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 131072,
+          "experimentalApiEnvelopeBudget": 131072
+        },
+        {
+          "fraction": 0.75,
+          "estimatedInputTokens": 384000,
+          "currentBudget": 70400,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 70400,
+          "experimentalApiEnvelopeBudget": 70400
+        },
+        {
+          "fraction": 0.9,
+          "estimatedInputTokens": 460800,
+          "currentBudget": 32768,
+          "defaultBudget": 32768,
+          "maxProfileBudget": 32768,
+          "experimentalApiEnvelopeBudget": 32768
+        },
+        {
+          "fraction": 0.98,
+          "estimatedInputTokens": 501760,
+          "currentBudget": 6144,
+          "defaultBudget": 6144,
+          "maxProfileBudget": 6144,
+          "experimentalApiEnvelopeBudget": 6144
+        }
+      ],
+      "bottleneck": "context clamp near fullness; startup snapshots; reasoning controls hidden",
+      "modelPage": "https://ollama.com/library/minimax-m3",
+      "modelPageText": "public/minimax-m3.txt",
+      "notes": [
+        "Model page says up to 1M with 512K minimum; served exact context is 512000",
+        "MAX is a bounded request-envelope proposal, not a proven generation maximum; acceptance at raised budget pending"
+      ]
+    },
+    {
+      "id": "minimax-m3.1-flash",
+      "registryContextTokens": 1000000,
+      "contextSource": "https://registry.ollama.ai/v2/library/minimax-m3.1-flash/blobs/sha256:3f0ecbb4f844956d417d41169eca329cd78a77124bd96be20ddd3b953fc8f53c",
+      "contextManifest": "https://registry.ollama.ai/v2/library/minimax-m3.1-flash/manifests/cloud",
+      "registryVerifiedAt": "2026-12-04T10:23:24.996237+00:00",
+      "registryRemoteModel": "minimax-m3.1-flash",
+      "registryDigestVerified": true,
+      "apiReportedOutputCeilingTokens": 524288,
+      "apiCeilingCheckedAt": "2026-12-04T10:17:10.931096+00:00",
+      "apiCeilingMethod": "prior numeric HTTP400 validation; not repeated here",
+      "apiCeilingSource": "https://ollama.com/v1/chat/completions",
+      "configuredMaxTokens": 131072,
+      "configuredAcceptanceStatus": 200,
+      "configuredAcceptanceProvenance": "../../output-limits.json",
+      "publishedOutputMaximum": null,
+      "architectureContextMaximumTokens": null,
+      "architectureContextEvidence": "Exact theoretical maximum not established; rounded model-page claims and contradictions are documented in report. Served registry value is authoritative for this profile.",
+      "measuredMaximumGeneratedLengthTokens": null,
+      "actualShortProbeObservations": [],
+      "usefulContextQualityMeasured": false,
+      "independentReasoningMaximumTokens": null,
+      "sharedInputOutputPolicy": "Pi uses one context window for estimated input plus output and margin; hosted accounting not benchmarked per model",
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "reasoning_effort / reasoning.effort; exact hosted model levels not retrieved",
+        "source": "https://docs.ollama.com/api/openai-compatibility"
+      },
+      "rateTokensPerMinute": null,
+      "rateRequestsPerMinute": null,
+      "serviceTimeoutSeconds": null,
+      "streamDurationLimitSeconds": null,
+      "clientTimeoutPolicy": "Pi SDK request timeout and HTTP idle default 300000ms; T3 worker duration limit unknown",
+      "defaultProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 1000000,
+        "thinking": "existing lowest/off behavior until verified control mapping"
+      },
+      "maxCapabilityProfile": {
+        "maxTokens": 524288,
+        "contextWindow": 1000000,
+        "status": "proposal",
+        "basis": "API envelope only; experimental generation capability",
+        "thinking": "highest verified hosted effort for complex tasks after model-level mapping validation; not currently configurable"
+      },
+      "experimentalApiEnvelope": {
+        "maxTokens": 524288,
+        "fullGenerationValidated": false
+      },
+      "occupancyExamples": [
+        {
+          "fraction": 0.25,
+          "estimatedInputTokens": 250000,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 524288,
+          "experimentalApiEnvelopeBudget": 524288
+        },
+        {
+          "fraction": 0.5,
+          "estimatedInputTokens": 500000,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 425000,
+          "experimentalApiEnvelopeBudget": 425000
+        },
+        {
+          "fraction": 0.75,
+          "estimatedInputTokens": 750000,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 137500,
+          "experimentalApiEnvelopeBudget": 137500
+        },
+        {
+          "fraction": 0.9,
+          "estimatedInputTokens": 900000,
+          "currentBudget": 32768,
+          "defaultBudget": 32768,
+          "maxProfileBudget": 32768,
+          "experimentalApiEnvelopeBudget": 32768
+        },
+        {
+          "fraction": 0.98,
+          "estimatedInputTokens": 980000,
+          "currentBudget": 15904,
+          "defaultBudget": 15904,
+          "maxProfileBudget": 15904,
+          "experimentalApiEnvelopeBudget": 15904
+        }
+      ],
+      "bottleneck": "context clamp near fullness; startup snapshots; reasoning controls hidden; chosen 128K cap below API ceiling",
+      "modelPage": "https://ollama.com/library/minimax-m3.1-flash",
+      "modelPageText": "public/minimax-m3.1-flash.txt",
+      "notes": [
+        "MAX is a bounded request-envelope proposal, not a proven generation maximum; acceptance at raised budget pending"
+      ]
+    },
+    {
+      "id": "mistral-large-4",
+      "registryContextTokens": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/mistral-large-4/blobs/sha256:e687409444e50659e8f0f2a6a671b4bf7989a58b9e2ab016952a5dc93179416e",
+      "contextManifest": "https://registry.ollama.ai/v2/library/mistral-large-4/manifests/cloud",
+      "registryVerifiedAt": "2026-12-04T10:23:24.251778+00:00",
+      "registryRemoteModel": "mistral-large-4",
+      "registryDigestVerified": true,
+      "apiReportedOutputCeilingTokens": 262144,
+      "apiCeilingCheckedAt": "2026-12-04T10:17:10.931096+00:00",
+      "apiCeilingMethod": "prior numeric HTTP400 validation; not repeated here",
+      "apiCeilingSource": "https://ollama.com/v1/chat/completions",
+      "configuredMaxTokens": 131072,
+      "configuredAcceptanceStatus": 200,
+      "configuredAcceptanceProvenance": "../../output-limits.json",
+      "publishedOutputMaximum": null,
+      "architectureContextMaximumTokens": null,
+      "architectureContextEvidence": "Exact theoretical maximum not established; rounded model-page claims and contradictions are documented in report. Served registry value is authoritative for this profile.",
+      "measuredMaximumGeneratedLengthTokens": null,
+      "actualShortProbeObservations": [],
+      "usefulContextQualityMeasured": false,
+      "independentReasoningMaximumTokens": null,
+      "sharedInputOutputPolicy": "Pi uses one context window for estimated input plus output and margin; hosted accounting not benchmarked per model",
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "reasoning_effort / reasoning.effort; exact hosted model levels not retrieved",
+        "source": "https://docs.ollama.com/api/openai-compatibility"
+      },
+      "rateTokensPerMinute": null,
+      "rateRequestsPerMinute": null,
+      "serviceTimeoutSeconds": null,
+      "streamDurationLimitSeconds": null,
+      "clientTimeoutPolicy": "Pi SDK request timeout and HTTP idle default 300000ms; T3 worker duration limit unknown",
+      "defaultProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 1048576,
+        "thinking": "existing lowest/off behavior until verified control mapping"
+      },
+      "maxCapabilityProfile": {
+        "maxTokens": 262144,
+        "contextWindow": 1048576,
+        "status": "proposal",
+        "basis": "API envelope only; experimental generation capability",
+        "thinking": "highest verified hosted effort for complex tasks after model-level mapping validation; not currently configurable"
+      },
+      "experimentalApiEnvelope": {
+        "maxTokens": 262144,
+        "fullGenerationValidated": false
+      },
+      "occupancyExamples": [
+        {
+          "fraction": 0.25,
+          "estimatedInputTokens": 262144,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 262144,
+          "experimentalApiEnvelopeBudget": 262144
+        },
+        {
+          "fraction": 0.5,
+          "estimatedInputTokens": 524288,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 262144,
+          "experimentalApiEnvelopeBudget": 262144
+        },
+        {
+          "fraction": 0.75,
+          "estimatedInputTokens": 786432,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 144179,
+          "experimentalApiEnvelopeBudget": 144179
+        },
+        {
+          "fraction": 0.9,
+          "estimatedInputTokens": 943718,
+          "currentBudget": 32768,
+          "defaultBudget": 32768,
+          "maxProfileBudget": 32768,
+          "experimentalApiEnvelopeBudget": 32768
+        },
+        {
+          "fraction": 0.98,
+          "estimatedInputTokens": 1027604,
+          "currentBudget": 16876,
+          "defaultBudget": 16876,
+          "maxProfileBudget": 16876,
+          "experimentalApiEnvelopeBudget": 16876
+        }
+      ],
+      "bottleneck": "context clamp near fullness; startup snapshots; reasoning controls hidden; chosen 128K cap below API ceiling",
+      "modelPage": "https://ollama.com/library/mistral-large-4",
+      "modelPageText": "public/mistral-large-4.txt",
+      "notes": [
+        "MAX is a bounded request-envelope proposal, not a proven generation maximum; acceptance at raised budget pending"
+      ]
+    },
+    {
+      "id": "muse-spark-open",
+      "registryContextTokens": 1048576,
+      "contextSource": "https://registry.ollama.ai/v2/library/muse-spark-open/blobs/sha256:eb816ac4f8f62bab68c785c31f8eaed24df7cf720b9d00df7df55f812caeedda",
+      "contextManifest": "https://registry.ollama.ai/v2/library/muse-spark-open/manifests/cloud",
+      "registryVerifiedAt": "2026-12-04T10:23:25.838982+00:00",
+      "registryRemoteModel": "muse-spark-open",
+      "registryDigestVerified": true,
+      "apiReportedOutputCeilingTokens": 1048576,
+      "apiCeilingCheckedAt": "2026-12-04T10:17:10.931096+00:00",
+      "apiCeilingMethod": "prior numeric HTTP400 validation; not repeated here",
+      "apiCeilingSource": "https://ollama.com/v1/chat/completions",
+      "configuredMaxTokens": 131072,
+      "configuredAcceptanceStatus": 200,
+      "configuredAcceptanceProvenance": "../../output-limits.json",
+      "publishedOutputMaximum": null,
+      "architectureContextMaximumTokens": null,
+      "architectureContextEvidence": "Exact theoretical maximum not established; rounded model-page claims and contradictions are documented in report. Served registry value is authoritative for this profile.",
+      "measuredMaximumGeneratedLengthTokens": null,
+      "actualShortProbeObservations": [],
+      "usefulContextQualityMeasured": false,
+      "independentReasoningMaximumTokens": null,
+      "sharedInputOutputPolicy": "Pi uses one context window for estimated input plus output and margin; hosted accounting not benchmarked per model",
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "reasoning_effort / reasoning.effort; exact hosted model levels not retrieved",
+        "source": "https://docs.ollama.com/api/openai-compatibility"
+      },
+      "rateTokensPerMinute": null,
+      "rateRequestsPerMinute": null,
+      "serviceTimeoutSeconds": null,
+      "streamDurationLimitSeconds": null,
+      "clientTimeoutPolicy": "Pi SDK request timeout and HTTP idle default 300000ms; T3 worker duration limit unknown",
+      "defaultProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 1048576,
+        "thinking": "existing lowest/off behavior until verified control mapping"
+      },
+      "maxCapabilityProfile": {
+        "maxTokens": 1048576,
+        "contextWindow": 1048576,
+        "status": "proposal",
+        "basis": "API envelope only; experimental generation capability",
+        "thinking": "highest verified hosted effort for complex tasks after model-level mapping validation; not currently configurable"
+      },
+      "experimentalApiEnvelope": {
+        "maxTokens": 1048576,
+        "fullGenerationValidated": false
+      },
+      "occupancyExamples": [
+        {
+          "fraction": 0.25,
+          "estimatedInputTokens": 262144,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 747110,
+          "experimentalApiEnvelopeBudget": 747110
+        },
+        {
+          "fraction": 0.5,
+          "estimatedInputTokens": 524288,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 445644,
+          "experimentalApiEnvelopeBudget": 445644
+        },
+        {
+          "fraction": 0.75,
+          "estimatedInputTokens": 786432,
+          "currentBudget": 131072,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 144179,
+          "experimentalApiEnvelopeBudget": 144179
+        },
+        {
+          "fraction": 0.9,
+          "estimatedInputTokens": 943718,
+          "currentBudget": 32768,
+          "defaultBudget": 32768,
+          "maxProfileBudget": 32768,
+          "experimentalApiEnvelopeBudget": 32768
+        },
+        {
+          "fraction": 0.98,
+          "estimatedInputTokens": 1027604,
+          "currentBudget": 16876,
+          "defaultBudget": 16876,
+          "maxProfileBudget": 16876,
+          "experimentalApiEnvelopeBudget": 16876
+        }
+      ],
+      "bottleneck": "context clamp near fullness; startup snapshots; reasoning controls hidden; chosen 128K cap below API ceiling",
+      "modelPage": "https://ollama.com/library/muse-spark-open",
+      "modelPageText": "public/muse-spark-open.txt",
+      "notes": [
+        "MAX is a bounded request-envelope proposal, not a proven generation maximum; acceptance at raised budget pending"
+      ]
+    },
+    {
+      "id": "nemotron-3-super",
+      "registryContextTokens": 262144,
+      "contextSource": "https://registry.ollama.ai/v2/library/nemotron-3-super/blobs/sha256:92024f171a62bb527846d0aba040446f887b14d7578ffb54c5c2255959bb817a",
+      "contextManifest": "https://registry.ollama.ai/v2/library/nemotron-3-super/manifests/cloud",
+      "registryVerifiedAt": "2026-12-04T10:23:26.224313+00:00",
+      "registryRemoteModel": "nemotron-3-super",
+      "registryDigestVerified": true,
+      "apiReportedOutputCeilingTokens": 65536,
+      "apiCeilingCheckedAt": "2026-12-04T10:17:10.931096+00:00",
+      "apiCeilingMethod": "prior numeric HTTP400 validation; not repeated here",
+      "apiCeilingSource": "https://ollama.com/v1/chat/completions",
+      "configuredMaxTokens": 65536,
+      "configuredAcceptanceStatus": 200,
+      "configuredAcceptanceProvenance": "../../output-limits.json",
+      "publishedOutputMaximum": null,
+      "architectureContextMaximumTokens": null,
+      "architectureContextEvidence": "Exact theoretical maximum not established; rounded model-page claims and contradictions are documented in report. Served registry value is authoritative for this profile.",
+      "measuredMaximumGeneratedLengthTokens": null,
+      "actualShortProbeObservations": [],
+      "usefulContextQualityMeasured": false,
+      "independentReasoningMaximumTokens": null,
+      "sharedInputOutputPolicy": "Pi uses one context window for estimated input plus output and margin; hosted accounting not benchmarked per model",
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "reasoning_effort / reasoning.effort; exact hosted model levels not retrieved",
+        "source": "https://docs.ollama.com/api/openai-compatibility"
+      },
+      "rateTokensPerMinute": null,
+      "rateRequestsPerMinute": null,
+      "serviceTimeoutSeconds": null,
+      "streamDurationLimitSeconds": null,
+      "clientTimeoutPolicy": "Pi SDK request timeout and HTTP idle default 300000ms; T3 worker duration limit unknown",
+      "defaultProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 262144,
+        "thinking": "existing lowest/off behavior until verified control mapping"
+      },
+      "maxCapabilityProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 262144,
+        "status": "proposal",
+        "basis": "API envelope only; experimental generation capability",
+        "thinking": "highest verified hosted effort for complex tasks after model-level mapping validation; not currently configurable"
+      },
+      "experimentalApiEnvelope": {
+        "maxTokens": 65536,
+        "fullGenerationValidated": false
+      },
+      "occupancyExamples": [
+        {
+          "fraction": 0.25,
+          "estimatedInputTokens": 65536,
+          "currentBudget": 65536,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 65536,
+          "experimentalApiEnvelopeBudget": 65536
+        },
+        {
+          "fraction": 0.5,
+          "estimatedInputTokens": 131072,
+          "currentBudget": 65536,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 65536,
+          "experimentalApiEnvelopeBudget": 65536
+        },
+        {
+          "fraction": 0.75,
+          "estimatedInputTokens": 196608,
+          "currentBudget": 36044,
+          "defaultBudget": 36044,
+          "maxProfileBudget": 36044,
+          "experimentalApiEnvelopeBudget": 36044
+        },
+        {
+          "fraction": 0.9,
+          "estimatedInputTokens": 235929,
+          "currentBudget": 22119,
+          "defaultBudget": 22119,
+          "maxProfileBudget": 22119,
+          "experimentalApiEnvelopeBudget": 22119
+        },
+        {
+          "fraction": 0.98,
+          "estimatedInputTokens": 256901,
+          "currentBudget": 1147,
+          "defaultBudget": 1147,
+          "maxProfileBudget": 1147,
+          "experimentalApiEnvelopeBudget": 1147
+        }
+      ],
+      "bottleneck": "context clamp near fullness; startup snapshots; reasoning controls hidden",
+      "modelPage": "https://ollama.com/library/nemotron-3-super",
+      "modelPageText": "public/nemotron-3-super.txt",
+      "notes": [
+        "Model page advertises 1M architecture; served registry remains 262144",
+        "MAX is a bounded request-envelope proposal, not a proven generation maximum; acceptance at raised budget pending"
+      ]
+    },
+    {
+      "id": "nemotron-3-ultra",
+      "registryContextTokens": 262144,
+      "contextSource": "https://registry.ollama.ai/v2/library/nemotron-3-ultra/blobs/sha256:9e6b331693705a653f96fd81d35f03e4a70949a0b32b57d0d98aa7cd31aa3d47",
+      "contextManifest": "https://registry.ollama.ai/v2/library/nemotron-3-ultra/manifests/cloud",
+      "registryVerifiedAt": "2026-12-04T10:23:23.399572+00:00",
+      "registryRemoteModel": "nemotron-3-ultra",
+      "registryDigestVerified": true,
+      "apiReportedOutputCeilingTokens": 65536,
+      "apiCeilingCheckedAt": "2026-12-04T10:17:10.931096+00:00",
+      "apiCeilingMethod": "prior numeric HTTP400 validation; not repeated here",
+      "apiCeilingSource": "https://ollama.com/v1/chat/completions",
+      "configuredMaxTokens": 65536,
+      "configuredAcceptanceStatus": 200,
+      "configuredAcceptanceProvenance": "../../output-limits.json",
+      "publishedOutputMaximum": null,
+      "architectureContextMaximumTokens": null,
+      "architectureContextEvidence": "Exact theoretical maximum not established; rounded model-page claims and contradictions are documented in report. Served registry value is authoritative for this profile.",
+      "measuredMaximumGeneratedLengthTokens": null,
+      "actualShortProbeObservations": [],
+      "usefulContextQualityMeasured": false,
+      "independentReasoningMaximumTokens": null,
+      "sharedInputOutputPolicy": "Pi uses one context window for estimated input plus output and margin; hosted accounting not benchmarked per model",
+      "thinking": {
+        "advertised": true,
+        "configuredPiReasoning": false,
+        "configuredThink": false,
+        "hostedNamedLevelsVerified": null,
+        "documentedControl": "reasoning_effort / reasoning.effort; exact hosted model levels not retrieved",
+        "source": "https://docs.ollama.com/api/openai-compatibility"
+      },
+      "rateTokensPerMinute": null,
+      "rateRequestsPerMinute": null,
+      "serviceTimeoutSeconds": null,
+      "streamDurationLimitSeconds": null,
+      "clientTimeoutPolicy": "Pi SDK request timeout and HTTP idle default 300000ms; T3 worker duration limit unknown",
+      "defaultProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 262144,
+        "thinking": "existing lowest/off behavior until verified control mapping"
+      },
+      "maxCapabilityProfile": {
+        "maxTokens": 65536,
+        "contextWindow": 262144,
+        "status": "proposal",
+        "basis": "API envelope only; experimental generation capability",
+        "thinking": "highest verified hosted effort for complex tasks after model-level mapping validation; not currently configurable"
+      },
+      "experimentalApiEnvelope": {
+        "maxTokens": 65536,
+        "fullGenerationValidated": false
+      },
+      "occupancyExamples": [
+        {
+          "fraction": 0.25,
+          "estimatedInputTokens": 65536,
+          "currentBudget": 65536,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 65536,
+          "experimentalApiEnvelopeBudget": 65536
+        },
+        {
+          "fraction": 0.5,
+          "estimatedInputTokens": 131072,
+          "currentBudget": 65536,
+          "defaultBudget": 65536,
+          "maxProfileBudget": 65536,
+          "experimentalApiEnvelopeBudget": 65536
+        },
+        {
+          "fraction": 0.75,
+          "estimatedInputTokens": 196608,
+          "currentBudget": 36044,
+          "defaultBudget": 36044,
+          "maxProfileBudget": 36044,
+          "experimentalApiEnvelopeBudget": 36044
+        },
+        {
+          "fraction": 0.9,
+          "estimatedInputTokens": 235929,
+          "currentBudget": 22119,
+          "defaultBudget": 22119,
+          "maxProfileBudget": 22119,
+          "experimentalApiEnvelopeBudget": 22119
+        },
+        {
+          "fraction": 0.98,
+          "estimatedInputTokens": 256901,
+          "currentBudget": 1147,
+          "defaultBudget": 1147,
+          "maxProfileBudget": 1147,
+          "experimentalApiEnvelopeBudget": 1147
+        }
+      ],
+      "bottleneck": "context clamp near fullness; startup snapshots; reasoning controls hidden",
+      "modelPage": "https://ollama.com/library/nemotron-3-ultra",
+      "modelPageText": "public/nemotron-3-ultra.txt",
+      "notes": [
+        "Model page advertises 1M architecture; served registry remains 262144",
+        "MAX is a bounded request-envelope proposal, not a proven generation maximum; acceptance at raised budget pending"
+      ]
+    }
+  ],
+  "sourceHashes": {
+    "local/cloud/cloud.py": "942b1e547d80f63083710510b0a6798276fd350412d31670e242d80cf42f9769",
+    "local/cloud/fetch-guard.mjs": "cc56abc7dc63e282dfbea6fd58b846199a7a696617f0cbd20c3e0be1e9c675fc",
+    "local/cloud/check-rpc.py": "6393b5e0dfd310107f2015e376b419c8ad3287f4b7372e49ce0f7442feb5b688",
+    "packages/ai/src/api/simple-options.ts": "2c68efb886b99998a8f3951a250243476ff0296b60c141ee4ed9515d50f6c5e9",
+    "packages/ai/src/utils/estimate.ts": "b1fb184f293167b9f270567a09bf43e296ff7dd809e26fa4bc5c1f968946eaed",
+    "packages/ai/src/api/openai-completions.ts": "f0287a6d867106cb28b674c17379ede1e0956b235da6c5f570ed1a1b496d8091",
+    "packages/ai/src/utils/overflow.ts": "9fe33ab02f5690879c9a521ccf79487fb8e9d8ec2aa18cc6c7a41342eedc9975",
+    "packages/coding-agent/src/core/settings-defaults.ts": "6028d7d1a925c4b0efc7fd56c8f705d8e988951df96059b865904fc18cbfaf38",
+    "packages/coding-agent/src/core/settings-schema.ts": "5473c9867b339f43b138da16d006bffce098fd4a90cbc7d36bd14d968c63d9d3",
+    "packages/coding-agent/src/core/settings-manager.ts": "400386cd3d3325e52dd642c97f69418da52bf31c74e31c038b53dc2f5a07a3a3",
+    "packages/coding-agent/src/core/sdk.ts": "d18b0596f8f5e6e6d16054e05df0a6f781dbef9c3de8635b4fb3290c743ec08e",
+    "packages/coding-agent/src/core/agent-session.ts": "16f06a9ecf3ff967352d607a9fbb43310411ba3101fee1f9d1a7ca2cabe82774",
+    "packages/coding-agent/src/core/tools/truncate.ts": "56cd5c5e493bb6ebfbfd75d81fac150ea58e72c43b5f5205f0c474c2bce85bb7",
+    "packages/coding-agent/src/core/compaction/compaction.ts": "d864d565e4f085a2783d32b548aa7a66f1e932e21afa8359f262b9da8e3fef3c"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "status": "offline proposal only; not applied",
+  "piCommit": "867444aa64f64a5dd69efe74a620530fa5fd37ea",
+  "reasoningAllowlist": {
+    "gpt-oss:20b": {
+      "evidence": "official Ollama documented; hosted effort semantics not probed",
+      "reasoning": true,
+      "thinkingLevelMap": {"off": null, "minimal": null, "low": "low", "medium": "medium", "high": "high", "xhigh": null, "max": null},
+      "compat": {"supportsReasoningEffort": true, "thinkingFormat": "openai", "maxTokensField": "max_tokens"},
+      "omitSamplingKeys": ["think", "reasoning_effort", "reasoning", "thinking", "thinking_token_budget"]
+    },
+    "gpt-oss:120b": {
+      "samePolicyAs": "gpt-oss:20b",
+      "evidence": "official Ollama documented; distinct hosted ID remains separately unprobed"
+    }
+  },
+  "unverifiedModels": {
+    "exposeThinkingDescriptor": false,
+    "enableEffortOrBudgetFields": false,
+    "baseline": "Retain transferred behavior pending a separate explicit opt-in; do not describe think:false as guaranteed reasoning-off.",
+    "futureProviderDefaultProposal": "Omit think and effort fields, with no picker controls; stage separately because removing baseline think:false can change usage and latency."
+  },
+  "deepseekOptInMax": {
+    "ids": ["deepseek-v4-pro:0813", "deepseek-v4.1-flash", "deepseek-v4.1-flash:1017"],
+    "requestedMaxTokens": 393216,
+    "field": "max_tokens",
+    "status": "offline staging ready; hosted validation incomplete",
+    "elevatedAcceptance": {"deepseek-v4.1-flash": "HTTP200 headers only; transferred evidence", "deepseek-v4-pro:0813": null, "deepseek-v4.1-flash:1017": null},
+    "requiresRemainingContextClamp": true,
+    "reasoningPolicyIndependent": true,
+    "fullGenerationMaximumMeasured": false
+  }
+}

@@ -1,0 +1,937 @@
+{
+  "checkedAt": "2026-12-04T10:34:56.615Z",
+  "inferenceRequests": 0,
+  "source": "Pi source imports, synthetic prior usage and fake HTTPS transport; no large prompts sent",
+  "modelCount": 26,
+  "transportCalls": 133,
+  "results": [
+    {
+      "id": "ergo",
+      "occupancies": [
+        {
+          "fraction": 0.25,
+          "syntheticInputTokens": 262144,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 131072
+        },
+        {
+          "fraction": 0.5,
+          "syntheticInputTokens": 524288,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 131072
+        },
+        {
+          "fraction": 0.75,
+          "syntheticInputTokens": 786432,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 131072
+        },
+        {
+          "fraction": 0.9,
+          "syntheticInputTokens": 943718,
+          "actualMaxTokens": 32768,
+          "maxCapabilityClamp": 32768
+        },
+        {
+          "fraction": 0.98,
+          "syntheticInputTokens": 1027604,
+          "actualMaxTokens": 16876,
+          "maxCapabilityClamp": 16876
+        }
+      ]
+    },
+    {
+      "id": "kimi-k3",
+      "occupancies": [
+        {
+          "fraction": 0.25,
+          "syntheticInputTokens": 262144,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 747110
+        },
+        {
+          "fraction": 0.5,
+          "syntheticInputTokens": 524288,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 445644
+        },
+        {
+          "fraction": 0.75,
+          "syntheticInputTokens": 786432,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 144179
+        },
+        {
+          "fraction": 0.9,
+          "syntheticInputTokens": 943718,
+          "actualMaxTokens": 32768,
+          "maxCapabilityClamp": 32768
+        },
+        {
+          "fraction": 0.98,
+          "syntheticInputTokens": 1027604,
+          "actualMaxTokens": 16876,
+          "maxCapabilityClamp": 16876
+        }
+      ]
+    },
+    {
+      "id": "deepseek-v4.1-flash",
+      "occupancies": [
+        {
+          "fraction": 0.25,
+          "syntheticInputTokens": 262144,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 393216
+        },
+        {
+          "fraction": 0.5,
+          "syntheticInputTokens": 524288,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 393216
+        },
+        {
+          "fraction": 0.75,
+          "syntheticInputTokens": 786432,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 144179
+        },
+        {
+          "fraction": 0.9,
+          "syntheticInputTokens": 943718,
+          "actualMaxTokens": 32768,
+          "maxCapabilityClamp": 32768
+        },
+        {
+          "fraction": 0.98,
+          "syntheticInputTokens": 1027604,
+          "actualMaxTokens": 16876,
+          "maxCapabilityClamp": 16876
+        }
+      ]
+    },
+    {
+      "id": "nemotron-3-ultra",
+      "occupancies": [
+        {
+          "fraction": 0.25,
+          "syntheticInputTokens": 65536,
+          "actualMaxTokens": 65536,
+          "maxCapabilityClamp": 65536
+        },
+        {
+          "fraction": 0.5,
+          "syntheticInputTokens": 131072,
+          "actualMaxTokens": 65536,
+          "maxCapabilityClamp": 65536
+        },
+        {
+          "fraction": 0.75,
+          "syntheticInputTokens": 196608,
+          "actualMaxTokens": 36044,
+          "maxCapabilityClamp": 36044
+        },
+        {
+          "fraction": 0.9,
+          "syntheticInputTokens": 235929,
+          "actualMaxTokens": 22119,
+          "maxCapabilityClamp": 22119
+        },
+        {
+          "fraction": 0.98,
+          "syntheticInputTokens": 256901,
+          "actualMaxTokens": 1147,
+          "maxCapabilityClamp": 1147
+        }
+      ]
+    },
+    {
+      "id": "glm-5.2",
+      "occupancies": [
+        {
+          "fraction": 0.25,
+          "syntheticInputTokens": 262144,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 131072
+        },
+        {
+          "fraction": 0.5,
+          "syntheticInputTokens": 524288,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 131072
+        },
+        {
+          "fraction": 0.75,
+          "syntheticInputTokens": 786432,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 131072
+        },
+        {
+          "fraction": 0.9,
+          "syntheticInputTokens": 943718,
+          "actualMaxTokens": 32768,
+          "maxCapabilityClamp": 32768
+        },
+        {
+          "fraction": 0.98,
+          "syntheticInputTokens": 1027604,
+          "actualMaxTokens": 16876,
+          "maxCapabilityClamp": 16876
+        }
+      ]
+    },
+    {
+      "id": "mistral-large-4",
+      "occupancies": [
+        {
+          "fraction": 0.25,
+          "syntheticInputTokens": 262144,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 262144
+        },
+        {
+          "fraction": 0.5,
+          "syntheticInputTokens": 524288,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 262144
+        },
+        {
+          "fraction": 0.75,
+          "syntheticInputTokens": 786432,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 144179
+        },
+        {
+          "fraction": 0.9,
+          "syntheticInputTokens": 943718,
+          "actualMaxTokens": 32768,
+          "maxCapabilityClamp": 32768
+        },
+        {
+          "fraction": 0.98,
+          "syntheticInputTokens": 1027604,
+          "actualMaxTokens": 16876,
+          "maxCapabilityClamp": 16876
+        }
+      ]
+    },
+    {
+      "id": "beam",
+      "occupancies": [
+        {
+          "fraction": 0.25,
+          "syntheticInputTokens": 262144,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 131072
+        },
+        {
+          "fraction": 0.5,
+          "syntheticInputTokens": 524288,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 131072
+        },
+        {
+          "fraction": 0.75,
+          "syntheticInputTokens": 786432,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 131072
+        },
+        {
+          "fraction": 0.9,
+          "syntheticInputTokens": 943718,
+          "actualMaxTokens": 32768,
+          "maxCapabilityClamp": 32768
+        },
+        {
+          "fraction": 0.98,
+          "syntheticInputTokens": 1027604,
+          "actualMaxTokens": 16876,
+          "maxCapabilityClamp": 16876
+        }
+      ]
+    },
+    {
+      "id": "mimo-v2.6-pro",
+      "occupancies": [
+        {
+          "fraction": 0.25,
+          "syntheticInputTokens": 262144,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 131072
+        },
+        {
+          "fraction": 0.5,
+          "syntheticInputTokens": 524288,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 131072
+        },
+        {
+          "fraction": 0.75,
+          "syntheticInputTokens": 786432,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 131072
+        },
+        {
+          "fraction": 0.9,
+          "syntheticInputTokens": 943718,
+          "actualMaxTokens": 32768,
+          "maxCapabilityClamp": 32768
+        },
+        {
+          "fraction": 0.98,
+          "syntheticInputTokens": 1027604,
+          "actualMaxTokens": 16876,
+          "maxCapabilityClamp": 16876
+        }
+      ]
+    },
+    {
+      "id": "minimax-m3.1-flash",
+      "occupancies": [
+        {
+          "fraction": 0.25,
+          "syntheticInputTokens": 250000,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 524288
+        },
+        {
+          "fraction": 0.5,
+          "syntheticInputTokens": 500000,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 425000
+        },
+        {
+          "fraction": 0.75,
+          "syntheticInputTokens": 750000,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 137500
+        },
+        {
+          "fraction": 0.9,
+          "syntheticInputTokens": 900000,
+          "actualMaxTokens": 32768,
+          "maxCapabilityClamp": 32768
+        },
+        {
+          "fraction": 0.98,
+          "syntheticInputTokens": 980000,
+          "actualMaxTokens": 15904,
+          "maxCapabilityClamp": 15904
+        }
+      ]
+    },
+    {
+      "id": "kimi-k2.6",
+      "occupancies": [
+        {
+          "fraction": 0.25,
+          "syntheticInputTokens": 65536,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 186777
+        },
+        {
+          "fraction": 0.5,
+          "syntheticInputTokens": 131072,
+          "actualMaxTokens": 111411,
+          "maxCapabilityClamp": 111411
+        },
+        {
+          "fraction": 0.75,
+          "syntheticInputTokens": 196608,
+          "actualMaxTokens": 36044,
+          "maxCapabilityClamp": 36044
+        },
+        {
+          "fraction": 0.9,
+          "syntheticInputTokens": 235929,
+          "actualMaxTokens": 22119,
+          "maxCapabilityClamp": 22119
+        },
+        {
+          "fraction": 0.98,
+          "syntheticInputTokens": 256901,
+          "actualMaxTokens": 1147,
+          "maxCapabilityClamp": 1147
+        }
+      ]
+    },
+    {
+      "id": "kimi-k2.7-code",
+      "occupancies": [
+        {
+          "fraction": 0.25,
+          "syntheticInputTokens": 65536,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 186777
+        },
+        {
+          "fraction": 0.5,
+          "syntheticInputTokens": 131072,
+          "actualMaxTokens": 111411,
+          "maxCapabilityClamp": 111411
+        },
+        {
+          "fraction": 0.75,
+          "syntheticInputTokens": 196608,
+          "actualMaxTokens": 36044,
+          "maxCapabilityClamp": 36044
+        },
+        {
+          "fraction": 0.9,
+          "syntheticInputTokens": 235929,
+          "actualMaxTokens": 22119,
+          "maxCapabilityClamp": 22119
+        },
+        {
+          "fraction": 0.98,
+          "syntheticInputTokens": 256901,
+          "actualMaxTokens": 1147,
+          "maxCapabilityClamp": 1147
+        }
+      ]
+    },
+    {
+      "id": "glm-5.3",
+      "occupancies": [
+        {
+          "fraction": 0.25,
+          "syntheticInputTokens": 262144,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 747110
+        },
+        {
+          "fraction": 0.5,
+          "syntheticInputTokens": 524288,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 445644
+        },
+        {
+          "fraction": 0.75,
+          "syntheticInputTokens": 786432,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 144179
+        },
+        {
+          "fraction": 0.9,
+          "syntheticInputTokens": 943718,
+          "actualMaxTokens": 32768,
+          "maxCapabilityClamp": 32768
+        },
+        {
+          "fraction": 0.98,
+          "syntheticInputTokens": 1027604,
+          "actualMaxTokens": 16876,
+          "maxCapabilityClamp": 16876
+        }
+      ]
+    },
+    {
+      "id": "muse-spark-open",
+      "occupancies": [
+        {
+          "fraction": 0.25,
+          "syntheticInputTokens": 262144,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 747110
+        },
+        {
+          "fraction": 0.5,
+          "syntheticInputTokens": 524288,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 445644
+        },
+        {
+          "fraction": 0.75,
+          "syntheticInputTokens": 786432,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 144179
+        },
+        {
+          "fraction": 0.9,
+          "syntheticInputTokens": 943718,
+          "actualMaxTokens": 32768,
+          "maxCapabilityClamp": 32768
+        },
+        {
+          "fraction": 0.98,
+          "syntheticInputTokens": 1027604,
+          "actualMaxTokens": 16876,
+          "maxCapabilityClamp": 16876
+        }
+      ]
+    },
+    {
+      "id": "minimax-m3",
+      "occupancies": [
+        {
+          "fraction": 0.25,
+          "syntheticInputTokens": 128000,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 131072
+        },
+        {
+          "fraction": 0.5,
+          "syntheticInputTokens": 256000,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 131072
+        },
+        {
+          "fraction": 0.75,
+          "syntheticInputTokens": 384000,
+          "actualMaxTokens": 70400,
+          "maxCapabilityClamp": 70400
+        },
+        {
+          "fraction": 0.9,
+          "syntheticInputTokens": 460800,
+          "actualMaxTokens": 32768,
+          "maxCapabilityClamp": 32768
+        },
+        {
+          "fraction": 0.98,
+          "syntheticInputTokens": 501760,
+          "actualMaxTokens": 6144,
+          "maxCapabilityClamp": 6144
+        }
+      ]
+    },
+    {
+      "id": "gemma4:31b",
+      "occupancies": [
+        {
+          "fraction": 0.25,
+          "syntheticInputTokens": 65536,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 186777
+        },
+        {
+          "fraction": 0.5,
+          "syntheticInputTokens": 131072,
+          "actualMaxTokens": 111411,
+          "maxCapabilityClamp": 111411
+        },
+        {
+          "fraction": 0.75,
+          "syntheticInputTokens": 196608,
+          "actualMaxTokens": 36044,
+          "maxCapabilityClamp": 36044
+        },
+        {
+          "fraction": 0.9,
+          "syntheticInputTokens": 235929,
+          "actualMaxTokens": 22119,
+          "maxCapabilityClamp": 22119
+        },
+        {
+          "fraction": 0.98,
+          "syntheticInputTokens": 256901,
+          "actualMaxTokens": 1147,
+          "maxCapabilityClamp": 1147
+        }
+      ]
+    },
+    {
+      "id": "nemotron-3-super",
+      "occupancies": [
+        {
+          "fraction": 0.25,
+          "syntheticInputTokens": 65536,
+          "actualMaxTokens": 65536,
+          "maxCapabilityClamp": 65536
+        },
+        {
+          "fraction": 0.5,
+          "syntheticInputTokens": 131072,
+          "actualMaxTokens": 65536,
+          "maxCapabilityClamp": 65536
+        },
+        {
+          "fraction": 0.75,
+          "syntheticInputTokens": 196608,
+          "actualMaxTokens": 36044,
+          "maxCapabilityClamp": 36044
+        },
+        {
+          "fraction": 0.9,
+          "syntheticInputTokens": 235929,
+          "actualMaxTokens": 22119,
+          "maxCapabilityClamp": 22119
+        },
+        {
+          "fraction": 0.98,
+          "syntheticInputTokens": 256901,
+          "actualMaxTokens": 1147,
+          "maxCapabilityClamp": 1147
+        }
+      ]
+    },
+    {
+      "id": "glm-5.4",
+      "occupancies": [
+        {
+          "fraction": 0.25,
+          "syntheticInputTokens": 262144,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 747110
+        },
+        {
+          "fraction": 0.5,
+          "syntheticInputTokens": 524288,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 445644
+        },
+        {
+          "fraction": 0.75,
+          "syntheticInputTokens": 786432,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 144179
+        },
+        {
+          "fraction": 0.9,
+          "syntheticInputTokens": 943718,
+          "actualMaxTokens": 32768,
+          "maxCapabilityClamp": 32768
+        },
+        {
+          "fraction": 0.98,
+          "syntheticInputTokens": 1027604,
+          "actualMaxTokens": 16876,
+          "maxCapabilityClamp": 16876
+        }
+      ]
+    },
+    {
+      "id": "deepseek-v4-pro:0813",
+      "occupancies": [
+        {
+          "fraction": 0.25,
+          "syntheticInputTokens": 262144,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 393216
+        },
+        {
+          "fraction": 0.5,
+          "syntheticInputTokens": 524288,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 393216
+        },
+        {
+          "fraction": 0.75,
+          "syntheticInputTokens": 786432,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 144179
+        },
+        {
+          "fraction": 0.9,
+          "syntheticInputTokens": 943718,
+          "actualMaxTokens": 32768,
+          "maxCapabilityClamp": 32768
+        },
+        {
+          "fraction": 0.98,
+          "syntheticInputTokens": 1027604,
+          "actualMaxTokens": 16876,
+          "maxCapabilityClamp": 16876
+        }
+      ]
+    },
+    {
+      "id": "deepseek-v4.1-flash:1017",
+      "occupancies": [
+        {
+          "fraction": 0.25,
+          "syntheticInputTokens": 262144,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 393216
+        },
+        {
+          "fraction": 0.5,
+          "syntheticInputTokens": 524288,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 393216
+        },
+        {
+          "fraction": 0.75,
+          "syntheticInputTokens": 786432,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 144179
+        },
+        {
+          "fraction": 0.9,
+          "syntheticInputTokens": 943718,
+          "actualMaxTokens": 32768,
+          "maxCapabilityClamp": 32768
+        },
+        {
+          "fraction": 0.98,
+          "syntheticInputTokens": 1027604,
+          "actualMaxTokens": 16876,
+          "maxCapabilityClamp": 16876
+        }
+      ]
+    },
+    {
+      "id": "glm-5.3-flash",
+      "occupancies": [
+        {
+          "fraction": 0.25,
+          "syntheticInputTokens": 262144,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 747110
+        },
+        {
+          "fraction": 0.5,
+          "syntheticInputTokens": 524288,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 445644
+        },
+        {
+          "fraction": 0.75,
+          "syntheticInputTokens": 786432,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 144179
+        },
+        {
+          "fraction": 0.9,
+          "syntheticInputTokens": 943718,
+          "actualMaxTokens": 32768,
+          "maxCapabilityClamp": 32768
+        },
+        {
+          "fraction": 0.98,
+          "syntheticInputTokens": 1027604,
+          "actualMaxTokens": 16876,
+          "maxCapabilityClamp": 16876
+        }
+      ]
+    },
+    {
+      "id": "gpt-oss:20b",
+      "occupancies": [
+        {
+          "fraction": 0.25,
+          "syntheticInputTokens": 32768,
+          "actualMaxTokens": 93388,
+          "maxCapabilityClamp": 93388
+        },
+        {
+          "fraction": 0.5,
+          "syntheticInputTokens": 65536,
+          "actualMaxTokens": 55705,
+          "maxCapabilityClamp": 55705
+        },
+        {
+          "fraction": 0.75,
+          "syntheticInputTokens": 98304,
+          "actualMaxTokens": 28672,
+          "maxCapabilityClamp": 28672
+        },
+        {
+          "fraction": 0.9,
+          "syntheticInputTokens": 117964,
+          "actualMaxTokens": 9012,
+          "maxCapabilityClamp": 9012
+        },
+        {
+          "fraction": 0.98,
+          "syntheticInputTokens": 128450,
+          "actualMaxTokens": 1,
+          "maxCapabilityClamp": 1
+        }
+      ]
+    },
+    {
+      "id": "mimo-v2.6-flash",
+      "occupancies": [
+        {
+          "fraction": 0.25,
+          "syntheticInputTokens": 262144,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 131072
+        },
+        {
+          "fraction": 0.5,
+          "syntheticInputTokens": 524288,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 131072
+        },
+        {
+          "fraction": 0.75,
+          "syntheticInputTokens": 786432,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 131072
+        },
+        {
+          "fraction": 0.9,
+          "syntheticInputTokens": 943718,
+          "actualMaxTokens": 32768,
+          "maxCapabilityClamp": 32768
+        },
+        {
+          "fraction": 0.98,
+          "syntheticInputTokens": 1027604,
+          "actualMaxTokens": 16876,
+          "maxCapabilityClamp": 16876
+        }
+      ]
+    },
+    {
+      "id": "hy4",
+      "occupancies": [
+        {
+          "fraction": 0.25,
+          "syntheticInputTokens": 262144,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 131072
+        },
+        {
+          "fraction": 0.5,
+          "syntheticInputTokens": 524288,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 131072
+        },
+        {
+          "fraction": 0.75,
+          "syntheticInputTokens": 786432,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 131072
+        },
+        {
+          "fraction": 0.9,
+          "syntheticInputTokens": 943718,
+          "actualMaxTokens": 32768,
+          "maxCapabilityClamp": 32768
+        },
+        {
+          "fraction": 0.98,
+          "syntheticInputTokens": 1027604,
+          "actualMaxTokens": 16876,
+          "maxCapabilityClamp": 16876
+        }
+      ]
+    },
+    {
+      "id": "kimi-k3.1-pro",
+      "occupancies": [
+        {
+          "fraction": 0.25,
+          "syntheticInputTokens": 262144,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 747110
+        },
+        {
+          "fraction": 0.5,
+          "syntheticInputTokens": 524288,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 445644
+        },
+        {
+          "fraction": 0.75,
+          "syntheticInputTokens": 786432,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 144179
+        },
+        {
+          "fraction": 0.9,
+          "syntheticInputTokens": 943718,
+          "actualMaxTokens": 32768,
+          "maxCapabilityClamp": 32768
+        },
+        {
+          "fraction": 0.98,
+          "syntheticInputTokens": 1027604,
+          "actualMaxTokens": 16876,
+          "maxCapabilityClamp": 16876
+        }
+      ]
+    },
+    {
+      "id": "gpt-oss:120b",
+      "occupancies": [
+        {
+          "fraction": 0.25,
+          "syntheticInputTokens": 32768,
+          "actualMaxTokens": 93388,
+          "maxCapabilityClamp": 93388
+        },
+        {
+          "fraction": 0.5,
+          "syntheticInputTokens": 65536,
+          "actualMaxTokens": 55705,
+          "maxCapabilityClamp": 55705
+        },
+        {
+          "fraction": 0.75,
+          "syntheticInputTokens": 98304,
+          "actualMaxTokens": 28672,
+          "maxCapabilityClamp": 28672
+        },
+        {
+          "fraction": 0.9,
+          "syntheticInputTokens": 117964,
+          "actualMaxTokens": 9012,
+          "maxCapabilityClamp": 9012
+        },
+        {
+          "fraction": 0.98,
+          "syntheticInputTokens": 128450,
+          "actualMaxTokens": 1,
+          "maxCapabilityClamp": 1
+        }
+      ]
+    },
+    {
+      "id": "inkling-2-small",
+      "occupancies": [
+        {
+          "fraction": 0.25,
+          "syntheticInputTokens": 262144,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 131072
+        },
+        {
+          "fraction": 0.5,
+          "syntheticInputTokens": 524288,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 131072
+        },
+        {
+          "fraction": 0.75,
+          "syntheticInputTokens": 786432,
+          "actualMaxTokens": 131072,
+          "maxCapabilityClamp": 131072
+        },
+        {
+          "fraction": 0.9,
+          "syntheticInputTokens": 943718,
+          "actualMaxTokens": 32768,
+          "maxCapabilityClamp": 32768
+        },
+        {
+          "fraction": 0.98,
+          "syntheticInputTokens": 1027604,
+          "actualMaxTokens": 16876,
+          "maxCapabilityClamp": 16876
+        }
+      ]
+    }
+  ],
+  "termination": [
+    {
+      "syntheticFinishReason": "stop",
+      "stopReason": "stop",
+      "recoverableLength": false
+    },
+    {
+      "syntheticFinishReason": "length",
+      "stopReason": "length",
+      "recoverableLength": true
+    },
+    {
+      "syntheticFinishReason": null,
+      "stopReason": "error",
+      "recoverableLength": false,
+      "error": "Stream ended without finish_reason"
+    }
+  ]
+}

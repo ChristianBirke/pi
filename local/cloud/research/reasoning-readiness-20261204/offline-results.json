@@ -1,0 +1,1479 @@
+{
+  "checkedAt": "2026-12-04T10:47:46.315Z",
+  "inferenceRequests": 0,
+  "authReads": 0,
+  "fakeRequests": 29,
+  "schemaValidated": true,
+  "source": "Pinned Pi source imports; synthetic transport; isolated shipped T3 functions, no RPC process",
+  "t3DescriptorSourceSha256": "d56526448c37f3f65ccfb40ca896f7a44e98d055ea0414b73fc6c6c487047c04",
+  "calls": [
+    {
+      "model": "gpt-oss:20b",
+      "requestedThinking": "off",
+      "sent": {
+        "model": "gpt-oss:20b",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 126876,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "reasoning_effort": "low"
+      }
+    },
+    {
+      "model": "gpt-oss:20b",
+      "requestedThinking": "minimal",
+      "sent": {
+        "model": "gpt-oss:20b",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 126876,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "reasoning_effort": "low"
+      }
+    },
+    {
+      "model": "gpt-oss:20b",
+      "requestedThinking": "low",
+      "sent": {
+        "model": "gpt-oss:20b",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 126876,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "reasoning_effort": "low"
+      }
+    },
+    {
+      "model": "gpt-oss:20b",
+      "requestedThinking": "medium",
+      "sent": {
+        "model": "gpt-oss:20b",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 126876,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "reasoning_effort": "medium"
+      }
+    },
+    {
+      "model": "gpt-oss:20b",
+      "requestedThinking": "high",
+      "sent": {
+        "model": "gpt-oss:20b",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 126876,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "reasoning_effort": "high"
+      }
+    },
+    {
+      "model": "gpt-oss:20b",
+      "requestedThinking": "xhigh",
+      "sent": {
+        "model": "gpt-oss:20b",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 126876,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "reasoning_effort": "high"
+      }
+    },
+    {
+      "model": "gpt-oss:20b",
+      "requestedThinking": "max",
+      "sent": {
+        "model": "gpt-oss:20b",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 126876,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "reasoning_effort": "high"
+      }
+    },
+    {
+      "model": "gpt-oss:20b",
+      "requestedThinking": null,
+      "sent": {
+        "model": "gpt-oss:20b",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 126876,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "model": "gpt-oss:20b",
+      "requestedThinking": "high",
+      "sent": {
+        "model": "gpt-oss:20b",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 126876,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "think": false
+      }
+    },
+    {
+      "model": "gpt-oss:120b",
+      "requestedThinking": "off",
+      "sent": {
+        "model": "gpt-oss:120b",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 126876,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "reasoning_effort": "low"
+      }
+    },
+    {
+      "model": "gpt-oss:120b",
+      "requestedThinking": "minimal",
+      "sent": {
+        "model": "gpt-oss:120b",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 126876,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "reasoning_effort": "low"
+      }
+    },
+    {
+      "model": "gpt-oss:120b",
+      "requestedThinking": "low",
+      "sent": {
+        "model": "gpt-oss:120b",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 126876,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "reasoning_effort": "low"
+      }
+    },
+    {
+      "model": "gpt-oss:120b",
+      "requestedThinking": "medium",
+      "sent": {
+        "model": "gpt-oss:120b",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 126876,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "reasoning_effort": "medium"
+      }
+    },
+    {
+      "model": "gpt-oss:120b",
+      "requestedThinking": "high",
+      "sent": {
+        "model": "gpt-oss:120b",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 126876,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "reasoning_effort": "high"
+      }
+    },
+    {
+      "model": "gpt-oss:120b",
+      "requestedThinking": "xhigh",
+      "sent": {
+        "model": "gpt-oss:120b",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 126876,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "reasoning_effort": "high"
+      }
+    },
+    {
+      "model": "gpt-oss:120b",
+      "requestedThinking": "max",
+      "sent": {
+        "model": "gpt-oss:120b",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 126876,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "reasoning_effort": "high"
+      }
+    },
+    {
+      "model": "gpt-oss:120b",
+      "requestedThinking": null,
+      "sent": {
+        "model": "gpt-oss:120b",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 126876,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "model": "gpt-oss:120b",
+      "requestedThinking": "high",
+      "sent": {
+        "model": "gpt-oss:120b",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 126876,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "think": false
+      }
+    },
+    {
+      "model": "gpt-oss:20b",
+      "requestedThinking": "high",
+      "sent": {
+        "model": "gpt-oss:20b",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 126876,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "reasoning_effort": "high",
+        "think": false
+      }
+    },
+    {
+      "model": "glm-5.4",
+      "requestedThinking": "max",
+      "sent": {
+        "model": "glm-5.4",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 131072,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "think": false
+      }
+    },
+    {
+      "model": "deepseek-v4-pro:0813",
+      "requestedThinking": null,
+      "sent": {
+        "model": "deepseek-v4-pro:0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 393216,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "think": false
+      }
+    },
+    {
+      "model": "deepseek-v4-pro:0813",
+      "requestedThinking": null,
+      "sent": {
+        "model": "deepseek-v4-pro:0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 393216,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "think": false
+      }
+    },
+    {
+      "model": "deepseek-v4-pro:0813",
+      "requestedThinking": null,
+      "sent": {
+        "model": "deepseek-v4-pro:0813",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 32768,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "think": false
+      }
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "requestedThinking": null,
+      "sent": {
+        "model": "deepseek-v4.1-flash",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 393216,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "think": false
+      }
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "requestedThinking": null,
+      "sent": {
+        "model": "deepseek-v4.1-flash",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 393216,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "think": false
+      }
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "requestedThinking": null,
+      "sent": {
+        "model": "deepseek-v4.1-flash",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 32768,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "think": false
+      }
+    },
+    {
+      "model": "deepseek-v4.1-flash:1017",
+      "requestedThinking": null,
+      "sent": {
+        "model": "deepseek-v4.1-flash:1017",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 393216,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "think": false
+      }
+    },
+    {
+      "model": "deepseek-v4.1-flash:1017",
+      "requestedThinking": null,
+      "sent": {
+        "model": "deepseek-v4.1-flash:1017",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 393216,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "think": false
+      }
+    },
+    {
+      "model": "deepseek-v4.1-flash:1017",
+      "requestedThinking": null,
+      "sent": {
+        "model": "deepseek-v4.1-flash:1017",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Synthetic fixture"
+          },
+          {
+            "role": "user",
+            "content": "Return ok"
+          },
+          {
+            "role": "assistant",
+            "content": "Previous synthetic response"
+          }
+        ],
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "max_tokens": 32768,
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "echo",
+              "description": "Echo a value",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "think": false
+      }
+    }
+  ],
+  "descriptors": [
+    {
+      "model": "gpt-oss:20b",
+      "defaultLevel": null,
+      "descriptor": {
+        "id": "thinking",
+        "label": "Thinking",
+        "type": "select",
+        "options": [
+          {
+            "id": "low",
+            "label": "Low"
+          },
+          {
+            "id": "medium",
+            "label": "Medium"
+          },
+          {
+            "id": "high",
+            "label": "High"
+          }
+        ]
+      }
+    },
+    {
+      "model": "gpt-oss:20b",
+      "defaultLevel": "off",
+      "descriptor": {
+        "id": "thinking",
+        "label": "Thinking",
+        "type": "select",
+        "options": [
+          {
+            "id": "low",
+            "label": "Low",
+            "isDefault": true
+          },
+          {
+            "id": "medium",
+            "label": "Medium"
+          },
+          {
+            "id": "high",
+            "label": "High"
+          }
+        ]
+      }
+    },
+    {
+      "model": "gpt-oss:20b",
+      "defaultLevel": "medium",
+      "descriptor": {
+        "id": "thinking",
+        "label": "Thinking",
+        "type": "select",
+        "options": [
+          {
+            "id": "low",
+            "label": "Low"
+          },
+          {
+            "id": "medium",
+            "label": "Medium",
+            "isDefault": true
+          },
+          {
+            "id": "high",
+            "label": "High"
+          }
+        ]
+      }
+    },
+    {
+      "model": "gpt-oss:20b",
+      "defaultLevel": "max",
+      "descriptor": {
+        "id": "thinking",
+        "label": "Thinking",
+        "type": "select",
+        "options": [
+          {
+            "id": "low",
+            "label": "Low"
+          },
+          {
+            "id": "medium",
+            "label": "Medium"
+          },
+          {
+            "id": "high",
+            "label": "High",
+            "isDefault": true
+          }
+        ]
+      }
+    },
+    {
+      "model": "gpt-oss:120b",
+      "defaultLevel": null,
+      "descriptor": {
+        "id": "thinking",
+        "label": "Thinking",
+        "type": "select",
+        "options": [
+          {
+            "id": "low",
+            "label": "Low"
+          },
+          {
+            "id": "medium",
+            "label": "Medium"
+          },
+          {
+            "id": "high",
+            "label": "High"
+          }
+        ]
+      }
+    },
+    {
+      "model": "gpt-oss:120b",
+      "defaultLevel": "off",
+      "descriptor": {
+        "id": "thinking",
+        "label": "Thinking",
+        "type": "select",
+        "options": [
+          {
+            "id": "low",
+            "label": "Low",
+            "isDefault": true
+          },
+          {
+            "id": "medium",
+            "label": "Medium"
+          },
+          {
+            "id": "high",
+            "label": "High"
+          }
+        ]
+      }
+    },
+    {
+      "model": "gpt-oss:120b",
+      "defaultLevel": "medium",
+      "descriptor": {
+        "id": "thinking",
+        "label": "Thinking",
+        "type": "select",
+        "options": [
+          {
+            "id": "low",
+            "label": "Low"
+          },
+          {
+            "id": "medium",
+            "label": "Medium",
+            "isDefault": true
+          },
+          {
+            "id": "high",
+            "label": "High"
+          }
+        ]
+      }
+    },
+    {
+      "model": "gpt-oss:120b",
+      "defaultLevel": "max",
+      "descriptor": {
+        "id": "thinking",
+        "label": "Thinking",
+        "type": "select",
+        "options": [
+          {
+            "id": "low",
+            "label": "Low"
+          },
+          {
+            "id": "medium",
+            "label": "Medium"
+          },
+          {
+            "id": "high",
+            "label": "High",
+            "isDefault": true
+          }
+        ]
+      }
+    }
+  ],
+  "caveat": "No hosted behavior, actual T3 discovery, UI refresh, billing cap, or generation maximum validated."
+}

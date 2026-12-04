@@ -1,0 +1,156 @@
+minimax-m3.1-flash
+GitHub
+189.1K
+Download
+Models
+Docs
+Pricing
+Sign in
+Download
+Models
+Docs
+Pricing
+Sign in
+minimax-m3.1-flash
+63.5K
+Downloads
+Updated
+1 month ago
+As a next-generation Flash model, M3.1 Flash delivers a generational leap in agentic tasks, coding, Computer Use and cybersecurity, while making online inference nearly three times faster and reducing usage costs by 70%.
+As a next-generation Flash model, M3.1 Flash delivers a generational leap in agentic tasks, coding, Computer Use and cybersecurity, while making online inference nearly three times faster and reducing usage costs by 70%.
+Cancel
+vision
+tools
+thinking
+cloud
+Cost
+/1M tokens
+$0.15
+input
+$0.015
+cached
+$0.60
+output
+Context
+976K
+tokens
+Size
+428B
+parameters
+CLI
+cURL
+Python
+JavaScript
+Get API key
+Documentation
+Documentation
+ollama run minimax-m3.1-flash:cloud
+curl https://ollama.com/api/chat \
+  -H "Authorization: Bearer $OLLAMA_API_KEY" \
+  -d '{
+    "model": "minimax-m3.1-flash",
+    "messages": [{"role": "user", "content": "Hello!"}]
+  }'
+import
+os
+from
+ollama
+import
+Client
+
+client = Client(
+    host=
+'https://ollama.com'
+,
+    headers={
+'Authorization'
+:
+'Bearer '
++ os.environ[
+'OLLAMA_API_KEY'
+]},
+)
+
+response = client.chat(
+    model=
+'minimax-m3.1-flash'
+,
+    messages=[{
+'role'
+:
+'user'
+,
+'content'
+:
+'Hello!'
+}],
+)
+print
+(response.message.content)
+import
+{ Ollama }
+from
+'ollama'
+const
+ollama =
+new
+Ollama({
+  host:
+'https://ollama.com'
+,
+  headers: { Authorization:
+'Bearer '
++ process.env.OLLAMA_API_KEY },
+})
+const
+response =
+await
+ollama.chat({
+  model:
+'minimax-m3.1-flash'
+,
+  messages: [{role:
+'user'
+, content:
+'Hello!'
+}],
+})
+console.log(response.message.content)
+Applications
+Claude Code
+ollama launch claude --model minimax-m3.1-flash:cloud
+OpenCode
+ollama launch opencode --model minimax-m3.1-flash:cloud
+Hermes Agent
+ollama launch hermes --model minimax-m3.1-flash:cloud
+OpenClaw
+ollama launch openclaw --model minimax-m3.1-flash:cloud
+Models
+View all →
+Name
+1 model
+Size / Usage
+Context
+Input
+minimax-m3.1-flash:cloud
+- · 976K context window · Text, Image · 1 month ago
+minimax-m3.1-flash:cloud
+-
+976K
+Text, Image
+Readme
+No readme
+Write
+Preview
+Paste, drop or click to upload images (.png, .jpeg, .jpg, .svg, .gif)
+© 2026 Ollama
+Blog
+Docs
+GitHub
+Discord
+X (Twitter)
+Support
+Meetups
+Careers
+Privacy
+Terms
