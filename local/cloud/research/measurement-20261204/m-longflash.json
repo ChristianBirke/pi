@@ -1,0 +1,21 @@
+{
+  "runAt": "2026-12-04T12:49:11+0100",
+  "phase": "longflash",
+  "results": [
+    {
+      "id": "M1b-flash-65536-complete-run",
+      "model": "deepseek-v4.1-flash",
+      "httpStatus": 200,
+      "contentType": "text/event-stream",
+      "stoppedBy": "done",
+      "contentHead": "",
+      "contentTail": "",
+      "chunks": 20513,
+      "contentChars": 108893,
+      "finishReason": "stop",
+      "elapsedSec": 108.96,
+      "firstCharAfterSec": 0.38,
+      "charsPerSec": 1002.9
+    }
+  ]
+}

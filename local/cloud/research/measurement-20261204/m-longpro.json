@@ -1,0 +1,21 @@
+{
+  "runAt": "2026-12-04T12:46:46+0100",
+  "phase": "longpro",
+  "results": [
+    {
+      "id": "M2-pro-393216-stream-stability",
+      "model": "deepseek-v4-pro:0813",
+      "httpStatus": 200,
+      "contentType": "text/event-stream",
+      "stoppedBy": "deadline",
+      "contentHead": "",
+      "contentTail": "",
+      "chunks": 56145,
+      "contentChars": 313551,
+      "finishReason": null,
+      "elapsedSec": 540.01,
+      "firstCharAfterSec": 1.11,
+      "charsPerSec": 581.8
+    }
+  ]
+}

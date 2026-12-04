@@ -180,3 +180,9 @@ Baseline rollback (not part of variant activation) is documented in `README.md`:
   the environment; it reports launcher/worker PIDs, start times and session files only.
 - T3's Pi `launchArgs` field exists in the shipped schema but is intentionally not used; the
   variant-wrapper path is the proven-schema path (`binaryPath` + `customModels`).
+
+## Activation log
+
+- 2026-12-04 ~12:34: user authorized all switches. All five variants registered live via `python3 cloud.py register-t3 --variant coding|long|max|summary|reasoning-high`; backup retained; baseline instance untouched.
+- 2026-12-04 ~12:38-12:50: fresh-process proofs via real T3 delegation on each variant instance (5/5): READY_CODING / READY_LONG / READY_MAX / READY_SUMMARY (deepseek-v4.1-flash) and READY_REASONING_HIGH on gpt-oss:20b — the reasoning instance correctly pinned its eligible model.
+- Rollback: delete the corresponding providerInstances entry; nothing else changes.
