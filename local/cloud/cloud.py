@@ -6,6 +6,7 @@ import json
 import os
 from pathlib import Path
 import re
+import shlex
 import signal
 import subprocess
 import sys
@@ -172,44 +173,141 @@ def refresh():
     print(f'Refreshed {len(models)} hosted tool-capable models; default {policy["default"]}')
 
 
-def resolve_key(environ=None, run=subprocess.run):
+# One exact 1Password reference (B-34a). The item's working field is "credential": T3 probes showed two
+# prompts per instance (the "api key" first try failed, then the fallback read). Override with OLLAMA_OP_REF.
+DEFAULT_OP_REF = 'op://Private/Ollama API Key/credential'
+OP_TIMEOUT = 12
+# RPC commands that start inference; the launcher resolves the key before forwarding them so a
+# Touch ID confirmation never races Pi's 10-second key-command timeout.
+INFERENCE_RPC = {'prompt', 'steer', 'follow_up', 'compact'}
+
+
+def op_reference(environ=None):
     env = os.environ if environ is None else environ
-    reference = env.get('OLLAMA_OP_REF', 'op://Private/Ollama API Key/api key')
-    references = [reference]
-    if reference == 'op://Private/Ollama API Key/api key':
-        references.append('op://Private/Ollama API Key/credential')
+    reference = env.get('OLLAMA_OP_REF', '').strip() or DEFAULT_OP_REF
+    if not reference.startswith('op://'):
+        raise CloudError('OLLAMA_OP_REF must be a 1Password secret reference (op://vault/item/field)')
+    return reference
+
+
+def resolve_key(environ=None, run=None):
+    """Read the key from exactly one reference; one bounded `op read` per call (no field fallback)."""
+    env = os.environ if environ is None else environ
+    run = run or subprocess.run
+    reference = op_reference(env)
+    problem = 'skipped in CI'
     if not env.get('CI'):
-        for ref in references:
-            if not ref.startswith('op://'):
-                raise CloudError('OLLAMA_OP_REF must be a 1Password secret reference')
-            try:
-                result = run(['op', 'read', ref], capture_output=True, text=True, timeout=12)
-                if result.returncode == 0 and result.stdout.strip():
-                    return result.stdout.strip(), '1Password'
-            except (OSError, subprocess.TimeoutExpired):
-                pass
+        command = ['op', 'read', reference]
+        try:
+            result = run(command, capture_output=True, text=True, timeout=OP_TIMEOUT,
+                         stdin=subprocess.DEVNULL)
+            if result.returncode == 0 and result.stdout.strip():
+                return result.stdout.strip(), '1Password'
+            # op's stderr is never echoed: it can contain item details.
+            problem = 'op read failed (1Password locked, CLI integration off, or field not found)'
+        except subprocess.TimeoutExpired:
+            problem = f'op read timed out after {OP_TIMEOUT} s (1Password locked or Touch ID not confirmed)'
+        except OSError:
+            problem = '1Password CLI (op) could not be started'
         if sys.stdin.isatty() and sys.stdout.isatty():
             # Only a human terminal can handle manual sign-in; RPC must remain noninteractive.
             try:
-                result = run(['op', 'signin'], stdout=subprocess.DEVNULL, timeout=60)
-                if result.returncode == 0:
-                    for ref in references:
-                        result = run(['op', 'read', ref], capture_output=True, text=True, timeout=12)
-                        if result.returncode == 0 and result.stdout.strip():
-                            return result.stdout.strip(), '1Password'
+                if run(['op', 'signin'], stdout=subprocess.DEVNULL, timeout=60).returncode == 0:
+                    result = run(command, capture_output=True, text=True, timeout=OP_TIMEOUT,
+                                 stdin=subprocess.DEVNULL)
+                    if result.returncode == 0 and result.stdout.strip():
+                        return result.stdout.strip(), '1Password'
             except (OSError, subprocess.TimeoutExpired):
                 pass
     if env.get('OLLAMA_API_KEY', '').strip():
         return env['OLLAMA_API_KEY'].strip(), 'environment fallback'
-    raise CloudError('Ollama Cloud key unavailable. Unlock 1Password or configure OLLAMA_OP_REF / OLLAMA_API_KEY.')
+    raise CloudError(f'Ollama Cloud key unavailable from {reference}: {problem}. Unlock 1Password and retry, '
+                     'or configure OLLAMA_OP_REF / OLLAMA_API_KEY.')
 
 
-def pi_config(policy, plans=(), reasoning=None):
+class KeyBroker:
+    """Hand the key to Pi on demand through a private FIFO; resolve it at most once per process.
+
+    Pi's `!command` API key runs only when a request needs authentication (never for model listing,
+    state or health probes), so T3's status checks never reach 1Password. The key stays in this
+    process's memory and the pipe; it is never written to disk or to the child's environment.
+    """
+
+    def __init__(self, directory, resolver=None):
+        self.resolver = resolver or resolve_key
+        self.key = None
+        self.source = None
+        self._lock = threading.Lock()
+        self._closed = False
+        directory = Path(directory)
+        directory.mkdir(mode=0o700, exist_ok=True)
+        os.chmod(directory, 0o700)
+        self.path = directory / 'key.fifo'
+        self.lock_path = directory / 'key.lock'
+        os.mkfifo(self.path, 0o600)
+        self.lock_path.touch(mode=0o600)
+        self._thread = threading.Thread(target=self._serve, daemon=True)
+        self._thread.start()
+
+    def command(self):
+        """The apiKey value for models.json: a command, never the key itself."""
+        return '!' + ' '.join(shlex.quote(str(part)) for part in
+                              (sys.executable, '-I', '-S', HERE / 'key-client.py', self.path, self.lock_path))
+
+    def get(self):
+        with self._lock:
+            if self.key is None:
+                self.key, self.source = self.resolver()
+            return self.key
+
+    def _serve(self):
+        # Readers serialize on key.lock (key-client.py) and each takes one line per open.
+        while not self._closed:
+            try:
+                descriptor = os.open(self.path, os.O_WRONLY)  # blocks until a reader opens
+            except OSError:
+                return
+            try:
+                if self._closed:
+                    return
+                # One line per answer, far below PIPE_BUF, so writes are atomic. A reader takes
+                # exactly one line; surplus identical lines from a reopened pipe are harmless.
+                try:
+                    data = self.get().encode() + b'\n'
+                except CloudError as error:
+                    print(str(error), file=sys.stderr, flush=True)
+                    data = b'\n'
+                while data:
+                    data = data[os.write(descriptor, data):]
+            except OSError:
+                pass
+            finally:
+                os.close(descriptor)
+
+    def redact(self, text):
+        return text.replace(self.key, '[REDACTED]') if self.key else text
+
+    def close(self):
+        self._closed = True
+        try:
+            # Wake a writer blocked in open(); it sees _closed and exits without writing.
+            os.close(os.open(self.path, os.O_RDONLY | os.O_NONBLOCK))
+        except OSError:
+            pass
+        self._thread.join(timeout=2)
+        for path in (self.path, self.lock_path):
+            try:
+                os.unlink(path)
+            except OSError:
+                pass
+
+
+def pi_config(policy, plans=(), reasoning=None, api_key='${PI_OLLAMA_CLOUD_KEY}'):
     validate(policy)
     allowances = {entry['model']: entry['responseAllowance'] for entry in plans}
     config = {'providers': {PROVIDER: {
         'name': 'Ollama Cloud', 'baseUrl': ENDPOINT, 'api': 'openai-completions',
-        'apiKey': '${PI_OLLAMA_CLOUD_KEY}', 'authHeader': True,
+        'apiKey': api_key, 'authHeader': True,
         'compat': {'supportsStore': False, 'supportsDeveloperRole': False,
                    'supportsReasoningEffort': False, 'maxTokensField': 'max_tokens'},
         'models': [{'id': model['id'], 'name': 'Ollama Cloud · ' + model['id'],
@@ -353,82 +451,97 @@ def launch(args):
     summary = None
     if summary_request is not None:
         summary = summary_launch(policy, summary_request)
-    key, _source = resolve_key()
+    rpc = '--mode' in arguments and arguments[arguments.index('--mode') + 1] == 'rpc'
     env = clean_environment(os.environ)
     with tempfile.TemporaryDirectory(prefix='pi-ollama-cloud-') as temporary:
-        agent = Path(temporary)
-        atomic_json(agent / 'models.json', pi_config(policy, plans, reasoning))
-        atomic_json(agent / 'auth.json', {})
-        atomic_json(agent / 'settings.json', pi_settings(policy, plans, reasoning))
-        if reasoning is not None:
-            atomic_json(agent / 'reasoning-plan.json', reasoning_report)
-            print('Cloud reasoning requested: ' + reasoning + '; fresh GPT-OSS default: ' + reasoning +
-                  '; effective restored/current level: inspect get_state (see REASONING-POLICY.md)', file=sys.stderr)
-        if plans:
-            atomic_json(agent / 'budget-plan.json', plans)
-            print('Cloud budget profile: ' + profile + '; built-in summaries share its allowance; '
-                  'reserve planning uses estimates (see BUDGET-POLICY.md)', file=sys.stderr)
-        atomic_json(agent / 'policy.json', policy)
-        if summary is not None:
-            summary_policy, summary_extension = summary
-            atomic_json(agent / 'summary-policy.json', summary_policy)
-            # Registration mirrors the bundled-CLI proof in summary-policy/test-rpc.mjs:
-            # the explicit trusted --extension after --no-extensions, plus the policy env var.
-            insert_at = arguments.index('--no-extensions') + 1
-            arguments[insert_at:insert_at] = ['--extension', str(summary_extension)]
-            env.update({'PI_CLOUD_SUMMARY_POLICY': str(agent / 'summary-policy.json')})
-            print('Cloud summary budget: ' + str(summary_policy['maxTokens'])
-                  + ' tokens per summary request, split-turn operations may use two capped requests, '
-                    'timeout ' + str(summary_policy['timeoutMs']) + ' ms, fail-closed (see BUDGET-POLICY.md); '
-                    'ordinary turns unchanged', file=sys.stderr)
-        sessions = Path.home() / '.local/state/pi-ollama-cloud/sessions'
-        sessions.mkdir(parents=True, exist_ok=True, mode=0o700)
-        env.update({'PI_CODING_AGENT_DIR': temporary, 'PI_OLLAMA_CLOUD_KEY': key,
-                    'PI_CODING_AGENT_SESSION_DIR': str(sessions),
-                    'PI_CLOUD_POLICY': str(agent / 'policy.json'), 'PI_OFFLINE': '1',
-                    'NODE_OPTIONS': '--import=' + str(HERE / 'fetch-guard.mjs')})
-        if sys.stdin.isatty() and sys.stdout.isatty():
-            return subprocess.call([str(ROOT / 'local/pi'), *arguments], env=env)
-        child = subprocess.Popen([str(ROOT / 'local/pi'), *arguments], env=env,
-                                 stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
-                                 text=True, bufsize=1)
-        output_lock = threading.Lock()
-        def copy_output(source, target):
-            for line in source:
-                with output_lock:
-                    target.write(line.replace(key, '[REDACTED]'))
-                    target.flush()
-        output_threads = []
-        for source, target in ((child.stdout, sys.stdout), (child.stderr, sys.stderr)):
-            thread = threading.Thread(target=copy_output, args=(source, target), daemon=True)
-            thread.start()
-            output_threads.append(thread)
-        def forward_input():
-            for line in sys.stdin:
-                if '--mode' in arguments and arguments[arguments.index('--mode') + 1] == 'rpc':
-                    command = {}
-                    try:
-                        command = json.loads(line)
-                        check_rpc(command, policy)
-                    except (ValueError, CloudError) as error:
-                        with output_lock:
-                            print(json.dumps({'type': 'response', 'id': command.get('id') if isinstance(command, dict) else None,
-                                              'command': command.get('type') if isinstance(command, dict) else None,
-                                              'success': False, 'error': str(error) if isinstance(error, CloudError) else 'Invalid RPC JSON'}), flush=True)
-                        continue
+        broker = KeyBroker(Path(temporary) / 'broker')
+        try:
+            return run_pi(arguments, env, temporary, broker, rpc, policy, plans, reasoning, reasoning_report,
+                          profile, summary)
+        finally:
+            broker.close()
+
+
+def run_pi(arguments, env, temporary, broker, rpc, policy, plans, reasoning, reasoning_report, profile, summary):
+    # B-34a: RPC sessions (T3 sessions and T3's 5-minute provider status probes) resolve the key
+    # lazily, at the first request that needs it; other modes always infer, so resolve up front.
+    if not rpc:
+        broker.get()
+    agent = Path(temporary)
+    atomic_json(agent / 'models.json', pi_config(policy, plans, reasoning, broker.command()))
+    atomic_json(agent / 'auth.json', {})
+    atomic_json(agent / 'settings.json', pi_settings(policy, plans, reasoning))
+    if reasoning is not None:
+        atomic_json(agent / 'reasoning-plan.json', reasoning_report)
+        print('Cloud reasoning requested: ' + reasoning + '; fresh GPT-OSS default: ' + reasoning +
+              '; effective restored/current level: inspect get_state (see REASONING-POLICY.md)', file=sys.stderr)
+    if plans:
+        atomic_json(agent / 'budget-plan.json', plans)
+        print('Cloud budget profile: ' + profile + '; built-in summaries share its allowance; '
+              'reserve planning uses estimates (see BUDGET-POLICY.md)', file=sys.stderr)
+    atomic_json(agent / 'policy.json', policy)
+    if summary is not None:
+        summary_policy, summary_extension = summary
+        atomic_json(agent / 'summary-policy.json', summary_policy)
+        # Registration mirrors the bundled-CLI proof in summary-policy/test-rpc.mjs:
+        # the explicit trusted --extension after --no-extensions, plus the policy env var.
+        insert_at = arguments.index('--no-extensions') + 1
+        arguments[insert_at:insert_at] = ['--extension', str(summary_extension)]
+        env.update({'PI_CLOUD_SUMMARY_POLICY': str(agent / 'summary-policy.json')})
+        print('Cloud summary budget: ' + str(summary_policy['maxTokens'])
+              + ' tokens per summary request, split-turn operations may use two capped requests, '
+                'timeout ' + str(summary_policy['timeoutMs']) + ' ms, fail-closed (see BUDGET-POLICY.md); '
+                'ordinary turns unchanged', file=sys.stderr)
+    sessions = Path.home() / '.local/state/pi-ollama-cloud/sessions'
+    sessions.mkdir(parents=True, exist_ok=True, mode=0o700)
+    env.update({'PI_CODING_AGENT_DIR': temporary,
+                'PI_CODING_AGENT_SESSION_DIR': str(sessions),
+                'PI_CLOUD_POLICY': str(agent / 'policy.json'), 'PI_OFFLINE': '1',
+                'NODE_OPTIONS': '--import=' + str(HERE / 'fetch-guard.mjs')})
+    if sys.stdin.isatty() and sys.stdout.isatty():
+        return subprocess.call([str(ROOT / 'local/pi'), *arguments], env=env)
+    child = subprocess.Popen([str(ROOT / 'local/pi'), *arguments], env=env,
+                             stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                             text=True, bufsize=1)
+    output_lock = threading.Lock()
+    def copy_output(source, target):
+        for line in source:
+            with output_lock:
+                target.write(broker.redact(line))
+                target.flush()
+    output_threads = []
+    for source, target in ((child.stdout, sys.stdout), (child.stderr, sys.stderr)):
+        thread = threading.Thread(target=copy_output, args=(source, target), daemon=True)
+        thread.start()
+        output_threads.append(thread)
+    def forward_input():
+        for line in sys.stdin:
+            if rpc:
+                command = {}
                 try:
-                    child.stdin.write(line)
-                    child.stdin.flush()
-                except (BrokenPipeError, OSError):
-                    return
-            child.stdin.close()
-        threading.Thread(target=forward_input, daemon=True).start()
-        for sig in (signal.SIGTERM, signal.SIGINT):
-            signal.signal(sig, lambda number, _frame: child.send_signal(number))
-        code = child.wait()
-        for thread in output_threads:
-            thread.join(timeout=2)
-        return code
+                    command = json.loads(line)
+                    check_rpc(command, policy)
+                    if isinstance(command, dict) and command.get('type') in INFERENCE_RPC:
+                        broker.get()
+                except (ValueError, CloudError) as error:
+                    with output_lock:
+                        print(json.dumps({'type': 'response', 'id': command.get('id') if isinstance(command, dict) else None,
+                                          'command': command.get('type') if isinstance(command, dict) else None,
+                                          'success': False, 'error': str(error) if isinstance(error, CloudError) else 'Invalid RPC JSON'}), flush=True)
+                    continue
+            try:
+                child.stdin.write(line)
+                child.stdin.flush()
+            except (BrokenPipeError, OSError):
+                return
+        child.stdin.close()
+    threading.Thread(target=forward_input, daemon=True).start()
+    for sig in (signal.SIGTERM, signal.SIGINT):
+        signal.signal(sig, lambda number, _frame: child.send_signal(number))
+    code = child.wait()
+    for thread in output_threads:
+        thread.join(timeout=2)
+    return code
 
 
 def variant_plan(policy, variant):

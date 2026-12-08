@@ -104,7 +104,7 @@ def materialize(name, workspace):
              'HOME': str(home), 'TMPDIR': str(workspace)}
     with patch.object(cloud.Path, 'home', return_value=home), \
             patch.object(tempfile, 'TemporaryDirectory', KeepTemporaryDirectory), \
-            patch.object(cloud, 'resolve_key', return_value=(STUB_KEY, 'offline adoption stub')), \
+            patch.object(cloud, 'resolve_key', side_effect=AssertionError('RPC launch resolved the key')), \
             patch.object(cloud.subprocess, 'call', side_effect=fake_call), \
             patch.object(cloud.subprocess, 'Popen', side_effect=refuse_popen), \
             patch.object(cloud.sys.stdin, 'isatty', return_value=True), \
@@ -131,7 +131,7 @@ def check_common(name, spec, made, check):
     check.truth('wrapper carries the declared opt-in',
                 ' '.join(spec['args']) in wrapper_text, ' '.join(spec['args']))
     check.expect('materialized files', made['files'], sorted(
-        ['auth.json', 'models.json', 'policy.json', 'settings.json']
+        ['auth.json', 'broker', 'models.json', 'policy.json', 'settings.json']
         + (['budget-plan.json'] if spec['kind'] == 'budget' else [])
         + (['reasoning-plan.json'] if spec['kind'] == 'reasoning' else [])
         + (['summary-policy.json'] if spec['kind'] == 'summary' else [])))
@@ -139,7 +139,12 @@ def check_common(name, spec, made, check):
     check.expect('model scope argument', args[4:6], ['--models', cloud.PROVIDER + '/*'])
     check.expect('offline flag', env.get('PI_OFFLINE'), '1')
     check.expect('policy path', env.get('PI_CLOUD_POLICY'), str(agent / 'policy.json'))
-    check.expect('stub key', env.get('PI_OLLAMA_CLOUD_KEY'), STUB_KEY)
+    # B-34a: RPC launches never resolve the key up front; Pi asks the KeyBroker on first inference.
+    check.truth('no key in child environment', 'PI_OLLAMA_CLOUD_KEY' not in env
+                and STUB_KEY not in json.dumps(env))
+    api_key = read_json(agent, 'models.json')['providers'][cloud.PROVIDER]['apiKey']
+    check.truth('lazy key-broker apiKey command', api_key.startswith('!') and 'key-client.py' in api_key
+                and STUB_KEY not in api_key, api_key[:40])
     check.truth('fetch guard preload', str(HERE / 'fetch-guard.mjs') in env.get('NODE_OPTIONS', ''))
     check.truth('no ambient summary policy', 'PI_CLOUD_SUMMARY_POLICY' not in env
                 or spec['kind'] == 'summary')

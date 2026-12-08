@@ -163,16 +163,38 @@ class CloudPolicyTests(unittest.TestCase):
             with self.assertRaises(cloud.CloudError):
                 cloud.request_json(url, key, body)
 
-    def test_1password_primary_and_field_alternative(self):
+    def test_1password_single_exact_reference_one_bounded_call(self):
         calls = []
         def run(args, **kwargs):
             calls.append(args)
             self.assertTrue(kwargs['capture_output'])
             self.assertLessEqual(kwargs['timeout'], 12)
-            return subprocess.CompletedProcess(args, 0 if args[-1].endswith('/credential') else 1,
-                                               'fake-key' if args[-1].endswith('/credential') else '', 'secret-error')
-        self.assertEqual(cloud.resolve_key({'OLLAMA_API_KEY': 'fallback'}, run), ('fake-key', '1Password'))
+            self.assertEqual(kwargs['stdin'], subprocess.DEVNULL)
+            return subprocess.CompletedProcess(args, 0, 'fake-key\n', '')
+        self.assertEqual(cloud.resolve_key({}, run), ('fake-key', '1Password'))
+        self.assertEqual(calls, [['op', 'read', cloud.DEFAULT_OP_REF]])
+        self.assertEqual(cloud.DEFAULT_OP_REF, 'op://Private/Ollama API Key/credential')
+        calls.clear()
+        self.assertEqual(cloud.resolve_key({'OLLAMA_OP_REF': 'op://Vault/Item/field'}, run)[0], 'fake-key')
+        self.assertEqual(calls, [['op', 'read', 'op://Vault/Item/field']])
+        with self.assertRaises(cloud.CloudError):
+            cloud.resolve_key({'OLLAMA_OP_REF': 'plain-secret'}, run)
+
+    def test_failed_reference_has_no_second_field_and_explains_locked_1password(self):
+        calls = []
+        def run(args, **kwargs):
+            calls.append(args)
+            return subprocess.CompletedProcess(args, 1, '', 'secret-error')
+        with patch('sys.stdin.isatty', return_value=False):
+            self.assertEqual(cloud.resolve_key({'OLLAMA_API_KEY': 'fallback'}, run), ('fallback', 'environment fallback'))
+            self.assertEqual(len(calls), 1)
+            with self.assertRaises(cloud.CloudError) as error:
+                cloud.resolve_key({}, run)
         self.assertEqual(len(calls), 2)
+        message = str(error.exception)
+        self.assertIn(cloud.DEFAULT_OP_REF, message)
+        self.assertIn('Unlock 1Password', message)
+        self.assertNotIn('secret-error', message)
 
     def test_timeout_env_fallback_and_safe_missing_error(self):
         def run(*args, **kwargs):
@@ -183,6 +205,7 @@ class CloudPolicyTests(unittest.TestCase):
             with self.assertRaises(cloud.CloudError) as error:
                 cloud.resolve_key({}, run)
         self.assertNotIn('secret-error', str(error.exception))
+        self.assertIn('timed out after 12 s', str(error.exception))
 
     def test_network_failure_has_no_fallback_and_hides_provider_body(self):
         opener = Mock()

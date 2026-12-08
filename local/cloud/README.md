@@ -58,19 +58,20 @@ For a deliberately fresh process, use `./local/pi-cloud --model gpt-oss:20b --cl
 
 ## Credentials
 
-The launcher resolves the API key in process through 1Password first:
+The launcher resolves the API key in process through 1Password first (B-34a):
 
-- `OLLAMA_OP_REF` defaults to `op://Private/Ollama API Key/api key`.
-- If that default field is unavailable, the built-in `credential` field on the same item is checked.
+- **One exact reference, one read.** `OLLAMA_OP_REF` defaults to `op://Private/Ollama API Key/credential`. There is no second-field fallback. Each `op read` has a 12-second timeout, and a locked 1Password produces a clear "Unlock 1Password" error (op's own stderr is never shown).
+- **No key for probes.** `--version`/`--help`, RPC status and discovery (`get_state`, `get_available_models`, `set_model`, …), `list`, `variants` and `plan-budget` never call `op`. This covers T3's 5-minute provider health checks for all six `pi-ollama-cloud*` instances.
+- **Lazy, once per process.** RPC sessions resolve the key on the first `prompt`/`steer`/`follow_up`/`compact` (or the first time Pi itself needs it), then keep it in memory. Print/TTY launches always infer, so they resolve once at start.
 - Manual `op signin` is attempted only in a human terminal. RPC never prompts for terminal input.
 - `OLLAMA_API_KEY` is a fallback; CI uses it without calling 1Password.
 
-Each `op read` has a 12-second timeout. The key is injected into the child process environment as `PI_OLLAMA_CLOUD_KEY`; generated configuration contains an environment reference, never a literal key. Auth/model/settings files live in a private temporary directory and are removed after exit. Existing application credential stores are not read or copied. RPC/print output redacts the resolved key and provider HTTP errors are reduced to safe status messages. Unlock 1Password before using T3 if its automatic discovery times out.
+How the key reaches Pi: `models.json` sets the provider `apiKey` to a Pi `!command` (`key-client.py`) that reads one line from a private FIFO (`broker/key.fifo`, mode 0600 in the 0700 temporary agent directory). The launcher's `KeyBroker` answers that FIFO from memory, so the key is never written to disk, the child environment or the generated configuration. Pi only runs the command when a request needs authentication. Auth/model/settings files live in that private temporary directory and are removed after exit. Existing application credential stores are not read or copied. RPC/print output redacts the resolved key and provider HTTP errors are reduced to safe status messages.
 
 ```sh
 python3 local/cloud/cloud.py key-check
 python3 local/cloud/check-rpc.py
-python3 -m unittest discover -s local/cloud -p 'test_cloud.py' -v
+python3 -m unittest discover -s local/cloud -p 'test_*.py' -v   # test_key_access.py proves zero op calls for probes
 ```
 
 `key-check` only proves that a key is available. These optional live checks consume a small amount of account usage:
