@@ -173,7 +173,7 @@ class CloudPolicyTests(unittest.TestCase):
             return subprocess.CompletedProcess(args, 0, 'fake-key\n', '')
         self.assertEqual(cloud.resolve_key({}, run), ('fake-key', '1Password'))
         self.assertEqual(calls, [['op', 'read', cloud.DEFAULT_OP_REF]])
-        self.assertEqual(cloud.DEFAULT_OP_REF, 'op://Private/Ollama API Key/credential')
+        self.assertEqual(cloud.DEFAULT_OP_REF, 'op://Private/Ollama API Key/api key')
         calls.clear()
         self.assertEqual(cloud.resolve_key({'OLLAMA_OP_REF': 'op://Vault/Item/field'}, run)[0], 'fake-key')
         self.assertEqual(calls, [['op', 'read', 'op://Vault/Item/field']])

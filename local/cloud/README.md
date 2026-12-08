@@ -60,7 +60,7 @@ For a deliberately fresh process, use `./local/pi-cloud --model gpt-oss:20b --cl
 
 The launcher resolves the API key in process through 1Password first (B-34a):
 
-- **One exact reference, one read.** `OLLAMA_OP_REF` defaults to `op://Private/Ollama API Key/credential`. There is no second-field fallback. Each `op read` has a 12-second timeout, and a locked 1Password produces a clear "Unlock 1Password" error (op's own stderr is never shown).
+- **One exact reference, one read.** `OLLAMA_OP_REF` defaults to `op://Private/Ollama API Key/api key`. There is no second-field fallback. Each `op read` has a 12-second timeout, and a locked 1Password produces a clear "Unlock 1Password" error (op's own stderr is never shown).
 - **No key for probes.** `--version`/`--help`, RPC status and discovery (`get_state`, `get_available_models`, `set_model`, …), `list`, `variants` and `plan-budget` never call `op`. This covers T3's 5-minute provider health checks for all six `pi-ollama-cloud*` instances.
 - **Lazy, once per process.** RPC sessions resolve the key on the first `prompt`/`steer`/`follow_up`/`compact` (or the first time Pi itself needs it), then keep it in memory. Print/TTY launches always infer, so they resolve once at start.
 - Manual `op signin` is attempted only in a human terminal. RPC never prompts for terminal input.

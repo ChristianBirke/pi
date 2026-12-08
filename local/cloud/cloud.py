@@ -173,9 +173,9 @@ def refresh():
     print(f'Refreshed {len(models)} hosted tool-capable models; default {policy["default"]}')
 
 
-# One exact 1Password reference (B-34a). The item's working field is "credential": T3 probes showed two
-# prompts per instance (the "api key" first try failed, then the fallback read). Override with OLLAMA_OP_REF.
-DEFAULT_OP_REF = 'op://Private/Ollama API Key/credential'
+# One exact 1Password reference (B-34a), confirmed by the user on 2026-12-08: the "api key" field.
+# The former extra read of the "credential" field doubled every Touch ID prompt. Override with OLLAMA_OP_REF.
+DEFAULT_OP_REF = 'op://Private/Ollama API Key/api key'
 OP_TIMEOUT = 12
 # RPC commands that start inference; the launcher resolves the key before forwarding them so a
 # Touch ID confirmation never races Pi's 10-second key-command timeout.
@@ -640,7 +640,10 @@ def smoke_pi(policy):
             f'Use the read tool on {marker}. Reply with only the marker found in the file.'],
             capture_output=True, text=True, timeout=120)
         if result.returncode:
-            raise CloudError('Pi cloud tool smoke failed; see configuration and credential checks')
+            # Launcher errors (CloudError text, e.g. "Unlock 1Password") are safe; show the last one.
+            reason = next((line for line in reversed(result.stderr.splitlines()) if line.strip()), '')
+            raise CloudError('Pi cloud tool smoke failed' + (': ' + reason[:300] if reason else
+                             '; see configuration and credential checks'))
         events = [json.loads(line) for line in result.stdout.splitlines() if line.startswith('{')]
         final = next((event for event in events if event.get('type') == 'agent_end'), None)
         messages = final.get('messages', []) if final else []
