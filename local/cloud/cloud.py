@@ -631,30 +631,53 @@ def smoke(policy):
     print(f'PASS authenticated cloud inference + echo tool + result replay: {model}; key from {source}')
 
 
+def smoke_reason(stdout, stderr):
+    """Last safe diagnostic line: launcher stderr (CloudError text) or a Pi event's errorMessage."""
+    def text(value):
+        return value.decode(errors='replace') if isinstance(value, bytes) else (value or '')
+    for line in reversed(text(stdout).splitlines()):
+        try:
+            message = json.loads(line).get('message') if line.startswith('{') else None
+        except ValueError:
+            continue
+        if isinstance(message, dict) and message.get('errorMessage'):
+            return ': ' + str(message['errorMessage'])[:300]
+    reason = next((line for line in reversed(text(stderr).splitlines()) if line.strip()), '')
+    return ': ' + reason[:300] if reason else ''
+
+
 def smoke_pi(policy):
     with tempfile.TemporaryDirectory(prefix='pi-cloud-tool-check-') as temporary:
         marker = Path(temporary) / 'marker.txt'
         marker.write_text('PI_CLOUD_READ_OK\n')
-        result = subprocess.run([str(ROOT / 'local/pi-cloud'), '--mode', 'json', '--no-session',
-            '--no-context-files', '--tools', 'read', '-p',
-            f'Use the read tool on {marker}. Reply with only the marker found in the file.'],
-            capture_output=True, text=True, timeout=120)
+        try:
+            result = subprocess.run([str(ROOT / 'local/pi-cloud'), '--mode', 'json', '--no-session',
+                '--no-context-files', '--tools', 'read', '-p',
+                f'Use the read tool on {marker}. Reply with only the marker found in the file.'],
+                capture_output=True, text=True, timeout=120)
+        except subprocess.TimeoutExpired as error:
+            raise CloudError('Pi cloud tool smoke timed out after 120 s' + smoke_reason(error.stdout, error.stderr)) \
+                from None
+        events = []
+        for line in result.stdout.splitlines():
+            try:
+                events.append(json.loads(line)) if line.startswith('{') else None
+            except ValueError:
+                continue
+        # Only shown when the smoke fails anyway; a retried transient error is not a failure.
+        hint = smoke_reason(result.stdout, result.stderr)
         if result.returncode:
-            # Launcher errors (CloudError text, e.g. "Unlock 1Password") are safe; show the last one.
-            reason = next((line for line in reversed(result.stderr.splitlines()) if line.strip()), '')
-            raise CloudError('Pi cloud tool smoke failed' + (': ' + reason[:300] if reason else
-                             '; see configuration and credential checks'))
-        events = [json.loads(line) for line in result.stdout.splitlines() if line.startswith('{')]
+            raise CloudError('Pi cloud tool smoke failed' + (hint or '; see configuration and credential checks'))
         final = next((event for event in events if event.get('type') == 'agent_end'), None)
         messages = final.get('messages', []) if final else []
         results = [message for message in messages if message.get('role') == 'toolResult']
         assistants = [message for message in messages if message.get('role') == 'assistant']
         if not results or not any(message.get('toolName') == 'read' and not message.get('isError') for message in results):
-            raise CloudError('Pi cloud read tool not verified')
+            raise CloudError('Pi cloud read tool not verified' + hint)
         if not assistants or 'PI_CLOUD_READ_OK' not in json.dumps(assistants[-1].get('content')):
-            raise CloudError('Pi cloud final marker not verified')
+            raise CloudError('Pi cloud final marker not verified' + hint)
         if any(message.get('provider') != PROVIDER or message.get('model') != policy['default'] for message in assistants):
-            raise CloudError('Pi cloud model identity mismatch')
+            raise CloudError('Pi cloud model identity mismatch' + hint)
         print(f'PASS Pi inference + read tool + final marker: {policy["default"]}; {len(assistants)} inference turns')
 
 
@@ -699,8 +722,10 @@ def main():
     except (CloudError, budget_policy.BudgetError, reasoning_policy.ReasoningError) as error:
         print(str(error), file=sys.stderr)
         return 1
-    except (OSError, ValueError, KeyError, TypeError, subprocess.TimeoutExpired):
-        print('Cloud configuration or response invalid; no fallback attempted', file=sys.stderr)
+    except (OSError, ValueError, KeyError, TypeError, subprocess.TimeoutExpired) as error:
+        # Only the exception type is shown: messages could echo configuration or response content.
+        print('Cloud configuration or response invalid (' + type(error).__name__ + '); no fallback attempted',
+              file=sys.stderr)
         return 1
 
 
