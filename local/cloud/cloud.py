@@ -500,9 +500,12 @@ def run_pi(arguments, env, temporary, broker, rpc, policy, plans, reasoning, rea
                 'NODE_OPTIONS': '--import=' + str(HERE / 'fetch-guard.mjs')})
     if sys.stdin.isatty() and sys.stdout.isatty():
         return subprocess.call([str(ROOT / 'local/pi'), *arguments], env=env)
+    # Pi's print mode reads piped stdin until EOF. A terminal stdin forwarded through a pipe never
+    # reaches EOF, so non-RPC launches from a terminal give Pi no stdin (like Pi on a TTY).
+    forward = rpc or not sys.stdin.isatty()
     child = subprocess.Popen([str(ROOT / 'local/pi'), *arguments], env=env,
-                             stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
-                             text=True, bufsize=1)
+                             stdin=subprocess.PIPE if forward else subprocess.DEVNULL,
+                             stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, bufsize=1)
     output_lock = threading.Lock()
     def copy_output(source, target):
         for line in source:
@@ -535,7 +538,8 @@ def run_pi(arguments, env, temporary, broker, rpc, policy, plans, reasoning, rea
             except (BrokenPipeError, OSError):
                 return
         child.stdin.close()
-    threading.Thread(target=forward_input, daemon=True).start()
+    if forward:
+        threading.Thread(target=forward_input, daemon=True).start()
     for sig in (signal.SIGTERM, signal.SIGINT):
         signal.signal(sig, lambda number, _frame: child.send_signal(number))
     code = child.wait()
@@ -654,7 +658,7 @@ def smoke_pi(policy):
             result = subprocess.run([str(ROOT / 'local/pi-cloud'), '--mode', 'json', '--no-session',
                 '--no-context-files', '--tools', 'read', '-p',
                 f'Use the read tool on {marker}. Reply with only the marker found in the file.'],
-                capture_output=True, text=True, timeout=120)
+                stdin=subprocess.DEVNULL, capture_output=True, text=True, timeout=120)
         except subprocess.TimeoutExpired as error:
             raise CloudError('Pi cloud tool smoke timed out after 120 s' + smoke_reason(error.stdout, error.stderr)) \
                 from None

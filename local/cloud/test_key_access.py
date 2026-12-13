@@ -62,15 +62,16 @@ class FakeStdin:
 class FakeChild:
     instances = []
 
-    def __init__(self, command, env=None, **_kwargs):
-        self.command, self.env = command, env
+    def __init__(self, command, env=None, **kwargs):
+        self.command, self.env, self.kwargs = command, env, kwargs
         self.stdin = FakeStdin()
         self.stdout = io.StringIO('')
         self.stderr = io.StringIO('')
         FakeChild.instances.append(self)
 
     def wait(self):
-        self.stdin.done.wait(5)
+        if self.kwargs.get('stdin') == subprocess.PIPE:
+            self.stdin.done.wait(5)
         return 0
 
     def send_signal(self, _number):
@@ -147,6 +148,29 @@ class InferenceKeyTests(unittest.TestCase):
         self.assertEqual(counter.calls, [['op', 'read', cloud.DEFAULT_OP_REF]])
         self.assertNotIn(FAKE_KEY, json.dumps(child.env))
         self.assertFalse(Path(child.env['PI_CODING_AGENT_DIR']).exists())  # private dir removed after exit
+
+    def test_print_mode_from_a_terminal_gives_pi_no_stdin(self):
+        # Pi's print mode waits for piped stdin EOF; a forwarded terminal never sends one (smoke-pi hang).
+        class TerminalStdin(io.StringIO):
+            def isatty(self):
+                return True
+        FakeChild.instances = []
+        with patch.dict(os.environ, {'PATH': os.environ.get('PATH', ''), 'HOME': os.environ.get('HOME', ''),
+                                     'TMPDIR': tempfile.gettempdir()}, clear=True), \
+                patch.object(cloud.subprocess, 'run', OpCounter()), \
+                patch.object(cloud.subprocess, 'Popen', FakeChild), \
+                patch.object(cloud.signal, 'signal'), \
+                patch.object(cloud.sys, 'stdin', TerminalStdin('')), \
+                patch.object(cloud.sys, 'stdout', io.StringIO()), \
+                patch.object(cloud.sys, 'stderr', io.StringIO()):
+            self.assertEqual(cloud.launch(['-p', 'hello']), 0)
+        self.assertEqual(FakeChild.instances[0].kwargs['stdin'], subprocess.DEVNULL)
+
+    def test_smoke_pi_never_forwards_a_terminal(self):
+        with patch.object(cloud.subprocess, 'run', side_effect=subprocess.TimeoutExpired('pi', 120)) as run:
+            with self.assertRaises(cloud.CloudError):
+                cloud.smoke_pi(cloud.read_policy())
+        self.assertEqual(run.call_args.kwargs['stdin'], subprocess.DEVNULL)
 
     def test_locked_1password_answers_prompt_with_clear_error_and_keeps_session(self):
         counter = OpCounter(locked=True)
